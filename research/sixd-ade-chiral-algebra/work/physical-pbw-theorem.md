@@ -1,0 +1,88 @@
+# Physical Casimir independence and strong generation
+
+Protected contour derivations give a general route to physical Casimir independence. Under the standard local SCFT and regular tensor-branch inputs stated below, every ordered normally ordered monomial in the holomorphic derivatives of the actual Casimir images is independent. An exact ordinary character bound then proves strong generation. The argument uses neither a proposed W-algebra OPE nor a map on all ultraviolet operators to a free theory.
+
+This is a new physical derivation dated 2026-11-15, pending independent review. Its most substantial physical step is the large-radius evaluation of a protected linking response. The full principal-W identification for general ADE is not claimed.
+
+## Physical input
+
+The setting is the exact vacuum local cohomology in [the problem](../input/91-sixd-ade-chiral-algebra.md). The derivation uses:
+
+1. The unitary SCFT local-operator framework, supersymmetry descent, separated-point Ward identities, and factorization of local products.
+2. A fixed regular tensor-branch vacuum, preserving Poincaré supersymmetry and cluster decomposition, whose long-distance theory consists of rank-many free tensor multiplets with a nondegenerate constant kinetic metric and irrelevant higher-derivative interactions.
+3. The specified primitive half-BPS operators have vacuum functions given by independent homogeneous Cartan invariant polynomials \(f_i\). The linear massless coupling of each insertion is the derivative of its vacuum function.
+
+The regular tensor effective theory is the standard one developed, for example, in [Córdova–Dumitrescu–Yin, arXiv:1505.03850](https://arxiv.org/abs/1505.03850). The Casimir assignment is the input from supplied [BRvR Section 4](../input/arxiv-1404.1079v2/source/sections/S4_nonabelian_conjecture.tex). These inputs do not assume physical strong generation or a principal-W description.
+
+## Protected response
+
+The preserved Poincaré charge \(q=Q_{\mathbf1,3}+Q_{\mathbf2,4}\) has the same harmonic space as the specified chiral charge. The [product comparison](holomorphic-topological-product.md) proves
+
+\[
+A_{\mathrm{HT}}\cong\operatorname{gr}_R V
+\]
+
+as supercommutative differential algebras, with \(D=\partial_z\).
+
+At a fixed regular vacuum \(a\), ordinary expectation gives a character \(\varepsilon_a\) of \(A_{\mathrm{HT}}\) and satisfies \(\varepsilon_aD=0\). Its multiplicativity follows by separating the HT product in a topological direction and using cluster decomposition. This requires only a constant physical vacuum.
+
+The [source construction](holomorphic-source-construction.md) defines even derivations \(\delta_{i,n}\) by integrating \(z^n dz\) times the fourth supersymmetry descendant of the primitive operator over a linking five-sphere. Descent makes them well defined on actual cohomology. Splitting a linking contour proves the derivation rule, and translation gives
+
+\[
+[\delta_{i,n},D]=n\delta_{i,n-1}.
+\]
+
+Quantum numbers and Lorentz invariance of the vacuum give
+
+\[
+\varepsilon_a(\delta_{i,n}f_j)=\delta_{n,1}g_{ij}(a).
+\]
+
+The radius of this protected linking response can be taken into the free infrared regime. The single massless tensor contraction survives; multiple contractions and irrelevant interactions vanish by power counting. The four-descendant free residue is nonzero, as shown explicitly in the source note. Thus
+
+\[
+g_{ij}(a)=\kappa\sum_{u,v}
+\partial_u f_i(a)\,\eta^{uv}\,\partial_v f_j(a),
+\qquad \kappa\ne0.
+\]
+
+The Chevalley Jacobian is invertible at a regular Cartan point, so \(g(a)\) is invertible. No identification of this higher linking operation with a subleading chiral OPE bracket is needed.
+
+## Independence theorem
+
+The hypotheses of the [protected-derivation lemma](hamiltonian-jet-independence.md) now hold. Its formal characters
+
+\[
+\varepsilon_a\circ\exp\left(\sum_{i,m=0}^{M}t_{i,m}\delta_{i,m+1}\right)
+\]
+
+have an invertible Jacobian on any finite collection \(D^m f_j\). The lemma proves that every Casimir jet is algebraically independent in the actual \(A_{\mathrm{HT}}\).
+
+Consider a finite linear relation between fixed-order, fixed-bracketing normally ordered monomials in \(\partial^m w_i\) in \(V\). At a fixed conformal weight, the R-filtration is bounded. Taking the highest nonzero R component would give a polynomial relation among the \(D^m f_i\) in \(\operatorname{gr}_R V\cong A_{\mathrm{HT}}\). The independence just proved rules this out. Therefore all the proposed PBW monomials are linearly independent.
+
+In particular, without any index assumption,
+
+\[
+\operatorname{ch}V_{\mathfrak g}\ \geq\
+P_{\mathfrak g}(q):=\prod_{i=1}^{r_{\mathfrak g}}\prod_{m\geq0}(1-q^{d_i+m})^{-1}
+\]
+
+coefficientwise in ordinary dimensions. This is a physical lower bound under the stated inputs, rather than a comparison of two candidate algebraic characters.
+
+## Strong generation consequence
+
+If an independent exact physical calculation supplies \(\operatorname{ch}V\leq P_{\mathfrak g}\), the independent monomials above saturate every graded space. They form a basis, and the actual \(w_i\) strongly generate \(V\). No extra generator can replace a missing composite, because no composite is missing.
+
+For the A-series, the exact localized physical index used throughout this unit gives the required upper bound. The [parity argument](physical-completeness.md) converts it to an ordinary character. The D-series localized formula gives the same consequence when accepted as the exact physical index. For exceptional type, the [central-charge pairing argument](exceptional-goldstino-pairing.md) supplies a route to the character under a symmetry-compatible physical-supercharacter interpretation; its comparison with the localized meromorphic genus remains explicit. The lower-bound derivation above does not depend on settling that exceptional index issue.
+
+## Consequence for rank five
+
+At \(A_5\), the degrees are \(2,3,4,5,6\) and the charge is \(845\). With the exact A-series index, the preceding argument establishes the physical strong-generating spectrum and PBW independence. The supplied BRvR [index section](../input/arxiv-1404.1079v2/source/sections/S41_index.tex) records uniqueness of the crossing solution with these generators in its \(A_5\) case, and states absence of additional vacuum nulls for the principal A-series algebra at the physical charge. Taking these mathematical reference results as inputs, the actual generating OPE defines an injective conformal homomorphism from \(\mathcal W^{-7}(\mathfrak{sl}_6,f_{\mathrm{prin}})\). The full character makes it surjective. Both target clauses therefore follow for \(A_5\) under the physical inputs of this note and the stated classification/simplicity input.
+
+The separate [rank-five spectrum calculation](rank-five-spectrum.md), [mode criterion](rank-five-closure.md), and [minimal-module obstruction](rank-five-minimal-module.md) pursue a finite-correlator route without the general large-radius response argument. Their endpoint qualifications remain relevant to that separate route; they are not silently assumed resolved by a bounded calculation.
+
+## Remaining general identification
+
+Strong generation and a PBW basis still do not specify every singular OPE coefficient. The original target's first clause remains to be proved in general ADE. For the A-series, the [universal-seed reduction](universal-a-route.md) gives a finite uniform target once the physical seed OPEs and principal parameter are established. D and E require their own identification mechanism. Central charge and degree agreement alone are not substituted for these missing arguments.
+
+The critical review points of this general result are the protected linking operation and its large-radius response. The proof records them explicitly so they can be examined without confusing the new derivation with an assumed free-field realization or an already-established principal-W correspondence.

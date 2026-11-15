@@ -1,94 +1,109 @@
 # ADE chiral algebra research status
 
-The universal proposition in [Physics Atlas 91](../input/91-sixd-ade-chiral-algebra.md) remains unresolved in this exploration. No physical counterexample has been found. The research recorded on 2026-11-15 gives conditional complete deductions for \(A_1,A_2,A_3,A_4\), a direct holomorphic-topological product comparison, and concrete reductions of the general completeness and exceptional-spectrum problems. The deductions below await independent review; no claim of novelty is made.
+The universal proposition in [Physics Atlas 91](../input/91-sixd-ade-chiral-algebra.md) remains unresolved. No physical counterexample has been found. The current results, dated 2026-11-15, include conditional complete identifications for A1 through A5 and a general physical Casimir-independence argument using protected contour sources. All new deductions await independent review; no claim of novelty is made.
 
-## Scope
+## Target and scope
 
-The target is the exact vacuum local-operator cohomology of the specified \(\mathbb Q_\chi\) in the interacting ADE theory at the conformal origin, with actual nulls removed. Both the conformal vertex-algebra isomorphism to the simple principal algebra at \(k=-h^\vee-1\) and strong generation by the actual primitive half-BPS images must be established. Defect observables, center-of-mass tensors, transversely integrated operators, and auxiliary cochain models do not replace this target.
+The target remains the exact vacuum local-operator cohomology of the specified supercharge in every interacting simple ADE theory, at the conformal origin. Both the conformal isomorphism to the simple principal W algebra at \(k=-h^\vee-1\) and strong generation by the actual Casimir images must hold. Center-of-mass tensors, defect sectors, transversely extended observables, and auxiliary cochain models do not replace this target.
 
-[ENTRY.md](../ENTRY.md) was read in full. Its research objective is still active: the results here do not establish or refute the assertion for every simple ADE algebra.
+[ENTRY.md](../ENTRY.md) has been read in full on each resumption. The research objective is active. In particular, the general OPE-identification clause has not been proved by the spectrum and completeness results below.
 
-## Strongest deduction
+## Strongest result
 
-| Result | Evidence and qualification |
+| Result | Evidence and retained input |
 | --- | --- |
-| An exact integer-power Schur index is an ordinary character | For every harmonic Schur state, \(F\equiv2h\pmod2\). Thus opposite statistics cannot cancel at fixed \(h\), even after setting the transverse fugacity to one. This follows from the representation theory in the supplied BRvR source. |
-| Both target clauses for \(A_1\) | Conditional on the exact physical localization index: the stress tensor embeds the simple Virasoro vacuum algebra at \(c=25\), and character equality forces surjectivity. |
-| Both target clauses for \(A_2\) | Conditional on the exact physical localization index and the supplied standard W3 no-null result: dimensions through weight five force the singular spin-three OPE to be the \(c=98\) W3 OPE. Simplicity and the full character then establish the conformal isomorphism and physical strong generation. |
-| Both target clauses for \(A_3\) | Conditional on the exact physical localization character, independence of the assigned half-BPS Casimirs, and known W4 uniqueness/simplicity: the highest-R component of \(:W_3W_3:\) saturates the missing weight-six space; skew symmetry controls the remaining self-OPE coefficient; character saturation gives the full \(c=243\) algebra. |
-| Both target clauses for \(A_4\) | Conditional on the exact physical character, Casimir independence, and the referenced W(2,3,4,5) classification/simplicity: mixed correlators and a finite mode criterion establish physical OPE closure at every coupling, the exotic branch contradicts the Casimir ring, and all-weight character saturation gives the \(c=484\) identification. |
-| Independence of all Casimir jets | A block-triangular Jacobian proves that \(\{\partial^m f_i\}\) is algebraically independent in the polynomial Cartan jet algebra for every ADE type. This is an algebraic theorem; a corresponding map from actual physical cohomology remains unconstructed. |
-| A naive tensor-branch replacement overcounts | Weyl-invariant Cartan jets contain an extra quadratic weight-four direction beyond the Casimir differential algebra, for every simple ADE type. This disproves that proposed shortcut, not the physical conjecture. |
-| The leading-R chiral product equals the holomorphic-topological product | The preserved Poincaré charge has the same harmonic space; R-selection and transverse Ward identities identify \(\operatorname{gr}_R V\cong A_{\mathrm{HT}}\) as differential algebras under ordinary SCFT OPE assumptions. Tensor-branch matching remains to be constructed. |
+| General ADE Casimir-jet independence | Protected linking modes act as derivations of the actual holomorphic-topological ring. Their response in a regular tensor vacuum is a nondegenerate Chevalley-Jacobian metric. Formal source characters then rule out every finite jet relation. The physical inputs are ordinary supersymmetry descent, the standard regular free-tensor infrared theory with irrelevant interactions, and the Casimir vacuum-function assignment. |
+| Physical strong generation for the A and D series | The independence result supplies the PBW lower bound. Accepting the localized physical index as exact gives the matching ordinary-character upper bound. The actual Casimir images therefore form a strong generating set, without a guessed W-algebra OPE. |
+| Complete conditional identification for A1 through A5 | Finite OPE and mode arguments establish closure; the referenced low-rank classification and principal simplicity results identify the algebra; the exact all-weight character gives surjectivity. The A5 result also has a separate route through the general independence theorem. |
+| A uniform finite target for the general A series | Linshaw universality reduces identification to ten physical seed OPEs and one parameter value. A quotient-and-character argument then forces the full principal algebra, without separately assuming physical truncation or subalgebra simplicity. The physical seeds and parameter are still to be established for general rank. |
+| All-ADE special-mass spectral cancellation for a physical supercharacter | Neutral broken supercharges have strictly positive central anticommutators and give bounded Clifford pairings in every positive charge sector. Their honest supercharacters vanish. Equality with the particular localized meromorphic exceptional genus remains an explicit comparison if not imported as part of the localization framework. |
 
-The parity argument and physical index qualifications are proved or documented in [physical completeness](../work/physical-completeness.md). The first two low-rank derivations, including explicit Gram matrices and the W3 OPE, are in [algebraic rigidity](../work/algebraic-rigidity.md). The extensions are in [rank three closure](../work/rank-three-closure.md) and [rank four identification](../work/rank-four-identification.md). The jet independence proof and its physical hypothesis are in [Casimir jet independence](../work/jet-symbol.md).
+The general independence result is a new physical derivation, not an established theorem quoted from the literature. Its protected linking operation and large-radius response are the critical review points. The algebraic source-character lemma is proved in full independently of those physical inputs.
 
-The \(A_2\) deduction goes beyond a finite correlator check. Low-weight information constructs an actual homomorphism from the universal W3 algebra; the no-null theorem makes it injective; the exact all-weight character makes it surjective. Consequently every higher product and relation follows. Strong generation is obtained at the end of this argument, rather than inserted as an assumption.
+## General completeness argument
 
-The \(A_3\) proof uses the same final step after deriving closure of the actual generating OPEs. At weight six, the descendants of the vacuum, spin-three primary, and spin-four primary span nine of the ten physical dimensions. Their highest-R components cannot contain the independent Casimir monomial \(f_3^2\), which occurs in \(:W_3W_3:\). This supplies the tenth dimension. Skew symmetry fixes the spin-four self-OPE's weight-seven simple pole from lower coefficients, so the unsaturated weight-seven space does not obstruct closure. Only independence of the specified Casimir products is needed; exhaustion of the entire half-BPS ring is not required.
-
-The [A4 low-weight argument](../work/rank-four-obstruction.md) saturates all spaces through weight seven and supplies 28 of the 29 weight-eight dimensions. The [mixed calculation](../work/rank-four-mixed.md) gives the last proposed primary projection a pairing proportional to \(143270607168-23382327859(C_{334})^2\). Away from its sole zero, it supplies the 29th dimension and hence generating OPE closure. At the zero, both successive spin-raising couplings are nonzero, and the [finite mode criterion](../work/mixed-relation-route.md) proves closure directly using Wick, commutator, iterate, and skew identities. This second case does not infer that a zero pairing means a zero state. With closure established, the known exotic branch contradicts independent Casimir products modulo stress-tensor multiples; simplicity and the full character then prove the complete principal identification.
-
-## Spectral input
-
-For A-series, the supplied [BRvR Section 4.1](../input/arxiv-1404.1079v2/source/sections/S41_index.tex) imports the localized index and obtains
+The Poincaré charge \(q=Q_{\mathbf1,3}+Q_{\mathbf2,4}\) is preserved on the tensor branch and has the same radial Hodge kernel as the specified chiral charge. R-selection, transverse Ward identities, and locality identify
 
 \[
-\operatorname{ch}V_{A_{N-1}}=\prod_{d=2}^{N}\prod_{m\geq0}(1-q^{d+m})^{-1},
+\operatorname{gr}_R V\cong A_{\mathrm{HT}}
 \]
 
-conditional on that calculation being the exact physical index. The same section supplies the relevant no-additional-null statement for the proposed A-series algebra. These are accepted reference inputs to the conditional low-rank deductions, rather than new derivations of the six-dimensional path integral.
+as supercommutative differential algebras. The [product proof](../work/holomorphic-topological-product.md) covers arbitrary derivative composites; it assumes neither strong generation nor Omega-deformation flatness.
 
-For D-series, [Hwang–Kim–Kim, Section 4.3](https://arxiv.org/html/1607.08557) computes the expected one-variable product after removing the Casimir-energy prefactor. The parity lemma permits an exact physical version of this specialized index to control ordinary dimensions; an extra transverse-fugacity calculation is unnecessary for that purpose.
+The [source construction](../work/holomorphic-source-construction.md) integrates four supersymmetry descendants over a linking five-sphere with kernel \(z^n dz\). Its even modes \(\delta_{i,n}\) are derivations of \(A_{\mathrm{HT}}\) and obey \([\delta_{i,n},D]=n\delta_{i,n-1}\). A fixed constant tensor vacuum gives a multiplicative evaluation \(\varepsilon_a\) with \(\varepsilon_aD=0\).
 
-For exceptional type, [Duan–Nahmgoong, Section 4.2](https://arxiv.org/html/2009.03626v2) obtains the expected product using special elliptic-genus identities extrapolated beyond the computed string charges. The authors describe the exceptional result as a partial check. It therefore does not supply an unconditional all-degree physical character theorem. This spectral issue is additional to the OPE and strong-generation issue.
+Radius independence allows the first-mode response to be evaluated at long distance. Only one massless tensor contraction survives, giving
 
-The [special-mass index derivation](../work/exceptional-index-identity.md) replaces the need to compute every high-charge genus with a narrower question. Enhanced worldsheet supersymmetry at \(m=\pm\epsilon_-\) would make every sector independent of the momentum fugacity; its known zero-momentum coefficient then fixes the full Weyl denominator at all charges. A universal fermion zero mode at \(m=\pm\epsilon_+\) gives the other required identity. The mechanism is explicit for M-strings; its action on regulated exceptional noncompact and singular sectors remains to be justified. A proved alternative criterion reduces the first identity to cancellation of all equivariant poles at the special mass.
+\[
+g_{ij}(a)=\varepsilon_a(\delta_{i,1}f_j)
+=\kappa\,\partial f_i(a)\cdot\partial f_j(a),\qquad \kappa\ne0.
+\]
 
-The [regulator analysis](../work/exceptional-index-regulator.md) makes the remaining issue more precise. The global translation factor on singular ADE instanton space proves finite-radius K-theoretic vanishing when the physical adjoint insertion carries the corresponding fermionic exterior factor. No smooth resolution is needed. However, a class supported on the small-instanton boundary can agree with the smooth-locus insertion while evading that factor; its possible contribution is written explicitly. Generic rotation fugacities also leave a neutral ADHM continuum direction. The known D-series continuum correction vanishes at the required mass, while the analogous exceptional boundary insertion remains unidentified.
+The Chevalley Jacobian makes this matrix invertible at a regular point. The [protected-derivation lemma](../work/hamiltonian-jet-independence.md) constructs formal characters \(\varepsilon_a\exp(\sum t_{i,m}\delta_{i,m+1})\) with an invertible Jacobian on all jets through any fixed order. Thus the Casimir jets are independent in actual cohomology. Lifting through the R-filtration proves independence of all ordered physical derivative monomials.
 
-## General proof route
+The [physical PBW synthesis](../work/physical-pbw-theorem.md) states every input and consequence. This replaces the earlier need for a full ultraviolet-to-free ring map or nonconstant quantum profile. The older [profile-probe attempt](../work/holomorphic-background-probe.md) remains useful for understanding why classical background substitution alone was insufficient.
 
-Three conditional criteria isolate meaningful next tasks.
+Independence gives \(\operatorname{ch}V\geq\prod_{i,m\geq0}(1-q^{d_i+m})^{-1}\) in ordinary dimensions. A matching physical upper bound proves strong generation. It does not determine the singular OPE coefficients.
 
-1. **Physical symbol map and character bound.** The R-filtration and its identification with the holomorphic-topological local product are now established below. Construct a map from this algebra to Cartan jets, sending the physical Casimir symbols to the basic invariant polynomials, or construct the weaker finite-jet probes described below. The proved jet independence then supplies a PBW lower bound. A matching ordinary dimension upper bound proves physical strong generation. Singular OPE identification remains a further task.
+## Finite rank identification
 
-2. **All Casimir correlators and character bound.** Establish equality of every vacuum meromorphic correlation function of the physical generators with the proposed simple W algebra, and an independent ordinary dimension upper bound. Invertible Gram matrices then force the normally ordered physical expressions to form a basis. The same correlators determine every mode product and relation. This proves both target clauses without assuming a general W-algebra uniqueness theorem.
+| Rank | Derivation |
+| --- | --- |
+| A1 | Stress-tensor Virasoro embedding at charge 25, simplicity, and character saturation. |
+| A2 | Physical dimensions through weight five force the spin-three self-OPE at charge 98; simplicity and the full character complete the identification. |
+| A3 | The highest-R symbol of the missing weight-six composite proves independence; skew symmetry controls the remaining spin-four self pole; known W4 classification applies. |
+| A4 | Mixed correlators supply the last weight-eight direction except at one coupling. A finite mode criterion proves closure on that locus as well. The exotic W5 branch contradicts independent Casimir products. |
+| A5 | Exact scalar projections and a two-channel determinant isolate two coupling endpoints. The interior satisfies a weight-eight mode criterion. At the endpoints, a lower W5 subalgebra closes; its exotic branch contradicts the Casimir ring and its principal branch gives an impossible weight-six quotient module. |
 
-3. **Physical Miura map and screening kernel.** Construct an injective conformal map from the full physical local cohomology to the appropriate Heisenberg space, show every image lies in the common screening kernel at the exact target parameter, and match the physical Casimirs to the Miura generators. Equality of the kernel with the specified W algebra then sandwiches the physical image between the same two algebras. This proves both clauses without an index.
+The complete proofs and assumptions are in [algebraic rigidity](../work/algebraic-rigidity.md), [rank three closure](../work/rank-three-closure.md), [rank four identification](../work/rank-four-identification.md), and [rank five identification](../work/rank-five-identification.md). The conclusions use the supplied mathematical classification/no-null results at the applicable ranks. They do not extrapolate low-rank uniqueness to general ADE.
 
-The first criterion is proved in [the jet note](../work/jet-symbol.md); the second and third are proved in [the construction note](../work/twisted-construction.md). These are sufficient conditions, not established physical constructions.
+The A5 endpoint contradiction is especially short after closure is established. The quotient has dimensions \((1,1,2)\) at weights six through eight and zero cubic charge. Its first two cubic descendants vanish, but the universal commutator
 
-## Physical obstacle
+\[
+[W_2,W_{-2}]-2[W_1,W_{-1}]=2L_0
+\]
 
-Tensor-branch restriction is not automatically a map on the chosen cohomology: \(\mathbb Q_\chi\) contains a special conformal supercharge broken by the tensor expectation value. The ultraviolet and free-tensor conformal charges also differ. Positivity identifies harmonic representatives but does not by itself make restriction multiplication-compatible or force exact classes to map to zero.
+would then annihilate a nonzero weight-six top. The [module note](../work/rank-five-minimal-module.md) proves this without a full minimal-module classification or division by the zero cubic charge.
 
-The [Poincaré tensor map](../work/poincare-tensor-map.md) advances beyond this obstruction. The preserved Poincaré charge has Hodge operator \(H-\mathcal L_1-2R\), equal to the original one. Lorentz spin forbids holomorphic derivative corrections to a primitive scalar's image in the leading free cohomology, fixing that image from its Casimir expectation values. The [product comparison](../work/holomorphic-topological-product.md) now identifies \(\operatorname{gr}_R V\simeq A_{\mathrm{HT}}\) directly: only the unlowered term of a twisted translate contributes at maximal R charge, and exact transverse translations make that ordinary product regular. This applies to arbitrary derivative composites without assuming strong generation or Omega-deformation flatness.
+## General A series target
 
-A supersymmetric matching operation preserving exact local relations remains unconstructed. The [holomorphic profile route](../work/holomorphic-background-probe.md) offers a weaker sufficient target: finite-jet supersymmetric linear probes with controlled leading free expectation values. Free tensors realize them exactly, and Lorentz spin fixes their candidate scalar symbols. Extending these probes to the interacting ultraviolet theory requires invariant source or boundary data and controlled clustering; substituting a complex classical profile alone does not establish a quantum Ward identity.
+The [universal-seed reduction](../work/universal-a-route.md) uses Linshaw's Theorem 5.2 and Remark 5.1. Ten OPEs involving recursively generated fields, with singular outputs of weight at most eight, suffice for a universal map to the physical subalgebra generated by the stress tensor and the cubic Casimir. The required parameter is
 
-The closest inspected route to all Casimir correlators is [Córdova–Jafferis, Section 6](https://arxiv.org/abs/1605.03997v1). Its argument explicitly assumes a proposed level-one complex-Toda/real-Toda duality from Section 5, formulated there for type A. Establishing only the vacuum chiral part of that duality, with the exact local insertion map, would be sufficient and narrower than proving the full nonchiral duality.
+\[
+c_N=4N^3-3N-1,\qquad
+\lambda_N=\frac1{4(N-2)(N+1)^2}.
+\]
 
-The [vacuum Toda calculation](../work/toda-vacuum-bridge.md) rules out simply choosing one apparent complex-Toda factor. At the round point its naive ordinary-Toda parameter would be \(b^2=2\), giving charge \(r+\tfrac92h^\vee\dim\mathfrak g\), rather than the target \(r+4h^\vee\dim\mathfrak g\). A conformal quotient cannot change this central charge. The exact boundary BRST reduction with its inherited integration cycle is therefore a substantive missing operation, even for the vacuum sector.
+At this nonsingular principal specialization, every proper kernel lies in the unique maximal graded ideal. The physical generated subalgebra therefore surjects onto the simple principal W algebra. Its character is bounded above by the physical character, which equals the principal PBW character, forcing equality everywhere. The actual Casimirs then generate by their indecomposable classes.
 
-Earlier DS arguments allow observables integrated over transverse directions, while the Ω-deformation analysis identifies the supercharge without computing the interacting local algebra. The inspected [2026 revision by Haouzi–Jeong](https://arxiv.org/html/2407.15990v2) gives a mechanism for q-deformed screening operators but does not supply the required physical injection or undeformed finite-ADE identification. Detailed source boundaries are recorded in [the construction note](../work/twisted-construction.md).
+The outstanding task is to establish the physical seed identities and the parameter. Neither central charge alone nor bounded character agreement fixes the parameter. The general completeness theorem does not silently supply those OPE identities.
+
+## Spectral input and exceptional regulator
+
+The [parity lemma](../work/physical-completeness.md) gives \(F\equiv2h\pmod2\) for every harmonic Schur state. Thus an exact integer-power index is an ordinary character even without a transverse fugacity. The supplied A-series localization formula and the inspected D-series formula provide the upper bounds when accepted as exact indices of the specified physical theory.
+
+The exceptional source originally extrapolates special elliptic-genus identities beyond computed charges. The [special-mass reduction](../work/exceptional-index-identity.md) shows that chargewise cancellation fixes these identities from the known perturbative term, without calculating every refined genus.
+
+The [central-pairing argument](../work/exceptional-goldstino-pairing.md) now proves the relevant cancellation for an honest physical supercharacter. At \(m=\pm\epsilon_-\), a neutral supercharge has anticommutator \(2K>0\) on every positive instanton-charge BPS sector. At \(m=\pm\epsilon_+\), another has anticommutator \(2E>0\) in each nonempty positive string sector. The resulting bounded odd unitary pairs bosonic and fermionic states, including genuine singular-sector states.
+
+This excludes arbitrary unpaired *physical* small-instanton states as a loophole. It does not force every coordinate-relative regularization to compute the same character: a gapped half-line counterexample in the note has a nonzero relative heat trace despite spectral pairing. The remaining strict comparison is between the symmetry-compatible character and the localized meromorphic exceptional genus. The [regulator note](../work/exceptional-index-regulator.md) records the corresponding geometric insertion condition and the known D-series continuum cancellation.
+
+## Other route and retained obstruction
+
+The [Toda analysis](../work/toda-vacuum-bridge.md) rules out simply selecting one apparent complex-Toda factor: at the round point its naive charge is wrong, and a conformal quotient cannot repair it. A contour-dependent quantum boundary BRST calculation remains a possible identification route. The [correlator reconstruction and screening criteria](../work/twisted-construction.md) remain valid sufficient conditions for the full target.
+
+The [jet note](../work/jet-symbol.md) also retains the failure of replacing the physical algebra by all Weyl-invariant Cartan jets: that ring already overcounts at weight four. The new protected-source proof establishes independence without making that replacement.
 
 ## Reproducible calculation
 
-[character.py](../work/character.py) computes exact coefficients of the candidate PBW product, retains repeated degrees, and compares \(A_1\) with the naive reflection-invariant jet algebra. It computes candidate algebraic dimensions, not the physical spectrum. From the repository root, use:
+The scripts compute algebraic candidates or finite physical correlator projections under their stated inputs; none is a stand-alone verifier of the universal ADE proposition.
 
-```sh
-uv run research/sixd-ade-chiral-algebra/work/character.py <family> <rank> [--cutoff <weight>] [--r-filtration]
-```
+* [character.py](../work/character.py) computes candidate PBW coefficients, repeated degrees, and additive R-filtration counts: `uv run research/sixd-ade-chiral-algebra/work/character.py <family> <rank> [--cutoff <weight>] [--r-filtration]`.
+* [rank-four-gram.py](../work/rank-four-gram.py) and [rank-four-mixed.py](../work/rank-four-mixed.py) reproduce the charge-484 projections and verify exact inversion crossing.
+* [rank-five-spectrum.py](../work/rank-five-spectrum.py) reproduces the charge-845 projections, the two-channel determinant, and both coupling endpoints. It was executed successfully; its mixed inversion residuals vanish exactly.
 
-The first batch ran \(A_1,A_2,D_4,E_8\) through weight eight. The computed \(A_2\) dimensions at weights zero through five are \((1,0,1,2,3,4)\), as used in the OPE proof. At weight four the \(A_1\) candidate has dimension two, while the naive invariant jet algebra has dimension three. The \(D_4\) run preserves the two independent degree-four primitives. The \(E_8\) run gives central charge \(29768\); this is a check of the formula, not evidence for physical completeness.
-
-The added R-filtration option counts the additive degree of candidate generators while derivatives preserve that degree. For \(A_3\), the three weight-six, R-degree-six monomials are the three Casimir products used in the proof. For \(A_4\), the candidate weight-eight subspace has dimension 29, distributed over R-degrees \(2,3,4,5,6,7,8\) as \((1,1,4,5,7,6,5)\). These are candidate counts, not a computation of the physical filtration or a proof of derivative independence.
-
-[rank-four-gram.py](../work/rank-four-gram.py), executed with `uv run research/sixd-ade-chiral-algebra/work/rank-four-gram.py`, reproduces the exact positive projection using Virasoro commutators and Ward identities. The calculation checks its Gram symmetry, known low-level block coefficients, and the nontrivial inversion crossing identity. Its largest matrix has dimension seven. The calculation establishes the stated finite norm; it does not claim an unbounded strong-generation theorem.
-
-[rank-four-mixed.py](../work/rank-four-mixed.py), executed with `uv run research/sixd-ade-chiral-algebra/work/rank-four-mixed.py`, reconstructs the mixed correlator from physical singular channels, solves its large-coordinate constraints, and verifies inversion crossing exactly. It yields the unique exceptional coupling and the nonzero spin-raising couplings there. The unbounded A4 conclusion uses the finite mode criterion, branch classification, simplicity, and full physical character in addition to these computations.
+The latter scripts run with `uv run <script-path>` and declare their SymPy dependency. The proofs combine their finite output with explicit mode identities, classification inputs, and all-weight character arguments.
 
 ## Continuation
 
-The successful finite mode criterion suggests recursive closure using successive spin-raising couplings for higher A-series theories; its extension and possible zero-coupling loci remain to be analyzed. In parallel, construct the supersymmetric finite-jet probes or the factorization-compatible tensor EFT map for the preserved Poincaré charge, now that the product comparison is proved. For exceptional type, identify the adjoint insertion on the small-instanton boundary and prove compatibility with the translation fermion factor, or establish the sufficient special-mass pole cancellation. The Toda route remains viable through an exact quantum boundary BRST calculation. None of these remaining tasks is replaced by additional central-charge or bounded-character checks.
+Prioritize the general A-series finite seed and parameter identification, using the new completeness result without assuming unproved OPE uniqueness. For D and E, seek an identification mechanism respecting repeated primitive degrees and the established physical generators. Resolve the exceptional localization/supercharacter comparison if it is not accepted as framework input. The protected contour response is the key new physical derivation to scrutinize when independent review is assigned; routine rechecking of unchanged arithmetic is unnecessary.

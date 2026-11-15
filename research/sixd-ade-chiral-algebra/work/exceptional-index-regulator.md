@@ -4,6 +4,8 @@ The special-mass pairing can be made exact for a broad class of algebraic equiva
 
 This continuation of [the special-mass analysis](exceptional-index-identity.md), dated 2026-11-15, does not claim a completed exceptional physical index proof. It replaces the general concern about noncompactness with a concrete algebraic condition and a concrete possible correction. The result awaits independent review.
 
+The subsequent [central-charge pairing argument](exceptional-goldstino-pairing.md) shows that the unrestricted boundary class below is not automatically physically admissible: an honest BPS supercharacter must carry a bounded Clifford pairing at the special mass. The residual comparison concerns a localization/relative-trace prescription, not arbitrary extra unpaired physical states.
+
 ## Generic equivariance does not remove every continuum
 
 [Hwang–Kim–Kim, arXiv:1607.08557v2](https://arxiv.org/html/1607.08557), Section 2.2, identifies an ADHM vector-multiplet scalar \(\varphi\) neutral under every chemical potential. It remains a flat direction even with generic rotation and mass fugacities. Section 3 distinguishes its escaping-instanton contribution from the physical instanton partition function through

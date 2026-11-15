@@ -2,6 +2,8 @@
 
 Status: forward exploration, 2026-11-15. Formal holomorphic tensor profiles give a sharper candidate test for physical Casimir-jet relations than a map on the entire operator algebra. The local supersymmetry and operator-symbol arguments are strong; a quantum functional implementing the profiles has not been constructed here.
 
+The subsequent [contour-source construction](holomorphic-source-construction.md) realizes the required formal characters without imposing a nonconstant physical background. The obstacles below remain valid for direct profile substitution, but are bypassed in the [physical PBW theorem](physical-pbw-theorem.md).
+
 ## Local profile
 
 Work near a regular Cartan point $a$ on the tensor branch and complexify the selected highest-weight scalar. Consider

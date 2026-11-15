@@ -2,6 +2,8 @@
 
 Status: forward exploration, 2026-11-15. This note advances the tensor-branch route beyond the conformal-supercharge obstruction in [physical-completeness.md](physical-completeness.md). It identifies a concrete mechanism for controlling operator corrections, but does not assert that the required exact UV-to-EFT cohomological map has been constructed.
 
+The later [protected-source construction](holomorphic-source-construction.md) bypasses a full matching map. Together with [the formal derivation lemma](hamiltonian-jet-independence.md), it yields the [physical PBW independence result](physical-pbw-theorem.md) under explicit descent and regular tensor-branch inputs. The unresolved map discussed below is therefore no longer required for that conclusion.
+
 ## Setup
 
 Use the Poincaré supercharge
