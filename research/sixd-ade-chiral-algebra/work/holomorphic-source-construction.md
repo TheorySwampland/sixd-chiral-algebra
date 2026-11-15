@@ -188,7 +188,7 @@ $$
 
 The finite-jet Jacobian is therefore block diagonal and invertible. The formal inverse function theorem shows that the images of any finite set of Casimir jets are algebraically independent. Thus a polynomial relation among those jets in $A$ is impossible. The parent exploration records this abstract Hamiltonian-jet implication separately.
 
-Combined with the previously derived product comparison, this gives a physical route to independence of all normally ordered derivative monomials in the prescribed Casimir images. Exact character upper bounds can then supply strong generation. Higher-spin OPE identification and the exceptional all-degree character remain separate questions.
+Combined with the previously derived product comparison, this gives physical independence of all normally ordered derivative monomials under the stated inputs. The [global index derivation](exceptional-global-index.md) supplies the matching upper bound across ADE on the physical-block factorization framework, proving strong generation. Higher-spin quantum OPE identification remains separate.
 
 ## Earlier source attempt
 

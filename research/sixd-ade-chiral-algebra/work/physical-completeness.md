@@ -2,7 +2,7 @@
 
 Status: exploratory derivation, 2026-11-15. The universal ADE conjecture is not proved here. The strongest new reduction is a parity lemma that converts even the one-variable physical index into an ordinary character when its expansion has only integral powers. The remaining issue is constructing the physical Casimir-generated subalgebra with enough independent states.
 
-The later [physical PBW theorem](physical-pbw-theorem.md) supplies the independent-state lower bound using protected contour sources and the standard regular tensor infrared theory. With the exact A/D index inputs discussed here, it proves strong generation. General singular-OPE identification remains separate; the parity and index qualifications below are unchanged.
+The later [physical PBW theorem](physical-pbw-theorem.md) supplies the independent-state lower bound using protected contour sources and the standard regular tensor infrared theory. The [global index argument](exceptional-global-index.md) supplies the upper bound across ADE on the standard factorization relation with physical local blocks, so strong generation follows on those inputs. General singular-OPE identification remains separate. The source-specific qualifications below accurately describe what the earlier papers themselves establish; the new index derivation does not recast their finite tests as a theorem from those papers.
 
 ## Source
 

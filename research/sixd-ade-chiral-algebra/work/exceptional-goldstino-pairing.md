@@ -4,6 +4,8 @@ The required special-mass zero has a stronger explanation than differentiating a
 
 The distinction that remains is between an actual physical supercharacter and a coordinate-relative or localization prescription for a divergent trace. The former vanishes by a representation-theoretic theorem; the latter need not, as an explicit counterexample below shows. This refines the possible boundary ambiguity in [the regulator note](exceptional-index-regulator.md). Status: derived research result dated 2026-11-15, awaiting independent review.
 
+The subsequent [global index derivation](exceptional-global-index.md) uses the standard factorization relation in its documented physical-block sense. On that framework input, this pairing theorem applies directly and yields the full ADE product after the finite Weyl–Gaussian evaluation. The relative-trace distinction below remains necessary if a different patch prescription is proposed or factorization itself is being proved.
+
 ## The central algebra fixes the pairing
 
 [Hwang–Kim–Kim, arXiv:1607.08557v2](https://arxiv.org/html/1607.08557), equations (2.1)–(2.3), displays the five-dimensional maximal supersymmetry algebra with instanton central charge
