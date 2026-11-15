@@ -12,7 +12,7 @@ Then the actual universal parameter is
 \boxed{\lambda_*=\frac{3c_N}{2Nn_3}.}
 \]
 
-Consequently the remaining general-A identification is equivalent to the physical normalization identity
+Consequently principal-parameter selection is equivalent to the physical normalization identity
 
 \[
 \boxed{
@@ -20,7 +20,7 @@ n_3=\frac{6c_N(N-2)(N+1)^2}{N}.
 }
 \]
 
-The identity for \(\lambda_*\) is derived below from the already established scalar second-pole comparison and a single universal seed. The boxed value for \(n_3\) is a target, not a newly proved physical result. This note is dated 2026-11-15; its new deductions await independent review and retain the physical inputs in the linked PBW and secondary-OPE notes.
+The identity for \(\lambda_*\) is derived below from the scalar second-pole comparison and a single universal seed. The boxed value for \(n_3\), originally isolated here as a target, now follows from [the all-rank Newton/Ward obstruction](a-principal-parameter.md). The direct physical branch-matching route remains distinct. This note is dated 2026-11-15; its new deductions await independent review and retain the physical inputs in the linked PBW and secondary-OPE notes.
 
 ## Scalar metric calculation
 
@@ -85,7 +85,7 @@ The calculation also works at \(N=3\), where \(p_4=p_2^2/2\) and the common poly
 
 This is stronger than a statement about arbitrary freely generated algebras: it uses the physical Cartan metric and the physical identification of each highest-R Casimir symbol. It does not yet fix \(a\). The coefficient \(c_N\) appears only in lower-R pieces of the displayed universal seed.
 
-## Remaining physical normalization
+## Physical normalization
 
 The physical degree-three half-BPS space is one-dimensional. Since \(P_3\) and the normalized \(W^3\) are primaries, they obey \(W^3=aP_3\), and hence
 
@@ -95,7 +95,7 @@ a^2n_3=\frac{c_N}{3}.
 
 Combining this with the metric identity proves \(\lambda_*=3c_N/(2Nn_3)\).
 
-The normalization of \(P_3\) is fixed by its vacuum function and the Cartan kinetic metric. Thus \(n_3\) is a meaningful physical datum; rescaling the cubic operator does not remove this remaining condition. The existing tensor-branch linking response determines gradient contractions of vacuum functions, but no argument in this unit currently identifies that response with the ultraviolet cubic two-point coefficient.
+The normalization of \(P_3\) is fixed by its vacuum function and the Cartan kinetic metric. Thus \(n_3\) is a meaningful physical datum; rescaling the cubic operator does not remove this condition. The tensor-branch linking response determines gradient contractions of vacuum functions, but does not by itself identify that response with the ultraviolet cubic two-point coefficient. The [subsequent partial-branch calculation](cubic-branch-recursion.md) obtains the required norm recursively if a specified improved stress/cubic matching preserves the physical pairings; that physical comparison remains unproved. The [Dunkl/Fischer scalar ansatz](dunkl-normalization.md) fails after its parameter is fixed by the stress norm.
 
 The principal parameter from the [universal reduction](free-a-identification.md) is \(1/[4(N-2)(N+1)^2]\). Substitution gives the target in the opening paragraph. There is a useful exact comparison with the free Cartan theory:
 
@@ -143,7 +143,7 @@ a^{2k-2}
 
 The entire prescribed symbol is polynomial in \(\lambda_*\), with no square-root choice and no \(c_N\) dependence. Any correction to its lift in the universal algebra must contain derivatives. The parity \(W^j\mapsto(-1)^jW^j\) makes their total derivative count even, so corrections begin at two derivatives.
 
-This gives a narrower mathematical target than classification of all truncation curves: determine whether the prescribed Cartan Newton relation admits a quantum singular lift at \((c_N,\lambda_*)\). The principal specialization supplies one such lift. Uniqueness of this lift has not been established here.
+This gives a narrower mathematical target than classification of all truncation curves: determine whether the prescribed Cartan Newton relation admits a quantum singular lift at \((c_N,\lambda_*)\). The principal specialization supplies one such lift. The subsequent [primitive Ward obstruction](a-principal-parameter.md) proves that its parameter is the only possible one, without solving every derivative coefficient of the lift.
 
 For \(N=8\), the first relation has weight nine. In the universal recursive basis, its required derivative-free part is
 

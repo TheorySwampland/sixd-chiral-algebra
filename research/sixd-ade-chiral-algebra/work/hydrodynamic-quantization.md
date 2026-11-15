@@ -103,4 +103,4 @@ The explicit \(N\) dependence disappears from these unrestricted low-degree metr
 
 ## Consequence
 
-The general identification now has a precise classical input and a precise remaining quantum problem. For A type, the finite universal-seed and principal-parameter route is available. For D and E, the deformation-theoretic target is an alternative to a very large direct Jacobi computation. Neither route may replace the missing quantum statement with the degree list, a central-charge match, or contractibility of the zero-jet base.
+The general identification has a precise classical input. The subsequent [A-series Ward obstruction](a-principal-parameter.md) and [D-series comparison](d-series-identification.md) complete those families under the retained physical inputs. For exceptional E type, the deformation-theoretic target remains an alternative to the finite seed-OPE comparisons. Neither route may replace the missing quantum statement with the degree list, a central-charge match, or contractibility of the zero-jet base.

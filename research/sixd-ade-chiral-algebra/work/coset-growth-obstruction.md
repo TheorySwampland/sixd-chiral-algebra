@@ -98,10 +98,10 @@ At \(\psi=0\), the central charge has a pole except in the constant \((n,m)=(0,1
 
 Therefore a point of this family at finite physical \((c_S,\lambda_*)\) has a finite parameter \(\psi\neq0,1\). At such a point a zero of the displayed denominator of \(\lambda\) cannot be canceled by its numerator. Finiteness of \(\lambda_*\) excludes that pole. The source's universal-image specialization then applies. Possible enlargement of the actual coset is harmless: the image still embeds in the same ambient algebra, which is all the growth proof uses.
 
-## Consequence for the remaining A problem
+## Consequence for A parameter selection
 
 The [fixed-fiber argument](free-a-identification.md) supplies a universal quotient with first monic relation in weight \(N+1\). Its invariant pairing has no radical through weight \(N\) and a one-dimensional radical at weight \(N+1\). An irreducible determinant component through the physical point therefore has, generically, the same first monic truncation and type \(\mathcal W(2,\ldots,N)\): the nonvanishing lower determinants and a nonzero corank-one adjugate entry persist on an open neighborhood of that component.
 
 If that component is one of the established hook-coset curves, its generic top weight must be \(S=N\). The argument above eliminates every nonprincipal choice. Thus a nonprincipal physical solution would require a truncation component outside that established family, rather than merely another member of the known family at a special level.
 
-This is not a proof that such a component cannot exist. The exhaustion question is explicitly open in the cited source. The alternative [cubic-norm reduction](a-cubic-normalization.md) targets one physical coefficient directly and does not depend on exhaustion. The finite BP character calculation for A6 remains a separate, sharper low-weight check; it is not needed for this asymptotic exclusion lemma.
+This growth argument alone is not a proof that such a component cannot exist. The exhaustion question is explicitly open in the cited source. The subsequent [Newton/Ward argument](a-principal-parameter.md) selects the physical principal parameter without resolving that classification problem. The finite BP character calculation for A6 remains a separate, sharper low-weight check; it is not needed for this asymptotic exclusion lemma.
