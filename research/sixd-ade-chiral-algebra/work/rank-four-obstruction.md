@@ -1,6 +1,6 @@
 # Rank-four obstruction
 
-Date: 2026-11-15. Status: a conditional exclusion of the nonprincipal \(\mathcal W(2,3,4,5)\) branch and a positive finite Gram projection for one previously undetermined direction; physical closure is not proved. This is a forward research result pending independent review.
+Date: 2026-11-15. This note proves a conditional exclusion of the nonprincipal \(\mathcal W(2,3,4,5)\) branch and a positive finite Gram projection. The closure gap identified here is subsequently resolved by [the mixed calculation](rank-four-mixed.md) and [finite mode criterion](mixed-relation-route.md), combined in [the conditional A4 identification](rank-four-identification.md). The deductions await independent review.
 
 ## Physical setting
 

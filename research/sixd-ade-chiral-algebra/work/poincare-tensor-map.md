@@ -72,7 +72,7 @@ This suggests a direct way to control contact terms under the tensor-branch flow
 
 A matching operation on the full complexes of observables, compatible with separated factorization up to homotopy, would make this an actual algebra map on cohomology. It would not require an arbitrary coincident-point subtraction scheme. This substantially sharpens the contact-term issue: the task is to construct or justify this specific factorization-compatible map, not to prove a naive equality of unrenormalized coincident products.
 
-The relation between this product and $\operatorname{gr}_R$ of the chiral normal product still needs a direct six-dimensional argument. Equality of the two Hodge kernels alone is a vector-space statement and does not establish this multiplication comparison.
+The subsequent [holomorphic-topological product proof](holomorphic-topological-product.md) establishes the relation to $\operatorname{gr}_R$ of the chiral normal product using R-selection, transverse Ward identities, and locality. Equality of Hodge kernels alone would not suffice; that proof supplies the required multiplication argument.
 
 ## Formal deformation
 
@@ -104,4 +104,4 @@ More sharply, [Wang–Williams, arXiv:2407.08667v3](https://arxiv.org/html/2407.
 
 The new route has genuine content. The preserved Poincaré charge removes the previous symmetry obstruction; Lorentz spin controls primitive-operator derivative corrections; transverse factorization offers a specific way to make matching multiplicative; and regular-vev formal geometry gives the PBW lower bound once matching exists.
 
-The route currently remains conditional on the six-dimensional product comparison and the supersymmetric local-observable matching theorem, with a sufficiently controlled target completion. Ordinary tensor-branch EFT lore determines the free low-energy fields and the scalar vacuum values, but by itself does not explicitly supply this map on all ultraviolet cohomological relations. Establishing these operations would prove physical PBW independence. Combining that result with an exact ordinary-character upper bound would prove physical strong generation, independently of solving the higher-spin OPE identification.
+The product comparison is now proved in [the dedicated note](holomorphic-topological-product.md). The route remains conditional on supersymmetric matching of local observables, with a sufficiently controlled target completion. Ordinary tensor-branch EFT lore determines the free low-energy fields and scalar vacuum values, but by itself does not explicitly supply this map on all ultraviolet cohomological relations. The weaker [finite-jet probe criterion](holomorphic-background-probe.md) could replace a full matching map. Either construction would prove physical PBW independence; an exact ordinary-character upper bound would then prove strong generation, separately from higher-spin OPE identification.
