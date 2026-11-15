@@ -1,0 +1,1121 @@
+\documentclass[12pt]{article}
+\usepackage{comment}
+\usepackage{textcomp}
+\usepackage{chetnew}
+\usepackage{amssymb,amsmath,amsfonts,mathrsfs,braket}
+\usepackage[utf8]{inputenc}
+\usepackage{graphicx,longtable,afterpage}
+\usepackage{cleveref}
+
+
+\usepackage{cancel}
+
+\usepackage[backend=biber,style=numeric-comp,sorting=none]{biblatex}
+\addbibresource{6dWalgebra.bib}  % Make sure this matches your file
+
+\usepackage{floatrow}
+% Table float box with bottom caption, box width adjusted to content
+\newfloatcommand{capbtabbox}{table}[][\FBwidth]
+
+% To do notes
+
+%\draftmode %Comment this for labels on the right margin to go away.
+
+\renewcommand{\d}[1]{\ensuremath{\operatorname{d}\!{#1}}}
+\newcommand{\note}[2]{\noindent{\bf{\footnotesize [{\sc #1}} -- {\footnotesize #2]}}}
+\def\one{{\,\hbox{1\kern-.8mm l}}}
+
+\newcommand{\nn}{\nonumber}
+\newcommand{\bz}{\bar{z}}
+\newcommand{\pd}{\partial}
+\newcommand{\rank}{\text{rank}}
+\newcommand{\Sp}{\mathrm {Sp}}
+\newcommand{\SO}{\mathrm {SO}}
+\newcommand{\SU}{\mathrm {SU}}
+\newcommand{\U}{\mathrm U}
+\newcommand{\Tr}{\mathrm{Tr}}
+\newcommand{\CH}{\mathcal{H}}
+\newcommand{\CC}{\mathcal{C}}
+\newcommand{\CO}{\mathcal{O}}
+\newcommand{\CT}{\mathcal{T}}
+\newcommand{\CI}{\mathcal{I}}
+\newcommand{\CN}{\mathcal{N}}
+\newcommand{\CS}{\mathcal{S}}
+\newcommand{\CM}{\mathcal{M}}
+\newcommand{\COb}{{\bar{\mathcal{O}}}}
+\newcommand{\CTb}{{\bar{\mathcal{T}}}}
+\newcommand{\COind}[1]{\CO_{#1_1\hspace{-0.8pt}\ldots#1_j;\,
+  \dot{#1}_1\hspace{-0.8pt}\ldots\dot{#1}_\jb}}
+\newcommand{\COindb}[1]{\COb_{#1_1\hspace{-0.8pt}\ldots#1_\jb;\,
+  \dot{#1}_1\hspace{-0.8pt}\ldots\dot{#1}_j}}
+\newcommand{\Qb}{{\bar{Q}}}
+\newcommand{\qb}{{\bar{q}}}
+\newcommand{\jb}{{\bar{\jmath}}\hspace{0.9pt}}
+\newcommand{\thetab}{{\bar{\theta}}}
+\newcommand{\etab}{{\bar{\eta}}}
+\newcommand{\alphad}{{\dot{\alpha}}}
+\newcommand{\betad}{{\dot{\beta}}}
+\newcommand{\xup}{{\text{x}}}
+\newcommand{\vev}[1]{\langle #1\rangle}
+\newcommand{\Vev}[1]{\left\langle #1\right\rangle}
+\newcommand{\dfour}{d^{\hspace{0.5pt}4}\hspace{-0.5pt}}
+\newcommand{\dtwo}{d^{\hspace{0.5pt}2}\hspace{-0.5pt}}
+\newcommand{\osbx}[2]{x_{#1\hspace{1pt}}{\!}^{#2}}
+\newcommand{\QQ}{\mathcal Q}
+\newcommand{\QS}{\mathcal S}
+\newcommand{\RR}{\mathcal R}
+\newcommand{\Qt}{\tilde{\QQ}}
+\allowdisplaybreaks
+\newcommand{\fp}{\mathfrak{p}}
+\newcommand{\fq}{\mathfrak{q}}
+\newcommand{\ft}{\mathfrak{t}}
+\def\czeta{\vcenter{\hbox{$\scriptstyle\zeta$}}}
+\def\zprod#1#2{\ooalign{\hidewidth$#1\czeta$\hidewidth\cr$#1\prod$\cr}}
+\DeclareMathOperator*\ZProd{\mathpalette\zprod\relax}
+
+\def\makeatletter{\catcode`\@=11}% 11:letter
+\makeatletter
+\def\mathbox#1{\hbox{$\m@th#1$}}%
+\def\math@ccstyles#1#2#3#4#5#6#7{{\leavevmode
+      \setbox0\mathbox{#6#7}%
+      \setbox2\mathbox{#4#5}%
+      \dimen@ #3%
+      \baselineskip\z@\lineskiplimit#1\lineskip\z@
+      \vbox{\ialign{##\crcr
+             \hfil \kern #2\box2 \hfil\crcr
+             \noalign{\kern\dimen@}%
+             \hfil\box0\hfil\crcr}}}}
+\def\mathaccstyles{\math@ccstyles\maxdimen}
+\def\maththroughstyles{\math@ccstyles{-\maxdimen}}
+\def\unity%
+ {\maththroughstyles{.45\ht0}\z@\displaystyle {\mathchar"006C}\displaystyle 1}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Vasilis' defs
+
+\def\AA{{\cal A}}
+\def\BB{{\cal B}}
+\def\CC{{\cal C}}
+\def\DD{{\cal D}}
+\def\EE{{\cal E}}
+\def\FF{{\cal F}}
+\def\GG{{\cal G}} 
+\def\HH{{\cal H}}
+\def\II{{\cal I}}
+\def\JJ{{\cal J}}
+\def\KK{{\cal K}}
+\def\LL{{\cal L}}
+\def\MM{{\cal M}}
+\def\NN{{\cal N}}
+\def\OO{{\cal O}}
+\def\PP{{\cal P}}
+\def\QQ{{\cal Q}}
+\def\RR{{\cal R}}
+\def\SS{{\cal S}}
+\def\TT{{\cal T}}
+\def\UU{{\cal U}}
+\def\VV{{\cal V}}
+\def\WW{{\cal W}}
+\def\XX{{\cal X}}
+\def\YY{{\cal Y}}
+\def\ZZ{{\cal Z}}
+
+\def\IR{{\mathbb R}}
+\def\IT{{\mathbb T}}
+\def\IC{{\mathbb C }}
+\def\IZ{{\mathbb Z}}
+\def\IH{{\mathbb H}}
+
+\def\E{{\boldsymbol E}}
+\def\R{{\RR}}
+\def\L{{\boldsymbol \lambda}}
+
+\def\tts{{$tt^*$ }}
+\def\half{{\frac{1}{2}}}
+
+\def\Tr{{\rm {Tr}}}
+\def\ii{{\bf i}}
+\def\d{{\partial}}
+\def\p{{\partial}}
+\def\time{{\tau}}
+
+\def\s{{\sigma}}
+
+\def\r{{\mathfrak r}}
+\def\q{{\mathfrak q}}
+\def\qq{{\boldsymbol q}}
+
+\def\beq{\begin{equation}}
+\def\eeq{\end{equation}}
+\newcommand{\bea}{\begin{eqnarray}}
+\newcommand{\eea}{\end{eqnarray}}
+\def\bal{\begin{align}}
+\def\eal{\end{align}}
+
+
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+
+\preprint{\hfill QMUL-PH-25-08}
+
+\title{\vspace{-1.cm} 
+The $\mathcal{W}$-algebra bootstrap of 6d $\mathcal{N}=(2,0)$ theories} 
+
+\author{
+ Mitchell~Woolley$^{a,\clubsuit}$}
+
+\affiliation{
+$^a$ Centre for Theoretical Physics, Department of Physics and Astronomy\\ Queen Mary University of London, London E1 4NS, UK \vspace{0.3cm} $ $ \\
+\vspace{0.3cm} $ $
+
+
+%\emails
+\vspace{0.3cm}
+{\tt \small
+$^\clubsuit$mitchell.woolley@qmul.ac.uk}}
+
+\abstract{6d (2,0) SCFTs of type $\mathfrak{g}$ have protected subsectors that were conjectured in \cite{Beem:2014kka} to be captured by $\WW_\mathfrak{g}$ algebras. We write down the crossing equations for mixed four-point functions $\langle S_{k_1} S_{k_2}S_{k_3}S_{k_4}\rangle$ of 1/2-BPS operators $S_{k_i}$ in 6d (2,0) theories and detail how a certain twist reduces this system to a 2d meromorphic CFT multi-correlator bootstrap problem. We identify the relevant 6d (2,0) $\WW$-algebras of type $\mathfrak{g} = \{A_{N-1},D_N\}$ as truncations of $\WW_{1+\infty}$ and solve OPE associativity conditions for their structure constants, both using $\texttt{OPEdefs}$ and the holomorphic bootstrap of \cite{Headrick:2015gba}. With this, we solve the multi-correlator bootstrap for twisted 6d four-point correlators $\FF_{k_1k_2k_3k_4}$ involving all $S_{k_i}$ up to $\{k_i\}=4$ and extract closed-form expressions for 6d OPE coefficients.  We describe the implications of our CFT data on conformal Regge trajectories of the (2,0) theories and finally, demonstrate the consistency of our results with protected higher-derivative corrections to graviton scattering in M-theory on $AdS_7\times S^4/\mathbb{Z}_\mathfrak{o}$.} 
+
+
+\date{\today}
+
+
+\begin{document}
+
+\maketitle
+
+
+\hypersetup{pageanchor=true}
+
+\setcounter{tocdepth}{2}
+
+\toc
+
+\newpage
+
+\section{Introduction}
+\label{intro}
+
+The 6d $\NN=(2,0)$ superconformal field theories (SCFTs) hold a distinguished place in the space of quantum field theories (QFTs), both as non-Lagrangian, strongly-interacting SCFTs of maximal dimension and as a window into quantum aspects of M-theory. The existence of 6d (2,0) theories was deduced in \cite{Witten:1995zh} from a decoupling limit of type IIB string theory on ADE orbifold singularities, which implied their classification by a simply-laced Lie algebra $\mathfrak{g}=\{A_{N-1},D_N,E_6,E_7,E_8\}$. The $A_{N-1}$ theories were recognized in \cite{Strominger:1995ac} as the infrared limit of the worldvolume theory of $N$ coincident M5 branes which, along with the $D_N$ theories were identified as early examples of the AdS/CFT correspondence with duality to M-theory on $AdS_7\times S^{4}/\mathbb{Z}_\mathfrak{o}$ for $\mathfrak{o}=1,2$ \cite{Maldacena:1997re,Witten:1998xy,Aharony:1998rm}. Since then, the (2,0) theories have maintained their prominence and mystique by rationalizing a vast web of dualities among supersymmetric QFTs in lower dimensions, while remaining inaccessible directly via traditional field theory techniques.
+\par
+Lacking a Lagrangian formulation, the 6d (2,0) theories are studied naturally through the lens of the conformal bootstrap, which views conformal field theories (CFTs) abstractly as an algebra of local operators parameterized by a set of CFT data. In analogy to the discovery in 4d $\NN=2$ SCFTs in \cite{Beem:2013qxa}, the authors of \cite{Beem:2014kka} demonstrated that the algebra of 6d (2,0) operators admits a closed subalgebra isomorphic to that of a 2d chiral algebra. It was conjectured that the 2d chiral algebra of a 6d (2,0) theory of type $\mathfrak{g}$ is in fact a $\WW_\mathfrak{g}$ algebra with a central charge given by the 6d anomaly polynomial $c_\mathfrak{g}$. This construction implies that for these special protected 6d operators, we inherit an infinite set of CFT data from these solveable, yet non-trivial 2d meromorphic CFTs. 
+\par
+This discovery jump-started the numerical superconformal bootstrap program for 6d $(2,0)$ theories using the linear and semi-definite programming strategies born out of the revival of the conformal bootstrap \cite{Rattazzi:2010yc,Simmons-Duffin:2015qma}. The authors of \cite{Beem:2015aoa} initiated this for four-point functions $\langle S_2S_2S_2S_2\rangle$ of 1/2-BPS superconformal primaries $S_2$ of the 6d stress tensor multiplet\footnote{The correlator $\langle S_2S_2S_2S_2\rangle$ was later revisited in \cite{Alday:2022ldo} using semidefinite programming with higher precision as well as using alternative conceptual and numerical strategies in \cite{Lemos:2021azv,Kantor:2022epi}.}. Without additional input, numerical bootstrap constraints on $\langle S_2S_2S_2S_2\rangle$ apply universally to any 6d (2,0) theory with a stress tensor. Moreover, the protected $\WW$-algebra type CFT data entering in this correlator is restricted to the universal Virasoro sector and could have even been computed without a chiral algebra interpretation. 
+\begin{comment}
+    You'd use the twist to find a twisted correlator and then compare with the block decomposition of the protected function $h$ introduced in Sokatchev et. al.
+\end{comment}
+This situation changes when we consider more general four-point functions of 1/2-BPS operators $\langle S_{k_1}S_{k_2}S_{k_3}S_{k_4}\rangle$, where the spectrum of $S_{k_i}$ will depend on $\mathfrak{g}$ and the infinite set of protected CFT data provided by $\WW_\mathfrak{g}$ are non-trivial functions of 6d central charge $c_\mathfrak{g}$. The latter data could either be compared with numerical bounds or inputted into the bootstrap to obtain sharper bounds on the remaining data.
+\begin{comment}
+The power of the $\WW$-algebra was used in \cite{Chester:2018dga}, where the authors used the $A_{N-1}$ theories' $\WW_N$ algebra to recover the known $R^4$ higher derivative correction to the 11d supergraviton amplitude in M-theory. The conjecture of \cite{Beem:2014kka} also accommodated defect operators
+
+Other work involving the $\WW$-algebra correspondence includes \cite{Cordova:2016cmu}, where the authors made contact between 6d (2,0) $\WW_\mathfrak{g}$ algebras and the Toda field theories that arise in the AGT correspondence \cite{Alday:2009aq}. More recently, the authors of \cite{Heckman:2024erd} used moduli space EFT and large-charge expansions to compute the CFT data of composite operators in the $A_1$ theory, which corresponds to the $\WW_2=$ Virasoro algebra with central charge 25.
+
+\textcolor{red}{to our knowledge, the full $\WW$-algebra has not been used to constrain the numerical bootstrap.}
+
+
+\end{comment}
+\par
+The aim of this work is to compute explicit 6d (2,0) CFT data using meromorphic CFT and the vertex operator algebra (VOA) bootstrap. We achieve this by studying the system of eight non-trivial four-point functions of 1/2-BPS operators $\langle S_{k_1}S_{k_2}S_{k_3}S_{k_4}\rangle$ up to and including $\{k_{i}\}=4$. Along the way, we outline the structure of the multi-correlator bootstrap for (2,0) theories and address several technicalities. We also elaborate on the $\WW_\mathfrak{g}$-algebra conjecture for the $\mathfrak{g}=D_N$ family of (2,0) theories and use this to demonstrate the consistency of the $\WW$-algebra conjecture and perturbative M-theory for both families of holographic 6d (2,0) theories.
+
+To this end, our paper is organized as follows. In Section \ref{setup}, we review the form of four-point correlation functions $\GG_{k_1k_2k_3k_4}$ of non-identical 1/2-BPS operators $S_{k_i}$ in 6d (2,0) theories and their (super)conformal block decompositions. We describe the consequences of $\mathfrak{osp}(8^*|4)$ selection rules and physical considerations on the $S_p\times S_q$ OPE and use crossing symmetry to formulate the mixed correlator bootstrap equations.
+\par
+In Section \ref{6dWalgebraconjecture}, we demonstrate the twist that reduces the superconformal Ward identities to a holomorphicity constraint on the twisted correlator $\FF_{k_1k_2k_3k_4}$. We list the 6d operators that survive this procedure and explicitly twist an arbitrary mixed correlator superblock decomposition, presenting useful technical results along the way. The result is a global $SL(2,\mathbb{R})$ block decomposition involving 6d CFT data that can be directly compared with that of a chiral algebra.
+\par
+In Section \ref{Wg}, we elaborate on the particular $\WW_\mathfrak{g}$ algebras that were conjectured in \cite{Beem:2014kka} to be associated with 6d (2,0) theories of type $\mathfrak{g}$. We outline the VOA bootstrap method needed to compute OPE data beyond the universal Virasoro sector and demonstrate how both 6d (2,0) $\WW_\mathfrak{g}$ algebras of type $A_{N-1}$ and $D_N$ arise naturally from a particular parameter choice of the truncations of $\WW_{1+\infty}$. Our discussion of $\WW_{D_N}$ includes the explicit CFT datum $C^4_{44}(D_N)$ and Pfaffian operator that, via the 6d (2,0) theory, will encode quantum properties of $N$ M5 branes on a $\mathbb{Z}_2$ orbifold.
+\par
+In Section \ref{6ddata}, we use the holomorphic bootstrap method of \cite{Headrick:2015gba} to reformulate $\WW_\mathfrak{g}$ algebra four-point correlators into closed-form expressions involving minimal low-lying data. We compare this with our twisted 6d superblock expansion and extract 6d CFT data. Our data suggests generalizations of the conformal Regge trajectories discussed in \cite{Lemos:2021azv} and we use it to make predictions for trajectories in $\langle S_3S_3S_pS_p\rangle$.
+\par
+In Section \ref{Mtheory}, we make contact with 6d (2,0) theories' holographic relation to M-theory. After describing perturbative supergraviton scattering in M-theory on $\mathbb{R}^{11}$, we recall how compactification on $AdS_7\times S^4/\mathbb{Z}_\mathfrak{o}$ recasts this EFT expansion in terms of the 6d (2,0) central charge $c_\mathfrak{g}$. With this, we demonstrate the consistency of the large-$c_\mathfrak{g}$ expansion of all $\WW_\mathfrak{g}$ type 6d data with protected higher derivative terms in the effective action on $AdS_7$.
+\par
+Several technical results are relegated to Appendices and an ancillary \texttt{Mathematica} file. Our conventions for 6d superblocks are reviewed in Appendix \ref{superblockconventions}, while Appendix \ref{VOAbootstrapconstraints} includes all of the VOA bootstrap relations needed in the main text, plus results for the exceptional 6d (2,0) theories of type $\mathfrak{g}=E_6,E_7,E_8$, obtained from the Jacobi identies $(W_iW_jW_k)$ for low $i,j,k>2$, as explained in Section \ref{Wg}. Our ancillary \texttt{Mathematica} file presents all twisted correlators $\FF_{k_1k_2k_3k_4}$ up to $\{k_i\}=4$, the 6d data we computed therefrom, and more VOA bootstrap relations.
+
+\section{Mixed four-point functions in 6d (2,0) theories}
+\label{setup}
+We begin by reviewing the mixed four-point functions of 1/2-BPS superconformal primaries that are central to this work. After describing the constraints that the 6d $\mathcal{N}=(2,0)$ superconformal algebra $\mathfrak{osp}(8^*|4)$ imposes on these correlators, we interpret the selection rules and use crossing symmetry to write down the mixed correlator bootstrap equations. 
+
+\subsection{Four-point functions of $1/2-$BPS operators}
+We will be concerned with four-point functions of 1/2-BPS superconformal primary operators $S_k$. These are $\mathfrak{so}(6)$ scalars with $\Delta=2k$ and transform in the $[k,0]$ of $\mathfrak{so}(5)_R$, where $k\in\mathbb{N}$. The operator $S_1$ is the free scalar accounting for the center of mass degree of freedom of the M5 branes and decouples from the interacting theories we will study. The lowest dimension 1/2-BPS scalar in interacting theories is $S_2$, which is the superconformal primary of the stress tensor multiplet with $\Delta=4$. Unlike $S_k$ for $k>2$, $S_2$ exists universally in all local 6d (2,0) theories. In this work, we will consider mixed four-point functions involving $S_k$ with $2\leq k\leq 4$, although $S_3$ will be absent from $D_{N>3}$ theories. We can treat $S_k$ as a rank-$k$ traceless symmetric product of the $[1,0]$ of $\mathfrak{so}(5)_R$, which we denote by $S_{I_1\dots I_k}(x)$, where $I_i=1,\dots 5$. As is standard in the superconformal bootstrap, we will contract $S_{I_1\dots I_k}(x)$ with auxiliary complex $SO(5)_R$ polarization vectors $t^I$:
+\begin{align}
+    S_k(x,t)\equiv S_{I_1\dots I_k}(x)t^{I_1}\cdots t^{I_k}.
+\end{align}
+This transfers $\mathfrak{so}(5)_R$ representation theoretical information into polynomials of products of $t^{I_i}$, where tracelessness is encoded by the null condition $t^It_I=0$.
+\begin{comment}
+It will be useful later to observe that this null constraint  effectively eliminates two complex degrees of freedom, allowing us to express $t^I$ in terms of an unconstrained $SO(3)$ vector $y^i$ by writing \cite{Dolan:2004mu}
+\begin{align}
+t^I=\left(y^a,\frac{1}{2}\left(1-y^by_b\right),\frac{i}{2}\left(1+y^by_b\right)\right), \hspace{1cm} a,b=1,2,3.
+\end{align}
+\par
+\end{comment}
+Constraints from $\mathfrak{osp}(8^*|4)$ superconformal symmetry allow us to factorize four-point functions of 1/2-BPS operators into a kinematic factor and a dynamical function $\mathcal{G}_{k_1k_2k_3k_4}$. We adapt the 3d $\mathcal{N}=8$ and 4d $\mathcal{N}=4$ conventions of \cite{Agmon:2019imm} and \cite{Bissi:2020jve} to 6d $\mathcal{N}=(2,0)$ by writing our four-point function as\footnote{Our kinematic factor does not vary between ``Case I" and ``Case II" kinematics, as defined in e.g. \cite{Alday:2020dtb,Behan:2021pzk}. Instead, we will later compensate for negative powers of $t_{14}$ in ``Case II" by including appropriate powers of $\tau$ in $\mathcal{G}_{k_1k_2k_3k_4}$, following the 4d $\mathcal{N}=4$ analogy in \cite{Nirschl:2004pa}.} 
+\begin{align}
+    \langle S_{k_1}(x_1,t_1)S_{k_2}(x_2,t_2)S_{k_3}(x_3,t_3)S_{k_4}(x_4,t_4) \rangle =&\; \nonumber \\
+    \left(\frac{t_{12}}{x^4_{12}}\right)^{\frac{k_1+k_2}{2}}
+    \left(\frac{t_{34}}{x^4_{34}}\right)^{\frac{k_3+k_4}{2}}
+    \left(\frac{t_{14}}{t_{24}}\right)^{\frac{k_{12}}{2}}&\;
+    \left(\frac{t_{12}t_{34}}{t_{14}t_{24}}\right)^{\frac{k_{34}}{2}}
+    \left(\frac{x_{14}^4x_{24}^4}{x_{12}^4x_{34}^4}\right)^{\frac{k_{34}}{2}}\mathcal{G}_{k_1k_2k_3k_4}(U,V;\sigma,\tau),
+\label{eq:full4pt}
+\end{align}
+ where we consider operator orderings with $k_1,k_2,k_3\leq k_4$ and we define $x_{ij}=x_i-x_j$, $t_{ij}=t_i\cdot t_j$, and $k_{ij}=k_i-k_j$. The dynamical function $\mathcal{G}_{k_1k_2k_3k_4}$ depends on conformal cross-ratios $U$ and $V$ and $\mathfrak{so}(5)_R$ cross-ratios $\sigma$ and $\tau$ defined by
+ \begin{align}
+    U=\frac{x_{12}^2x_{34}^2}{x_{13}^2x_{24}^2},\;\;\;\;V=\frac{x_{14}^2x_{23}^2}{x_{13}^2x_{24}^2},\;\;\;\;\sigma=\frac{t_{13}t_{24}}{t_{12}t_{34}},\;\;\;\;\tau=\frac{t_{14}t_{23}}{t_{12}t_{34}}.
+\end{align}
+ This organization implies that $\mathcal{G}_{k_1k_2k_3k_4}$ is a polynomial in $\sigma, \tau$ of degree min$\{k_i\}$, modulo a factor $\tau^{\frac{1}{2}\left(k_2+k_3-k_1-k_4\right)}$ that we include for kinematical configurations satisfying $k_1+k_4<k_2+k_3$. The latter subtlety will become important when we study the correlator $\langle S_2S_4S_4S_4\rangle$.
+\par 
+The bosonic subalgebra of $\mathfrak{osp}(8^*|4)$ allows us to decompose $\mathcal{G}_{k_1k_2k_3k_4}$ into a basis of exchanged $\mathfrak{so}(5)_R$ representations. The allowed irrep exchanges in the OPE $S_{k_1}\times S_{k_2}$ are given by the $\mathfrak{so}(5)_R$ tensor product
+\begin{align}
+    [k_1,0]\otimes [k_2,0]=\bigoplus_{m=0}^{\text{min}\{k_1,k_2\}} \bigoplus_{n=0}^{\text{min}\{k_1,k_2\}-m} [k_1 + k_2-2(m+n), 2 n].
+\end{align}
+\par
+Focusing on the $s$-channel, the admissible $\mathfrak{so}(5)_R$ 
+irreducible representations (irreps) exchanged in $\mathcal{G}_{k_1k_2k_3k_4}$ are captured by $([k_1,0]\otimes [k_2,0])\cap([k_3,0]\otimes [k_4,0])$. We can decompose $\mathcal{G}_{k_1k_2k_3k_4}$ into these representations by writing 
+\begin{align}
+    \mathcal{G}_{k_1k_2k_3k_4}(U,V;\sigma,\tau)=\tau^{\delta}\sum_{m=\frac{k_1+k_2-2\text{min}\{k_i\}}{2}}^{\frac{k_1+k_2}{2}} \sum_{n=\frac{k_1+k_2-2\text{min}\{k_i\}}{2}}^{m} Y_{mn}^{\frac{|k_{12}-k_{34}|}{2},\frac{|k_{23}-k_{14}|}{2}}(\sigma,\tau) A_{mn}^{k_{12},k_{34}}(U,V).
+\label{eq:blockdecomp}
+\end{align}
+The functions $Y_{mn}^{a,b}(\sigma,\tau)$ are eigenfunctions of the $\mathfrak{so}(5)_R$ quadratic Casimir associated with exchanged irreps $[2n,2(m-n)]$. They are polynomials in $\sigma$ and $\tau$ of degree $m-\frac{a+b}{2}$ and can be computed as reviewed in Appendix \ref{superblockconventions}. The exponent $\delta$ is 
+\begin{align}
+    \delta=
+    \begin{cases}
+        0 \;\;\;& k_1+k_4\geq k_2+k_3,\\ \frac{k_2+k_3-k_1-k_4}{2} \;\;\;& k_1+k_4 < k_2+k_3,
+    \end{cases}
+\end{align}
+and serves to cancel negative powers of $t_{14}$ in the kinematic factor, as described in \cite{Nirschl:2004pa}.
+We can then take the $s$-channel OPEs $S_{k_1}\times S_{k_2}$ and $S_{k_3}\times S_{k_4}$ and expand $A_{mn}^{k_{12},k_{34}}(U,V)$ in 6d bosonic conformal blocks $G_{\Delta,l}^{\Delta_{12},\Delta_{34}}(U,V)$ as 
+\begin{align}
+    A_{mn}^{k_{12},k_{34}}(U,V)=U^{k_{34}}\sum_{\Delta,l}\lambda_{k_1k_2\mathcal{O}_{\Delta,l,mn}}\lambda_{k_3k_4\mathcal{O}_{\Delta,l,mn}}G_{\Delta,l}^{\Delta_{12},\Delta_{34}}(U,V).
+\label{eq:Ablockdecomp}
+\end{align}
+
+The fermionic subalgebra of $\mathfrak{osp}(8^*|4)$ imposes additional constraints which are captured by the superconformal Ward identities \cite{Dolan:2004mu}
+\begin{align}
+    \left(z\partial_z-2\alpha\partial_\alpha\right)\mathcal{G}_{k_1k_2k_3k_4}\left(z,\bar z;\alpha,\bar \alpha\right)\bigg|_{\alpha\rightarrow z^{-1}}=\left(\bar{z}\partial_{\bar{z}}-2\bar{\alpha}\partial_{\bar{\alpha}}\right)\mathcal{G}_{k_1k_2k_3k_4}\left(z,\bar z;\alpha,\bar \alpha\right)\bigg|_{\bar{\alpha}\rightarrow \bar{z}^{-1}}=0,
+\label{eq:scwi}
+\end{align}
+where the variables $z,\bar{z}$ and $\alpha,\bar{\alpha}$ can be written in terms of conformal and R-symmetry cross-ratios as 
+\begin{align}
+    U=z \bar{z},\;\;\;\;\;\;V=(1-z)(1- \bar{z}),\;\;\;\;\;\;\;\;\sigma=\alpha \bar{\alpha},\;\;\;\;\;\;\tau=(1-\alpha) (1-\bar{\alpha}).
+\end{align}
+\par These constraints will have two important consequences for this work, with the first being a more practical one. Conformal symmetry allowed us to decompose $\mathcal{G}_{k_1k_2k_3k_4}$ in a sum of conformal blocks $G_{\Delta,l}^{\Delta_{12},\Delta_{34}}(U,V)$, i.e. in a basis of functions that individually satisfy the $\mathfrak{so}(6,2)$ Casimir equation. Superconformal symmetry allows us to repackage $\mathcal{G}_{k_1k_2k_3k_4}$ into an expansion in superblocks $\mathfrak{G}_\mathcal{X}^{\Delta_{12},\Delta_{34}}(U,V;\sigma,\tau)$, i.e. a basis of functions that individually satisfy \eqref{eq:scwi}. So we can write  
+\begin{align}
+\mathcal{G}_{k_1k_2k_3k_4}(U,V;\sigma,\tau)=\sum_{\mathcal{X}\in (S_1\times S_2)\cap(S_3\times S_4)}\lambda_{k_1 k_2 \mathcal{X}}\lambda_{k_3 k_4 \mathcal{X}}\mathfrak{G}_\mathcal{X}^{\Delta_{12},\Delta_{34}}(U,V;\sigma,\tau),
+\label{eq:superblockdecomp}
+\end{align}
+where superblocks then take the form
+\begin{align}
+    \mathfrak{G}_\mathcal{X}^{\Delta_{12},\Delta_{34}}(U,V;\sigma,\tau)=&\;\nonumber \\\tau^{\delta}U^{k_{34}}\sum_{m=\frac{k_1+k_2-2\text{min}\{k_i\}}{2}}^{\frac{k_1+k_2}{2}}&\;\sum_{n=\frac{k_1+k_2-2\text{min}\{k_i\}}{2}}^{m} Y_{mn}^{\frac{|k_{12}-k_{34}|}{2},\frac{|k_{23}-k_{14}|}{2}}(\sigma,\tau)\sum_{\mathcal{O}\in\mathcal{X}} \mathcal{C}^{\mathcal{X},\Delta_{12},\Delta_{34}}_{\mathcal{O}_{\Delta,l,mn}}G_{\Delta,l}^{\Delta_{12},\Delta_{34}}(U,V).
+\label{eq:superblock}
+\end{align}
+\par
+In passing from the the block decomposition in \eqref{eq:blockdecomp} and \eqref{eq:Ablockdecomp} to the superblock decomposition in \eqref{eq:superblockdecomp}, supersymmetry has identified all products of three-point coefficients of superdescendent primaries $\mathcal{O}_{\Delta,l,mn}$ in a supermultiplet to be proportional to those of the superconformal primary, which we also denote $\mathcal{X}$. The proportionality constants $\mathcal{C}^{\mathcal{X},\Delta_{12},\Delta_{34}}_{\mathcal{O}_{\Delta,l,mn}}=\frac{\lambda_{k_1 k_2 \mathcal{O}_{\Delta,l,mn}}\lambda_{k_3 k_4 \mathcal{O}_{\Delta,l,mn}}}{\lambda_{k_1 k_2 \mathcal{X}}\lambda_{k_3 k_4 \mathcal{X}}}$ weight different primaries in a supermultiplet and can be computed by expanding the ansatz \eqref{eq:superblock} around $z,\bar{z}\ll1$ (e.g. using Jack polynomials) and imposing \eqref{eq:scwi} order-by-order, following the strategy in \cite{Chester:2014fya,Agmon:2017xes,Alday:2020tgi}. To actually generate the list of superdescendent primaries $\mathcal{O}_{\Delta,l,mn}$ in a given supermultiplet $\XX$, we used the Python implementation \cite{Hayling:2020mbp} of the Racah-Speiser algorithm \cite{Cordova:2016emh,Buican:2016hpb}, taking into account the R-symmetry selection rules and the $\ell$ selection rules discussed in the following subsection.
+
+\subsection{Selection rules and the OPE}
+\label{OPEselectionrules}
+The superconformal multiplets $\mathcal{X}$ that are allowed to appear in a given OPE $S_{k_1}\times S_{k_2}$ are dictated by the selection rules for 1/2-BPS operators worked out in \cite{Heslop:2004du,Ferrara:2001uj} and summarized in \cite{Beem:2015aoa}. Operators $S_k$ are superconformal primaries of the 1/2-BPS supermultiplets $\mathcal{D}[k,0]$, which have the following tensor product
+\begin{align}
+    \mathcal{D}[k_1,0]\otimes\mathcal{D}[k_2,0]=& \;\;\;\;\bigoplus_{i=0}^{\text{min}\{k_1,k_2\}}\bigoplus_{\substack{j=0}}^{\text{min}\{k_1,k_2\}-i}\mathcal{D}[k_1+k_2-2(i+j),2j] \nonumber \\
+    &\;\oplus\bigoplus_{i=1}^{\text{min}\{k_1,k_2\}}\bigoplus_{\substack{j=0}}^{\text{min}\{k_1,k_2\}-i}\bigoplus_{l=0}^{\infty}\mathcal{B}[k_1+k_2-2(i+j),2j]_l 
+    \label{eq:select}
+    \\ &\;\oplus\bigoplus_{i=2}^{\text{min}\{k_1,k_2\}}\bigoplus_{\substack{j=0}}^{\text{min}\{k_1,k_2\}-i}\bigoplus_{l=0}^{\infty}\bigoplus_{\Delta>6+l+2(k_1+k_2-2i))}^{\infty}\mathcal{L}[k_1+k_2-2(i+j),2j]_{\Delta,l}. \nonumber
+\end{align}
+\par
+A superconformal multiplet $\mathcal{X}[d_1,d_2]_{\Delta,l}$ is defined to have a superconformal primary that transforms in the $[d_1,d_2]$ of $\mathfrak{so}(5)_R$ R-symmetry and in the rank-$l$ traceless symmetric irrep $[0,l,0]$ of the Lorentz algebra $\mathfrak{su}(4)$. The letter $\mathcal{X}$ specifies which shortening condition (or lack thereof) that the superconformal primary obeys. The shortening conditions of supermultiplets appearing in \eqref{eq:select} are\footnote{See \cite{Buican:2016hpb,Cordova:2016emh} for a more complete treatment of 6d $\mathcal{N}=(2,0)$ superconformal representation theory.}
+\begin{align}
+    &\mathcal{D}[p,q]\hspace{-3cm} &:\hspace{2.5cm}\Delta=&\;2(p+q),\nonumber \\
+    &\mathcal{B}[p,q]_{l}\hspace{-3cm} &:\hspace{2.5cm} \Delta=&\;2(p+q)+4+l,
+\label{eq:unitarity}
+\\
+    &\mathcal{L}[p,q]_{\Delta,l}\hspace{-3cm} &:\hspace{2.5cm} \Delta>&\;2(p+q)+6+l.\nonumber
+\end{align}
+\par
+While selection rules enumerate all of the exchanged supermultiplets allowed by representation theory, additional considerations will constrain what appears in the physical OPE. For example, when $k_1=k_2$, Bose symmetry dictates that $\mathfrak{so}(5)_R$ irreps $[2a,2b]$ must have even/odd $l$ for even/odd $b$ (corresponding to a symmetric/antisymmetric irrep). The case $k_1=k_2$ would also nominally give rise to $\mathcal{B}[0,0]_{l}$ exchanges, however these are higher-spin conserved currents which do not exist in interacting theories \cite{Maldacena:2011jn}. The $S_k\times S_k$ self-OPE will always include the stress tensor superprimary $S_2\in\mathcal{D}[2,0]$. In terms of the $c$-coefficient of the canonically normalized stress tensor two-point function
+\begin{align}
+    \langle T_{\mu\nu}(x)T_{\rho\sigma}(0)\rangle = c \frac{84}{\pi^6}\frac{\mathcal{I}_{\mu\nu\rho\sigma}(x)}{|x|^{12}},
+\end{align}
+the $S_2$ exchanged in a correlator $\langle S_{k_1}S_{k_1}S_{k_2}S_{k_2}\rangle$ yields the three-point coefficient product
+\begin{align}
+\lambda_{k_1k_1\mathcal{D}[2,0]}\lambda_{k_2k_2\mathcal{D}[2,0]}=\frac{k_1k_2}{c},
+\end{align}
+which follows from the free theory with $c=1$. In this normalization, the $c$-coefficients of known the (2,0) theories labeled by $\mathfrak{g}\in\{A_{N-1},D_N,E_{6},E_{7},E_{8}\}$ are given by \cite{Beem:2014kka}
+\begin{align}
+    c_\mathfrak{g}=4d_\mathfrak{g} h_\mathfrak{g}^{\vee}+r_\mathfrak{g},
+\end{align}
+where $d_\mathfrak{g}, h_\mathfrak{g}^{\vee}$, and $r_\mathfrak{g}$ are the dimension, dual Coxeter number, and rank of $\mathfrak{g}$, respectively. For brevity, we while often suppress the $\mathfrak{g}$ subscript when $\mathfrak{g}$ is implied by the context.
+\par
+Representation theory also does not specify which explicit operators play the role of a given superprimary $\mathcal{X}[d_1,d_2]_{\Delta,l}$. For instance, operators $S_k$ are merely examples of superconformal primaries of the 1/2-BPS multiplets $\mathcal{D}[k,0]$ and we can also construct 1/2-BPS superprimaries out of linear combinations of normal-ordered products (i.e. multi-traces\footnote{Lacking a Lagrangian or even a conventional gauge theoretic interpretation, calling 6d (2,0) operators ``single-trace" or ``multi-trace" is an abuse of notation that we will continue in this work.}) of $S_k$. Lacking an $S_1$ operator, the superprimaries $\mathcal{D}[2,0]$ and $\mathcal{D}[3,0]$ appearing in this work are unambiguously $S_2$ and $S_3$. However, $\mathcal{D}[4,0]$ can be an admixture of $S_4$ and the $[4,0]$ projection of $:S_2 S_2:$. While we will not consider correlators involving external composite operators, they are necessarily exchanged in the OPE of any 1/2-BPS operators $S_i\times S_j$ and therefore play a role in every correlator we consider. Additional considerations are needed to specify the single- and multi-trace superprimaries appearing in a given OPE. 
+
+One such set of considerations come from holography, wherein single-trace and multi-trace realizations of $\mathcal{D}[k,0]$ can be partially distinguished by their appearance in the $c^{-1}$ expansion. For instance, when $S_{k_1}\times S_{k_2}$ exchanges a multiplet $\mathcal{D}[p,0]$ with $p<k_1+k_2$, the leading contribution to the three-point coefficient $\lambda_{k_1k_2\mathcal{D}[p,0]}$ is $O(c^{1/2})$ and comes from the single-trace contribution $S_{p}$. On the other hand, finiteness of the effective action on the $AdS_7$ dual requires that the exchanged $\mathcal{D}[k_1+k_2,0]$ has no single-trace contribution, as argued in \cite{Rastelli:2017udc,Rastelli:2017ymc} and reviewed in \cite{Chester:2025wti}. The latter extremal 3-point coefficient $\lambda_{k_1k_2\mathcal{D}[k_1+k_2,0]}$ is $O(1)$, stemming from its $:S_{k_1}S_{k_2}:$ double-trace contribution that survives in the generalized free field (GFF) limit $c\rightarrow\infty$.
+
+Additional considerations include that, just as we excluded the exchange of $\mathcal{B}[0,0]_l$ multiplets with superprimary $:S_1\partial^lS_1:$, we also discard any other multi-trace operators involving $S_1$ in interacting theories. This will generically rule out certain low-lying $\mathcal{D}$ and $\mathcal{B}$ multiplets from \eqref{eq:select}. 
+ Finally, we note that 6d (2,0) theories of type $D_N$ do not contain any $\mathcal{D}[k,0]$ with odd $k$ except the Pfaffian operator $P_N$ which is the superconformal primary of $\mathcal{D}[N,0]$, where $N$ can be odd. We will see in Section \ref{Wg} that the known OPEs of the corresponding $\mathcal{W}$-algebras will independently support all of the above statements. As an example of these ideas in practice, consider the superselection rule for $S_2\times S_3$:
+\begin{align}
+    \mathcal{D}[2,0]\otimes\mathcal{D}[3,0]=&\; \text{\textcolor{red}{$\underbrace{\cancel{\mathcal{D}[1,0]}}_{S_1}$}}
+    \oplus\underbrace{\mathcal{D}[3,0]}_{S_3}
+    \oplus\text{\textcolor{red}{$\underbrace{\cancel{\mathcal{D}[1,2]}}_{:S_1S_2:|_{[1,2]}}$}}
+    \oplus\underbrace{\mathcal{D}[5,0]}_{:S_2S_3:|_{[5,0]}}
+    \oplus\underbrace{\mathcal{D}[3,2]}_{:S_2S_3:|_{[3,2]}}
+    \oplus\underbrace{\mathcal{D}[1,4]}_{:S_2S_3:|_{[1,4]}}\nonumber \\
+    &\;\oplus\bigoplus_{l=0,1,2,...}^{\infty}\left(\text{\textcolor{red}{$\underbrace{\cancel{\mathcal{B}[1,0]}}_{:S_1\partial^l S_3:|_{[1,0]}}$}}
+    \oplus\underbrace{\mathcal{B}[3,0]_l}_{:S_2\partial^l S_3:|_{[3,0]}}
+    \oplus\underbrace{\mathcal{B}[1,2]_l}_{:S_2\partial^l S_3:|_{[1,2]}}\right) \\ &\;\oplus\bigoplus_{l=0,1,2,...}^{\infty}\bigoplus_{\Delta>8+l}^{\infty}\;\;\;\mathcal{L}[1,0]_{\Delta,l}. \nonumber
+\end{align}
+As discussed above, we removed $S_1$ and composite operators thereof. We also exclude $S_5$ and identify $\mathcal{D}[p_1,p_2]$ with $p_1+p_2=5$ with different projections of $:S_2S_3:$ and identify the semi-short operators $\mathcal{B}[p_1,p_2]_l$ with $p_1+p_2=3$ as projections of $:S_2\partial^lS_3:$. The $\mathcal{L}[1,0]_{\Delta,l}$ multiplets are unprotected and therefore have no general structure \textit{a priori}. At large $c$, the leading contributions involve double-trace operators of the schematic form $:S_p\partial^l\Box^{n}S_{p+1}:|_{[1,0]}$. At fixed bare twist $t^{(0)}=4p+2+2n\geq10$, there is mixing between $\left\lfloor\frac{t^{(0)}-6}{4}\right\rfloor$ such degenerate operators.
+
+\subsection{Crossing relations}
+\label{crossing}
+Permuting the operators $S_{k_i}(x_i,t_i)$ in  full correlator \eqref{eq:full4pt} imposes crossing relations between different channels. These consistency conditions relate CFT data appearing in possibly different OPEs \eqref{eq:select}. To recover familiar CFT crossing relations, we factorize the dynamical function as $\mathcal{G}_{k_1k_2k_3k_4}(U,V;\sigma,\tau)=U^{k_{34}}\hat{\mathcal{G}}_{k_1k_2k_3k_4}(U,V;\sigma,\tau)$. Swapping $1\leftrightarrow2$ gives the relation
+\begin{align}
+\hat{\mathcal{G}}_{k_1k_2k_3k_4}(U,V;\sigma,\tau)=\frac{1}{V^{k_3-k_4}}\hat{\mathcal{G}}_{k_2k_1k_3k_4}\left(\frac{U}{V},\frac{1}{V};\tau,\sigma\right),
+\label{eq:sucross}
+\end{align}
+while swapping $1\leftrightarrow3$ gives
+\begin{align}
+\hat{\mathcal{G}}_{k_1k_2k_3k_4}(U,V;\sigma,\tau)=\frac{U^{k_1+k_2}}{V^{k_2+k_3}}\tau^{\frac{k_1+k_2+k_3-k_4}{2}}\hat{\mathcal{G}}_{k_3k_2k_1k_4}\left(V,U;\frac{\sigma}{\tau},\frac{1}{\tau}\right).
+\label{eq:stcross}
+\end{align}
+As usual, the condition derived by swapping $1\leftrightarrow2$ is trivially satisfied block-wise by the known form of 6d bosonic blocks \cite{Dolan:2000ut,Dolan:2011dv}. However, the $1\leftrightarrow3$ relation is not manifestly satisfied and is the fundamental constraint of the conformal bootstrap.
+
+\section{The 6d/$\mathcal{W}$-algebra conjecture}
+\label{6dWalgebraconjecture}
+\subsection{Solutions to the superconformal Ward identities}
+The second consequence of \eqref{eq:scwi} is the observation that for certain configurations in cross-ratio space, the four-point function becomes topological along certain directions. By correlating space-time and R-symmetry cross-ratios with the twist $\alpha=\bar{\alpha}=\bar{z}^{-1}$, the superconformal Ward identity reduces to 
+\begin{align}
+\partial_{\bar{z}}\mathcal{G}_{k_1k_2k_3k_4}\left(z,\bar z;\bar{z}^{-1},\bar{z}^{-1}\right)=0,
+\label{eq:twistscwi}
+\end{align}
+implying that this ``twisted correlator" is a meromorphic function $\mathcal{G}_{k_1k_2k_3k_4}\left(z,\bar z;\bar{z}^{-1},\bar{z}^{-1}\right)\equiv\mathcal{F}_{k_1k_2k_3k_4}(z)$. This motivates the decomposition of full solutions to \eqref{eq:scwi} into
+\begin{align}
+    \mathcal{G}_{k_1k_2k_3k_4}\left(z,\bar z;\alpha,\bar \alpha\right)=\mathcal{F}_{k_1k_2k_3k_4}\left(z,\bar z;\alpha,\bar \alpha\right)+\Upsilon\circ\mathcal{H}_{k_1k_2k_3k_4}\left(z,\bar z;\alpha,\bar \alpha\right),
+\label{eq:Gscwidecomp}
+\end{align}
+with inhomogeneous part $\mathcal{F}_{k_1k_2k_3k_4}(z,\bar z;\alpha,\bar \alpha)$ and a homogeneous part $\Upsilon\circ\mathcal{H}_{k_1k_2k_3k_4}(z,\bar z;\alpha,\bar \alpha)$ that vanishes identically upon twisting. The differential operator $\Upsilon$ is defined in \cite{Dolan:2004mu} (with typos corrected in \cite{Rastelli:2017ymc}) and the ``reduced correlator" $\mathcal{H}_{k_1k_2k_3k_4}(U,V;\sigma,\tau)$ is a polynomial in $\sigma$ and $\tau$ of degree 2 less than $\mathcal{G}_{k_1k_2k_3k_4}\left(U,V;\sigma,\tau\right)$. 
+% The inhomogeneous solution $\mathcal{F}_{k_1k_2k_3k_4}(U,V;\sigma,\tau)$ obeys the same $1\leftrightarrow3$ crossing relation as $\mathcal{G}_{k_1k_2k_3k_4}(U,V;\sigma,\tau)$
+%\begin{align}
+%    \mathcal{F}_{k_1k_2k_3k_4}(U,V;\sigma,\tau)=&\; \frac{U^{k_1+k_2}}{V^{k_2+k_3}}\tau^{\frac{k_1+k_2+k_3-k_4}{2}}\mathcal{F}_{k_3k_2k_1k_4}\left(V,U;\frac{\sigma}{\tau},\frac{1}{\tau}\right)
+%\end{align}
+%and it is always possible to find a decomposition \label{eq:Gscwidecomp} such that $\mathcal{F}_{k_1k_2k_3k_4}(U,V;\sigma,\tau)$ and $\mathcal{H}_{k_1k_2k_3k_4}(U,V;\sigma,\tau)$ do not mix under crossing. 
+This decomposition and the twisted correlator $\mathcal{F}_{k_1k_2k_3k_4}(z)$ were first observed for 6d $\mathcal{N}=(2,0)$ theories in \cite{Dolan:2004mu} and have turned out to be the consequence of the cohomological procedure introduced in \cite{Beem:2013sza,Beem:2014kka} implemented at the level of four-point correlators. We will see in the following subsection that $\mathcal{F}_{k_1k_2k_3k_4}(z)$ has the structure of a four-point function in a 2d meromorphic CFT.
+%
+\subsection{The chiral algebra twist}
+\label{chiraltwist}
+The twist $\alpha=\bar{\alpha}=\bar{z}^{-1}$ can be applied to the full correlator \eqref{eq:full4pt} by first restricting operators to lie on a fixed $\mathbb{R}^2\in\mathbb{R}^6$ with complex coordinates $z,\bar{z}$, i.e. taking $x_i=(\frac{1}{2}\left(z_i+\bar{z}_i\right),\frac{1}{2i}\left(z_i-\bar{z}_i\right),\mathbf{0})$. The twist is then implemented by further correlating the R-symmetry polarizations with plane coordinates such that $t_{ij}=\bar{z}_{ij}^2$. As described in \cite{Beem:2014kka}, this procedure is a reduction $\rho$ of the full 6d $\mathcal{N}=(2,0)$ operator algebra to the cohomology of a certain nilpotent supercharge $\mathbf{Q}$. Among the list of 6d operators we consider in \eqref{eq:unitarity}, the only operators that survive this reduction are found in the supermultiplets
+\begin{comment}
+\footnote{The 1/4-BPS multiplets $\mathcal{D}[p,1]$ also survive the reduction, however they do not appear in \eqref{eq:select}. Moreover, since it is believed that all $\mathcal{D}$ multiplets in physical 6d (2,0) theories are built from tensor products of $[1,0]$, $\mathcal{D}[p,1]$ multiplets are not thought to exist \cite{Bhattacharyya:2007sa}}
+\end{comment}
+\begin{align}
+    \mathcal{D}[p,0],\hspace{1cm}\mathcal{D}[p,2],\hspace{1cm}\mathcal{B}[p,0]_{l}.
+\label{eq:twistmultiplets}
+\end{align}
+In particular, only a subset of the BPS $\mathcal{D}$ and semi-short $\mathcal{B}$ supermultiplets will play a role, while unprotected $\mathcal{L}$ supermultiplets do not survive. This restricts the selection rules in \eqref{eq:select} to 
+\begin{align}
+    \mathcal{D}[k_1,0]\otimes\mathcal{D}[k_2,0]\Big|_{\rho}=& \;\;\;\;\bigoplus_{i=0}^{\text{min}\{k_1,k_2\}}\mathcal{D}[k_1+k_2-2i,0]\Big|_{\rho} \oplus\bigoplus_{i=0}^{\text{min}\{k_1,k_2\}}\mathcal{D}[k_1+k_2-2i-2,2]\Big|_{\rho} \nonumber \\
+    & \;\oplus\bigoplus_{i=1}^{\text{min}\{k_1,k_2\}}\bigoplus_{l=0}^{\infty}\mathcal{B}[k_1+k_2-2i,0]_\ell\Big|_{\rho},
+\label{eq:selecttwist}
+\end{align}
+ where we additionally apply the physical selection rules described in Section \ref{OPEselectionrules} as appropriate. The  reduction $\rho$ maps conformal multiplets in $\mathfrak{osp}(8^*|4)$ representations to global $\mathfrak{sl}(2,\mathbb{R})$ representations $v_{\Delta,\ell}$. For the operators we consider, the reduction maps \cite{Beem:2014kka}
+\begin{align}
+    \rho\;\;\;:\;\;\;\mathcal{D}[p,0]\mapsto v_{2p,0},\hspace{1cm}\mathcal{D}[p,2]\mapsto v_{2p+5,1},\hspace{1cm}\mathcal{B}[p,0]_{\ell}\mapsto v_{2p+6+\ell,\ell+2}.
+\label{eq:rhomap}
+\end{align}
+We can see this explicitly at the level of individual 6d $\mathcal{N}=(2,0)$ superblocks in \eqref{eq:superblock}. In this construction, only $\mathbf{Q}$-closed operators emerge as meromorphic operators in the anticipated chiral algebra. The twist was such that any dependence on the anti-holomorphic cross-ratio $\bar{\chi}=\frac{\bar{z}_{12}\bar{z}_{34}}{\bar{z}_{13}\bar{z}_{24}}$ is $\mathbf{Q}$-exact and therefore does not contribute to the cohomological reduction $\rho$. We can organize the $\bar{\chi}$-dependence of a twisted 6d superblock in a small $\bar{\chi}$ expansion\footnote{This follows the analysis of \cite{Chester:2018dga} which was applied to superblock decompositions of $\langle S_pS_pS_pS_p\rangle$.}. We identify the $\bar{\chi}$-independent piece as the corresponding $SL(2,\mathbb{R})$ block in the chiral algebra. Indeed, the superblocks associated with \eqref{eq:twistmultiplets} have the small-$\bar{\chi}$ expansion 
+\begin{align}
+    \lim_{\bar{\chi}\rightarrow0}\mathfrak{G}_{\mathcal{D}[p,0]}^{\Delta_{12},\Delta_{34}}\left(\chi,\bar{\chi};\bar{\chi}^{-1},\bar{\chi}^{-1}\right)=&\;\mathcal{Y}_{\frac{p}{2}\frac{p}{2}}^{k_{12},k_{34}}\;g_{2p,0}^{\Delta_{12},\Delta_{34}}(\chi)+O\left(\bar{\chi}\right), \nonumber \\
+    \lim_{\bar{\chi}\rightarrow0}\mathfrak{G}_{\mathcal{D}[p,2]}^{\Delta_{12},\Delta_{34}}\left(\chi,\bar{\chi};\bar{\chi}^{-1},\bar{\chi}^{-1}\right)=&\;\mathcal{Y}_{\frac{p}{2}+1\frac{p}{2}+1}^{k_{12},k_{34}}\;\mathcal{C}^{\mathcal{D}[p,2],\Delta_{12},\Delta_{34}}_{\mathcal{O}_{2p+5,1,\frac{p}{2}+1\frac{p}{2}+1}}\;g_{2p+5,1}^{\Delta_{12},\Delta_{34}}(\chi)+O\left(\bar{\chi}\right), \label{eq:superblocktwist}
+    \\
+    \lim_{\bar{\chi}\rightarrow0}\mathfrak{G}_{\mathcal{B}[p,0]_\ell}^{\Delta_{12},\Delta_{34}}\left(\chi,\bar{\chi};\bar{\chi}^{-1},\bar{\chi}^{-1}\right)=&\;\mathcal{Y}_{\frac{p}{2}+1\frac{p}{2}+1}^{k_{12},k_{34}}\; \mathcal{C}^{\mathcal{B}[p,0]_\ell,\Delta_{12},\Delta_{34}}_{\mathcal{O}_{2p+6+\ell,\ell+2,\frac{p}{2}+1\frac{p}{2}+1}}\;g_{2p+6+\ell,\ell+2}^{\Delta_{12},\Delta_{34}}(\chi)+O\left(\bar{\chi}\right). \nonumber
+\end{align}
+We see that in this limit, the 6d blocks reduce to global $SL(2,\mathbb{R})$ blocks defined in Appendix \ref{superblockconventions} which represent exchanged conformal multiplets with a quasi-primary of holomorphic conformal weight $h=\frac{\Delta+\ell}{2}$. The factors $\mathcal{Y}_{mn}^{k_{12},k_{34}}$ are the leading coefficients in the small-$\bar{\chi}$ expansion of the $Y_{mn}^{a,b}(\sigma,\tau)$ polynomials:
+\begin{align}
+    \lim_{\bar{\chi}\rightarrow0}Y_{\frac{p}{2}\frac{p}{2}}^{\frac{|k_{12}-k_{34}|}{2},\frac{|k_{23}-k_{14}|}{2}}\left(\bar{\chi}^{-2},\left(1-\bar{\chi}^{-1}\right)^2\right)=&\;\bar{\chi}^{-2p}\left(\mathcal{Y}_{\frac{p}{2}\frac{p}{2}}^{k_{12},k_{34}}+O\left(\bar{\chi}^{-1}\right)\right).
+\end{align} 
+The $\bar{\chi}$-dependence in $G^{\Delta_{12},\Delta_{34}}_{\Delta,\ell}$ then precisely cancel the negative powers of $\bar{\chi}$ to give the result \eqref{eq:superblocktwist}. For the configurations appearing in this work, our conventions result in
+\begin{align}
+    \mathcal{Y}_{\frac{p}{2}\frac{p}{2}}^{k_{12},k_{34}}=\frac{p!\left(\frac{k_{12}-k_{34}}{2}\right)!}{\left(\frac{p+k_{12}}{2}\right)!\left(\frac{p-k_{34}}{2}\right)!},
+\label{eq:Rgluing}
+\end{align}
+which coincide with the reciprocal of the $s$-channel R-symmetry gluing factors mentioned in Equation (3.13) of \cite{Alday:2020dtb}, as well as their crossed analogues.
+\begin{comment}
+\footnote{These coincide with the reciprocal of the $s$-channel gluing factors mentioned in Equation (3.13) of \cite{Alday} and their $t$- and $u$-channel analogues.}
+\begin{align}
+    \mathcal{Y}_{\frac{p}{2}\frac{p}{2}}^{k,k}=\mathcal{Y}_{\frac{p}{2}\frac{p}{2}}^{-k,k}=&\;\frac{p!}{\left(\frac{p+k}{2}\right)!\left(\frac{p-k}{2}\right)!}, \\
+    \mathcal{Y}_{\frac{p}{2}\frac{p}{2}}^{k,0}=\;\mathcal{Y}_{\frac{p}{2}\frac{p}{2}}^{0,k}\;=&\;\frac{p!\left(\frac{k}{2}\right)!}{\left(\frac{p}{2}\right)!\left(\frac{p+k}{2}\right)!}.
+\end{align}
+\end{comment}
+The coefficients $\mathcal{C}^{\mathcal{X},\Delta_{12},\Delta_{34}}_{\mathcal{O}_{\Delta,\ell,mn}}$ are computable on case-by-case basis, e.g. using the strategy in \cite{Chester:2014fya,Agmon:2017xes,Alday:2020tgi}. For example, we found by studying many cases that the only such coefficient appearing in $\langle S_pS_pS_qS_q\rangle$ obeys 
+\begin{align}
+    \mathcal{C}^{\mathcal{B}[2n,0]_\ell,0,0}_{\mathcal{O}_{4n+6+\ell,\ell+2,n+1n+1}}=\frac{n+1}{2(2n+1)}\frac{\ell+3}{\ell+1}.
+\end{align}
+We also find that 
+\begin{align}
+    \mathcal{C}^{\mathcal{D}[n,2],4-2n,4-2n}_{\mathcal{O}_{2n+5,1,\frac{n}{2}+1\frac{n}{2}+1}}=&\;-\mathcal{C}^{\mathcal{D}[n,2],2n-4,4-2n}_{\mathcal{O}_{2n+5,1,\frac{n}{2}+1\frac{n}{2}+1}}=\frac{4 n}{(n+1) (n+2)}, \\
+    \mathcal{C}^{\mathcal{B}[n,0]_\ell,4-2n,4-2n}_{\mathcal{O}_{2n+6+\ell,\ell+2,\frac{n}{2}+1\frac{n}{2}+1}}=&\;(-1)^\ell\mathcal{C}^{\mathcal{B}[n,0]_\ell,2n-4,4-2n}_{\mathcal{O}_{2n+6+\ell,\ell+2,\frac{n}{2}+1\frac{n}{2}+1}}=\frac{2 n}{(n+1) (n+2)}\frac{\ell+3}{\ell+1}, 
+\end{align}
+which are useful e.g. for studying $\langle S_2S_pS_2S_p\rangle$. In $\langle S_3S_3S_2S_4\rangle$ and $\langle S_2S_4S_4S_4\rangle$ we need 
+\begin{align}
+    \mathcal{C}^{\mathcal{B}[2,0]_\ell,-4,0}_{\mathcal{O}_{10+\ell,\ell+2,2\;2}}=\mathcal{C}^{\mathcal{B}[2,0]_\ell,0,-4}_{\mathcal{O}_{10+\ell,\ell+2,2\;2}}= \frac{1}{2}\frac{\ell+3}{\ell+1},\\
+    \mathcal{C}^{\mathcal{B}[4,0]_\ell,-4,0}_{\mathcal{O}_{14+\ell,\ell+2,3\;3}}=\mathcal{C}^{\mathcal{B}[4,0]_\ell,0,-4}_{\mathcal{O}_{14+\ell,\ell+2,3\;3}}= \frac{2}{5}\frac{\ell+3}{\ell+1},
+\end{align}
+which concludes the list of such coefficients used in this work. 
+\newpage
+So the chiral algebra twist devolves the 6d superblock expansion \eqref{eq:superblockdecomp} into the $SL(2,\mathbb{R})$ block expansion
+\begin{align}
+\mathcal{F}_{k_1k_2k_3k_4}(\chi)= \delta_{k_1k_2}\delta_{k_3k_4}&\;+\sum_{p}\lambda_{k_1 k_2 \mathcal{D}[p,0]}\lambda_{k_3 k_4 \mathcal{D}[p,0]}\;\mathcal{Y}_{\frac{p}{2}\frac{p}{2}}^{k_{12},k_{34}}\;g_{2p,0}^{\Delta_{12},\Delta_{34}}(\chi) \nonumber \\
+&\;+\sum_{p}\lambda_{k_1 k_2 \mathcal{D}[p,2]}\lambda_{k_3 k_4 \mathcal{D}[p,2]}\;\mathcal{Y}_{\frac{p}{2}+1\frac{p}{2}+1}^{k_{12},k_{34}}\;\mathcal{C}^{\mathcal{D}[p,2],\Delta_{12},\Delta_{34}}_{\mathcal{O}_{2p+5,1,\frac{p}{2}+1\frac{p}{2}+1}}\;g_{2p+5,1}^{\Delta_{12},\Delta_{34}}(\chi)
+ \nonumber \\
+&\;+\sum_{p}\sum_{\ell}\lambda_{k_1 k_2 \mathcal{B}[p,0]_\ell}\lambda_{k_3 k_4 \mathcal{B}[p,0]_\ell}\;\mathcal{Y}_{\frac{p}{2}+1\frac{p}{2}+1}^{k_{12},k_{34}} \;\mathcal{C}^{\mathcal{B}[p,0]_\ell,\Delta_{12},\Delta_{34}}_{\mathcal{O}_{2p+6+\ell,\ell+2,\frac{p}{2}+1\frac{p}{2}+1}}\;g_{2p+6+\ell,\ell+2}^{\Delta_{12},\Delta_{34}}(\chi),
+\label{eq:superblockdecomptwist}
+\end{align}
+where the $p$ sums include all supermultiplets $\mathcal{X}\in \left(\mathcal{D}[k_1,0]\times \mathcal{D}[k_2,0]\right)\big|_{\rho}\cap\left(\mathcal{D}[k_3,0]\times\mathcal{D}[k_4,0]\right)\big|_{\rho}$ as allowed by \eqref{eq:selecttwist}. This is an invitation to interpret 6d data $\lambda_{k_1 k_2 \mathcal{X}}\lambda_{k_3 k_4 \mathcal{X}}$ in terms of an auxiliary (and inevitably more tractable) 2d meromorphic CFT with four-point function
+\begin{align}
+    \mathcal{F}_{k_1k_2k_3k_4}(\chi)=\sum_{\mathcal{O},\mathcal{O}'}C_{k_1k_2}^{\mathcal{O}}G_{\mathcal{O}\mathcal{O}'}C_{k_3k_4}^{\mathcal{O}'}\;g_{\Delta_\OO,\ell_\OO}^{\Delta_{12},\Delta_{34}}(\chi).
+\label{eq:2dblockdecomp}
+\end{align}
+\begin{comment}
+We have seen that upon the cohomological reduction, the 6d four-point correlator $\mathcal{G}_{k_1k_2k_3k_4}(U,V;\sigma,\tau)$ reduces to a meromorphic function $\mathcal{F}_{k_1k_2k_3k_4}(\chi)$ with the structure of a four-point correlator of a 2d chiral algebra.
+\end{comment}
+\par
+In the following section, we will elaborate on the particular chiral algebras that \cite{Beem:2014kka} conjectured are associated to 6d (2,0) theories of type $\mathfrak{g}$. This will provide the theory-specific input needed to interpret the spectrum of exchanged quasi-primaries $\OO$ and evaluate the 6d CFT data $\lambda_{k_1 k_2 \mathcal{X}}\lambda_{k_3 k_4 \mathcal{X}}$.
+
+\section{$\mathcal{W}$-algebras of type $\mathfrak{g}$}
+\label{Wg}
+Given the dearth of intuition for interacting 6d (2,0) theories, the authors of \cite{Beem:2014kka} needed to interpret their corresponding chiral algebras using minimal physical input. Their only postulate was the widely-believed folk theorem that the ring of 1/2-BPS operators in a (2,0) theory of type $\mathfrak{g}$ is freely-generated by a set of elements in one-to-one correspondence with the Casimir invariants of $\mathfrak{g}$. The $\mathfrak{so}(5)_R$ highest-weight states that form this 1/2-BPS ring are precisely those that yield the $v_{2p,0}$ quasi-primaries in Equations \eqref{eq:rhomap} and \eqref{eq:superblocktwist}. 
+\begin{comment}
+Using a conjectured relation between a certain limit of the 6d superconformal index and the vacuum character of chiral algebras, 
+\end{comment}
+It was argued that these quasi-primaries are the complete set of generators of the chiral algebra. These spectral considerations led \cite{Beem:2014kka} to conjecture that for a 6d $\mathcal{N}=(2,0)$ theory of type $\mathfrak{g}$, the meromorphic CFT obtained by the cohomological reduction $\rho$ is a quantum $\mathcal{W}_\mathfrak{g}$ algebra with central charge
+\begin{align}
+    c_{2d}(\mathfrak{g})=c_\mathfrak{g}=4d_\mathfrak{g} h_\mathfrak{g}^{\vee}+r_\mathfrak{g}.
+\label{eq:6d2dc}
+\end{align}
+where the proportionality factor $c_{2d}(\mathfrak{g})/c_\mathfrak{g}$ is fixed by the abelian (2,0) theory and its reduction to a $\mathfrak{u}(1)$ affine current algebra.
+By $\WW_\mathfrak{g}$, we mean a $\WW$-algebra obtained via quantum Drinfel'd-Sokolov reduction of a simple Lie algebra $\mathfrak{g}$\footnote{There are other ways to arrive at $\WW_\mathfrak{g}$ from $\mathfrak{g}$, e.g. the coset construction. See \cite{Watts:1996iz,Campoleoni:2024ced} for pedagogical introductions.}. Loosely speaking, this procedure takes the affine Lie algebra $\hat{\mathfrak{g}}$ and imposes constraints on its generators with a BRST procedure. The OPEs of the fields in the resulting BRST cohomology close on the algebra $\WW_\mathfrak{g}$. 
+\par
+For our purposes, it will be sufficient to view $\WW_\mathfrak{g}$ as a higher-spin extension of the Virasoro algebra. In particular, we start with the weight-2 Virasoro generator $T$ and add $r_\mathfrak{g}-1$ additional generators $W_{k_i}$ with conformal weights $\{k_i\}$ corresponding to degrees of the Casimir invariants of $\mathfrak{g}$. We will work in a basis where the additional generating currents $\{W_{k_i}\}$ are Virasoro primaries with respect to $T$\footnote{There are other bases for $\WW$-algebra generators such as the ``quadratic basis", which bounds the non-linearity of the operator algebra to be quadratic. While less natural from a 6d perspective, the quadratic basis provides the possibility of closed-form expressions for generic OPE coefficients, as was conjectured for $\mathfrak{g}=A_{N-1}$ in \cite{Prochazka:2014gqa}.}. Specializing to the cases where $\mathfrak{g}=\{A_{N-1},D_{N}\}$, we can take a formal large-$N$ limit by introducing infinitely many generators $\{W_{k_i}\}$ plus a weight-1 generator $W_1$ to arrive at the so-called quantum $\WW_{1+\infty}$ algebras. Almost all quantum Drinfel'd Sokolov reductions $\WW_\mathfrak{g}$ of simple Lie algebras $\mathfrak{g}$ are known to be subalgebras of truncations of $\WW_{1+\infty}$\footnote{This is not known for $F_4$, which does not affect the study of the ADE-classified 6d (2,0) theories.} \cite{Prochazka:2019yrm}. In this sense, $\WW_{1+\infty}$ interpolates between every $\WW_\mathfrak{g}$ algebra relevant to our study and we can always obtain $\WW_\mathfrak{g}$ by a certain truncation of $\WW_{1+\infty}$. This allows us to follow \cite{Prochazka:2014gqa,Prochazka:2019yrm} and use triality and universality properties of $\WW_{1+\infty}$ to parameterize candidate 6d (2,0) $\WW_\mathfrak{g}$ algebras. 
+
+\begin{comment}
+    In \textcolor{red}{(REF)}, the authors propose a holographic duality between $\WW_\mathfrak{g}$ minimal models and certain higher spin theories on AdS$_3$. 3d higher spin gauge theories admit a Chern-Simons formulation which, given appropriate boundary conditions, yield an affine Lie algebra $\hat{\mathfrak{g}}$ of asymptotic symmetries. One then needs to include an additional set of constraints on $\hat{\mathfrak{g}}$ to realize asymptotically AdS$_3$ field configurations. The latter constraints implement the classical Drinfeld-Sokolov reduction and give rise to a certain classical $\WW_\infty$ algebra. One can quantize this setup such that the constraints become a quantum Drinfeld-Sokolov reduction and give rise to the associated quantum $\WW_\infty$ algebra.  We refer to \cite{Campoleoni:2024ced} for a pedagogical treatment of the case where $\mathfrak{g}=\mathfrak{sl}(2,\mathbb{R})$, resulting in $\mathcal{W}_N$.
+    \textcolor{red}{In the other direction, we can take $\WW_\infty$($\WW_\infty^\text{e}$) and quotient by an ideal formed by generators with $h>N$  to to arrive back at }
+\end{comment}
+In the following subsections, we will briefly review the VOA bootstrap, before elucidating the $\WW$-algebras conjecturally related to (2,0) theories of type $\mathfrak{g}$. In Appendix \ref{VOAbootstrapconstraints}, we list the explicit $\WW_{A_{N-1}}$ and $\WW_{D_{N}}$ structure constant relations appearing in the correlators studied in this work\footnote{These relations match those appearing in \cite{Prochazka:2014gqa,Prochazka:2019yrm}, however our results for $\WW_N$ are without the normalization or orthogonality conventions of \cite{Prochazka:2014gqa}, some of which are awkward from a 6d perspective.}. In addition, we present associativity relations for some low-lying structure constants in the $\WW$-algebras of exceptional type $E_6,E_7,E_8$.
+
+
+\subsection{VOA bootstrap generalities}
+Given a list of generating fields $\{W_i\}$, one proposes an operator algebra by writing down ans{\"a}tze for the OPEs between each generator, i.e. the set of Laurent series
+\begin{align}
+    W_i(z)W_j(0)\sim \sum_{\alpha=-\infty}^{h_i+h_j}\frac{\{W_iW_j\}_{\alpha}(z)}{z^\alpha}.
+\label{eq:voaOPE}
+\end{align}
+Such ans{\"a}tze are completely determined by the structure constants $C_{ij}^k$ appearing in the singular parts $\{W_iW_j\}_{\alpha>0}$ of this expression. The first regular term $\{W_iW_j\}_{0}$ is the normal-ordered product of $W_i$ and $W_j$ and one obtains quasi-primary and Virasoro primary projections of any term $\{W_iW_j\}_\alpha$ by taking appropriate subtractions. Following the conventions of \cite{Prochazka:2014gqa,Prochazka:2019yrm}, we refer to the Virasoro primary involving the normal-ordered product $:\OO_1\OO_{2}\cdots\OO_{m}:$ with $n$ derivatives as $[\OO_1\OO_{2}\cdots\OO_{m}]^{(n)}$. We refer the reader to \cite{Prochazka:2014gqa} and Appendix A of \cite{Bonetti:2018fqz} for further review VOA OPEs and useful formulae.
+\par
+The crucial point is that not just any set of structure constants $\{C_{ij}^{k}\}$ will yield a consistent chiral algebra. The structure constants are constrained by the associativity of the VOA which in terms of the OPE \eqref{eq:voaOPE}, is set of Jacobi identities
+\begin{align}
+    \left\{W_i\left\{W_jW_k\right\}_\alpha\right\}_\beta-\left\{W_j\left\{W_iW_k\right\}_\beta\right\}_\alpha=\sum_{\gamma>0}\binom{\beta-1}{\gamma-1}\left\{\left\{W_iW_j\right\}_\gamma W_k\right\}_{\alpha+\beta-\gamma},
+\end{align}
+which we will collectively refer to as $\left(W_iW_jW_k\right)$. We can solve associativity constraints and  carry out various other OPE calculations seamlessly using the \texttt{Mathematica} package \texttt{OPEdefs} and its extension \texttt{OPEconf} introduced in \cite{Thielemans:1991uw,Thielemans:1994er}. While the $SL(2,\mathbb{R})$ global blocks in \eqref{eq:superblockdecomptwist} suggest that twisted 6d operators are most naturally thought of in terms of quasi-primaries, it is most efficient to express OPE ans{\"a}tze \eqref{eq:voaOPE} in terms of Virasoro primaries. The \texttt{MakeOPEP} command automatically computes coefficients of all normal-ordered products involving $T$ as determined by Virasoro symmetry. \texttt{OPEQPPole} can then be used to extract quasi-primary contributions to a given $\{W_iW_j\}_{\alpha}$.
+\par
+Our 6d normalization conventions mean that the meromorphic stress tensor obtained by twisting $S_2$ is rescaled compared to the canonically normalized Virasoro generator $T$ encoded in \texttt{OPEdefs}, i.e. 
+\begin{align}
+    S_2(x,t)\big|_\rho\equiv\hat{T}(\chi)=\sqrt{\frac{2}{c}}\;T(\chi).
+\end{align}
+Our 6d conventions also imply that generators $W_{k_i}$ are unit-normalized, i.e. $C_{ij}^0=\delta_{ij}$. However, the VOA bootstrap results presented in Appendix \ref{VOAbootstrapconstraints} and the ancillary \texttt{Mathematica} file will keep field normalizations and shift freedom unfixed for reference.
+
+Finally, we note that the weight-1 current in $\WW_{1+N}$ can always be factored out and we will therefore consider neither $W_1$ nor normal-ordered products thereof in our OPE ans{\"a}tze. This is the VOA version of the statement that the 6d superconformal primary $S_1$ of $\DD[1,0]$ decouples from the spectrum of operators in interacting (2,0) theories. Put differently, the map $\rho$ in \eqref{eq:rhomap} shows that any $\DD[1,0]$ operator is necessarily captured by the chiral algebra and its redundancy in the $\WW$-algebra is consistent with its exclusion from the 6d selection rules in Section \ref{OPEselectionrules}.
+
+
+\subsection{$\mathcal{W}_{A_{N-1}}=\mathcal{W}_N$}
+The most widely studied family of $\WW_\mathfrak{g}$ algebras are the $\WW_N$ algebras associated with $\mathfrak{g}=A_{N-1}$. These are generated by the currents
+\begin{align}
+    \{T,W_3,W_{4},\dots,W_{N}\}. \nonumber
+\end{align}
+With this spectrum, we write ans{\"a}tze for all of the OPEs $W_i\times W_j$ for $i+j\leq10$, which are summarized in Equations (39) and (46) of \cite{Prochazka:2014gqa}. We use \texttt{OPEconf} to solve the associativity conditions $(W_iW_jW_k)$ for $i+j+k\leq12$ to find the relations presented in Appendix \ref{VOAbootstrapconstraintsA} and the ancilliary \texttt{Mathematica} file. Upon rescaling generators and their normal-ordered composites to match our 6d conventions, we notice that each relation depends only on two parameters: the central charge $c$ and the squared structure constant $\left(C^4_{33}\right)^2$. In fact, it was proven in \cite{Linshaw:2017tvv} that all higher OPEs $W_i\times W_j$ continue to be determined by these parameters and that the family of $\WW_\infty$ algebras (of which $\WW_N$ are quotients) can be parametrized by $c$ and $\left(C^4_{33}\right)^2$.
+\par
+The authors of \cite{Gaberdiel:2012ku} analyzed the minimal representations of $\WW_N$ to fix the $c$-dependence of the parameter $\left(C^4_{33}\right)^2$ for any $\WW_N$ truncation of $\WW_\infty$. The resulting relation between $N$, $c$, and $\left(C^4_{33}\right)^2$ is cubic in $N$, revealing a triality symmetry under which 3 different values of $N$ at fixed $c$ can give rise to the same algebra. This motivates the parameterization of $\mathcal{W}_N$ algebras introduced in \cite{Prochazka:2014gqa}, in terms of three roots $\lambda_i$:
+\begin{align}
+    0=&\;\lambda_1\lambda_2+\lambda_1\lambda_3+\lambda_2\lambda_3, \nonumber \\
+    c=&\;(\lambda_1-1)(\lambda_2-1)(\lambda_3-1),\\
+    \frac{\left(C^4_{33}\right)^2C^0_{44}}{\left(C^0_{33}\right)^2}=&\;\frac{144}{c(5c+22)}\frac{\left(c+2\right)\left(\lambda_1-3\right)\left(\lambda_2-3\right)\left(\lambda_3-3\right)}{\left(\lambda_1-2\right)\left(\lambda_2-2\right)\left(\lambda_3-2\right)}. \nonumber
+\end{align}
+We realize the central charge relation \eqref{eq:6d2dc} by choosing $(\lambda_1,\lambda_2,\lambda_3)=(-2N,-2N,N)$, i.e.\footnote{The fixed $N$-dependence of $c$ in 6d (2,0) theories reduces the triality symmetry of $\WW_N$ to the duality $\WW_N[c]\simeq\WW_{-2N}[c]$ for fixed $c$.}
+\begin{align}
+c_{2d}(A_{N-1})=4N^3-3N-1=c_{A_{N-1}}.
+\end{align}
+In our 6d normalization conventions, we then have
+\begin{align}
+\left(C_{33}^4\right)^2=\frac{144}{c(5c+22)}\frac{\left(c+2\right)\left(N-3\right)\left(c\left(N+3\right)+2\left(4N+3\right)\left(N-1\right)\right)}{\left(N-2\right)\left(c\left(N+2\right)+\left(3N+2\right)\left(N-1\right)\right)}.
+\label{eq:C334A}
+\end{align}
+It will be useful to express certain correlators in terms of $C^4_{44}$ for comparison with $D_N$ theory results, so from Appendix \ref{VOAbootstrapconstraintsA} we quote that
+\begin{align}
+    C_{44}^4(A_{N-1})=&\;\frac{3 (c+3) C_{33}^4 }{(c+2)}-\frac{288 (c+10)}{c (5 c+22) C_{33}^4}.
+\label{eq:C444A}
+\end{align}
+
+\subsection{$\mathcal{W}_{D_{N}}$}
+The $\WW_{D_{N}}$ algebras should be generated by currents with weights labeled by the orders of Casimir invariants of $D_N$, so we write
+\begin{align}
+    \{T,W_4,W_6,\dots,W_{2N-2},p_N\}. \nonumber
+\end{align}
+We can again encode this spectrum and the OPE ans{\"a}tze into \texttt{OPEconf} and solve the associativity conditions. We will first ignore the $p_N$ generator and only consider the sector involving generators $\{T,W_{i}\}$, which only have even spin. The relevant structure constant relations are listed in Appendix \ref{VOAbootstrapconstraintsD}. It will be useful to view the $\{T,W_{i}\}$ sector as a truncation of the even-spin $\WW_\infty^\text{e}$ algebras that arise e.g. in even spin minimal holography \cite{Candu:2012ne}. Upon fixing rescaling and shift symmetries we again find that all structure constant relations can be expressed in terms of $c$ and a parameter we can choose to be $(C_{44}^4)^2$. Analogously to $W_N$, it was proven in \cite{Kanade:2018qut} that $\WW_\infty^\text{e}$ algebras exist in a two-parameter family, and so the operator algebra of the $\{T,W_{i}\}$ sector will depend only on $c$ and $(C_{44}^4)^2$ for any $N$.
+\par
+To compute the $c$-dependence of $(C_{44}^4)^2$, the authors of \cite{Candu:2012ne} studied the three minimal representations $\phi_{a}$ of $\WW_\infty^\text{e}$, each with weight $h_a$ and OPE ans{\"a}tze
+\begin{align}
+W_4\times \phi_{a} =&\;C_{4a}^{a} \phi_{a}, \nonumber \\
+W_6\times \phi_{a}=&\;C_{6a}^{a}\phi_{a}+C_{6a}^{[4a]^{(0)}}[W_4\phi_{a}]^{(0)}+C_{6a}^{[4a]^{(1)}}[W_4\phi_{a}]^{(1)}.
+\label{eq:PfaffianOPE}
+\end{align}
+The $\left(W_4W_4\phi_{a}\right)$ Jacobi identities give that
+\begin{align}
+C_{4a}^{a} =\frac{-\left(h_a \left(c h_a+c+3 h_a^2-7 h_a+2\right) \left(2 c h_a+c+16 h_a^2-10 h_a\right)\right)}{12 \left(2 c^2 h_a^2-2 c^2 h_a-9 c^2+36 c h_a^3-147 c h_a^2+120 c h_a-6 c+24 h_a^3+10 h_a^2-28 h_a\right)}C_{44}^4,
+\label{eq:C4aa}
+\end{align}
+while the $\left(W_4W_6\phi_{a}\right)$ Jacobi identities fix the form of $(C_{44}^4)^2/C_{44}^0$ in terms of $c$ and $h_a$. 
+\par
+This minimal representation analysis holds for any truncation of $\WW_\infty^\text{e}$, such as $\mathcal{W}_{B_{N}}$ or $\mathcal{W}_{C_{N}}$. We specialize our discussion to $\mathcal{W}_{D_{N}}$ by identifying the minimal representation $\phi_3$ with the generator $p_N$, causing $p_N$ to inherit the OPE data in \eqref{eq:PfaffianOPE} and \eqref{eq:C4aa} \cite{Candu:2012ne,Prochazka:2019yrm}. Although the generator $p_N$ of (potentially odd) weight $h_3=N$ excludes $\mathcal{W}_{D_{N}}$ from being a truncation of $\WW_\infty^\text{e}$, it can be embedded in $\WW_{1+\infty}$. This means that $\mathcal{W}_{D_{N}}$ inherits the same triality symmetry as $\WW_N$, motivating the parameterization introduced in \cite{Prochazka:2019yrm} which expresses the central charge in terms of roots $\lambda_i$ as 
+\begin{align}
+    c=-\frac{\left(\lambda_1+2\lambda_2\left(\lambda_1+1\right)\right)\left(\lambda_2+2\lambda_1\left(\lambda_2+1\right)\right)}{\lambda_1+\lambda_2}.
+\end{align}
+Taking the same choice of roots $(\lambda_1,\lambda_2,\lambda_3)=(-2N,-2N,N)$, we find
+\begin{align}
+c_{2d}(D_{N})=16N^3-24N^2+9N=c_{D_{N}},
+\label{eq:2dcD}
+\end{align}
+which is exactly the conjectured relationship \eqref{eq:6d2dc} for $\mathfrak{g}=D_{N}$. In our 6d normalizations, $\left(W_4W_6\phi_{a}\right)\leftrightarrow\left(W_4W_6p_N\right)$ then gives us that
+\begin{align}
+&C_{44}^4\left(D_N\right)^2=\frac{144}{c(5c+22)}\nonumber\\
+&\;\;\;\;\;\times\frac{\left(c^2 (2 (N-1) N-9)+3 c (N (N (12 N-49)+40)-2)+2 N (N (12 N+5)-14)\right)^2}{\left((c-7) N+c+3 N^2+2\right) (c (N-2) (2 N-3)+N (4 N-5)) (2 c N+c+2 N (8 N-5))}.
+\label{eq:C444D}
+\end{align}
+We point out that the $p_N$ generator is expected from a 6d perspective, in that it is the twisted version of the Pfaffian superconformal primary $P_N$ of the $\mathcal{D}[N,0]$ supermultiplet that is expected in the SCFT dual to the M-theory orbifold $AdS_7\times S^4/\mathbb{Z}_2$ \cite{Witten:1998xy,Aharony:1998rm}.
+
+\subsection{Accidental isomorphisms}
+Isomorphisms between the $A_{N-1}$ and $D_N$ algebras for low $N$ imply that their associated 6d (2,0) theories should coincide. As a basic consistency check, we can see this working at the level of the $\WW$-algebras constructed above.
+\\\\
+\noindent
+\underline{$D_1\simeq\mathfrak{u}(1)$:}\\
+The algebra $\WW_{D_1}$ is generated only by the Pfaffian operator $p_1$ of weight 1, making it isomorphic to the $\mathfrak{u}(1)$ affine current algebra obtained by twisting the abelian (2,0) theory.
+\\\\
+\noindent
+\underline{$D_2\simeq A_1\times A_1$:}\\ 
+Here, the central charge relation \eqref{eq:6d2dc} gives
+\begin{align}
+    c_{D_2}=&\;50=c_{A_1,1}+c_{A_1,2}.
+\end{align}
+In the primary basis, the $\WW_{D_2}$ algebra is generated by a Virasoro generator $T_{D_2}$ and Pfaffian primary $p_2$. On the other hand, $\WW_{A_1\times A_1}$ is generated by two decoupled Virasoro generators $T_{A_1,1}$ and $T_{A_1,2}$. We reconcile these pictures by identifying $T_{D_2}=T_{A_1,1}+T_{A_1,2}$ and $p_2=T_{A_1,1}-T_{A_1,2}$. A short OPE calculation then shows that $p_2$ is a primary with respect to $T_{D_2}$, thanks to the condition that $c_{A_1,1}=c_{A_1,2}$.
+\\\\\\
+\noindent
+\underline{$D_3\simeq A_3$:}\\ 
+In this case, the Pfaffian operator $p_3$ is isomorphic to the $W_3$ current of $\mathcal{W}_4$ while $W_4$ plays the same role in both algebras. Indeed, using the central charge relation \eqref{eq:6d2dc}
+\begin{align}
+    c_{D_3}=&\;243=c_{A_3}, 
+\end{align}
+while the OPE data \eqref{eq:C334A}, \eqref{eq:C4aa}, \eqref{eq:WArelations}, \eqref{eq:C444A}, and \eqref{eq:C444D} give
+\begin{align}
+    C^{p_3}_{4p_3}(D_3)^2=&\;\frac{11858}{166995}=C^{3}_{34}(A_3)^2,  \\
+    C^4_{44}\left(D_3\right)^2=&\;\frac{2341448}{204568875}=C^4_{44}\left(A_3\right)^2. \nonumber 
+\end{align}
+\par
+Incidentally, the correlators studied in this work exhaust every possible four-point function of strong generators in these low-rank theories. The explicit form of the twisted correlators $\FF_{k_1k_2k_3k_4}$ in the ancilliary \texttt{Mathematica} file demonstrates the equivalence of each pair of isomorphic twisted theories.
+
+\section{6d (2,0) CFT data from the holomorphic bootstrap}
+\label{6ddata}
+Having identified a twisted subsector of 6d (2,0) operators with a $\mathcal{W}_\mathfrak{g}$ algebra, we can study twisted 6d correlators $\mathcal{F}_{k_1k_2k_3k_4}(\chi)$ using the power of meromorphic CFT. In particular, we wish to compute the OPE coefficients $\lambda_{k_1 k_2 \mathcal{X}}\lambda_{k_3 k_4 \mathcal{X}}$ for the supermultiplets $\mathcal{X}\in\{\mathcal{D}[p,0],\mathcal{D}[p,2],\mathcal{B}[p,0]_{\ell}\}$ that survive the reduction $\rho$. We will do this by comparing the twisted block decomposition \eqref{eq:superblockdecomptwist} with a closed-form expression for $\mathcal{F}_{k_1k_2k_3k_4}(\chi)$ obtained using the holomorphic bootstrap method of \cite{Headrick:2015gba}.
+\subsection{Holomorphic bootstrap}
+\label{merobootstrap}
+Following the ``holomorphic bootstrap" method of \cite{Headrick:2015gba}, we can use crossing symmetry and the observation that the only singularities of $\mathcal{F}_{k_1k_2k_3k_4}(\chi)$ in the complex $\chi$-plane  are at $\chi=0,1,\infty$, to obtain closed-form expressions for $\mathcal{F}_{k_1k_2k_3k_4}(\chi)$. In particular, for four-point functions of chiral quasi-primaries of weight $h_i=k_i$, we have that 
+\begin{align}
+\mathcal{F}_{k_1k_2k_3k_4}(\chi)=G_{k_1k_2}G_{k_3k_4}+\sum_{n=1}^{k_1+k_4}\alpha_{n,\{k_i\}}\chi^n+\sum_{n=1}^{k_2+k_3}\beta_{n,\{k_i\}}\left(\left(1-\chi\right)^{-n}-1\right).
+\label{eq:closedformchiralcorrelator}
+\end{align}
+The coefficients $\alpha_{n,\{k_i\}}$ and $\beta_{n,\{k_i\}}$ are determined by the singular behavior at $\chi=\infty$ and $\chi=1$, which are accessed by crossing relations to the $1\leftrightarrow4$ and $2\leftrightarrow4$ permutations, respectively. Explicitly, we have 
+\begin{align}
+     \alpha_{n,\{k_i\}}=&\; (-1)^\Sigma\sum_{h=0}^{k_1+k_4-n}\sum_{\mathcal{O}(h),\mathcal{O}'(h)}C_{k_4k_2}^{\mathcal{O}}C_{k_3k_1}^{\mathcal{O}'}G_{\mathcal{O}\mathcal{O}'}\frac{\left(h-k_{42}\right)_{k_1+k_4-h-n}\left(h-k_{31}\right)_{k_1+k_4-h-n}}{\left(k_1+k_4-h-n\right)!\left(2h\right)_{k_1+k_4-h-n}},
+    \\
+    \beta_{n,\{k_i\}}=&\; \nonumber \\ (-1)^\Sigma&\;\sum_{h=0}^{k_2+k_3-n}\sum_{\mathcal{O}(h),\mathcal{O}'(h)}C_{k_1k_4}^{\mathcal{O}}C_{k_3k_2}^{\mathcal{O}'}G_{\mathcal{O}\mathcal{O}'}
+    \sum_{l=0}^{k_2+k_3-h-n}\frac{\left(h-k_{14}\right)_{l}\left(h-k_{23}\right)_{l}\left(-k_3-k_4\right)_{k_2+k_3-h-n-l}}{\left(k_2+k_3-h-n-l\right)!(l)!\left(2h\right)_{l}},
+\end{align}
+where $\Sigma=k_1+k_2+k_3+k_4$. It is understood in these expressions that we sum over all possible pairs of exchanged quasi-primaries $\mathcal{O},\mathcal{O}'$ appearing in the two OPEs, where both quasi-primaries have equal weight $h$, as in the $SL(2,\mathbb{R})$ block decomposition of a chiral algebra four-point function in \eqref{eq:2dblockdecomp}. It will be impractical to diagonalize our basis of quasi-primaries and $G_{\mathcal{O}\mathcal{O}'}$ capture possibly off-diagonal two-point function coefficients. While not especially illuminating, the formulae for $\alpha_{n,\{k_i\}},\beta_{n,\{k_i\}}$ demonstrate that meromorphicity and crossing symmetry constrain $\mathcal{F}_{k_1k_2k_3k_4}(\chi)$ to depend only on a finite number of low-lying OPE coefficient products $C_{ij}^{\mathcal{O}}G_{\mathcal{O}\mathcal{O}'}C_{kl}^{\mathcal{O}'}$ appearing in the block decomposition \eqref{eq:2dblockdecomp}.
+Our summary has thus far applied to a generic meromorphic CFT and theory-dependent input is needed to specify the spectrum of exchanged quasi-primaries and the OPE coefficients. We will henceforth specialize to the case of 
+$\mathcal{W}_\mathfrak{g}$, where we normalize strong generators $W_i,W_j$ such that $G_{ij}=\delta_{ij}$.
+\par
+Although crossing symmetry was used to write \eqref{eq:closedformchiralcorrelator}, the expression \eqref{eq:closedformchiralcorrelator} does not manifestly solve the crossing equations. Upon twisting, the 6d crossing relations in Section \ref{crossing} reduce to 
+\begin{align}
+\mathcal{F}_{k_1k_2k_3k_4}(\chi)=\;&\frac{1}{\left(1-\chi\right)^{k_3-k_4}}\mathcal{F}_{k_2k_1k_3k_4}\left(\frac{\chi}{\chi-1}\right), 
+\label{eq:chiralcrossingu}
+\\
+=\;&\frac{\chi^{k_1+k_2}}{(1-\chi)^{k_2+k_3}}\mathcal{F}_{k_3k_2k_1k_4}\left(1-\chi\right).
+\label{eq:chiralcrossingt}
+\end{align} 
+Demanding that $\mathcal{F}_{k_1k_2k_3k_4}(\chi)$ satisfies \eqref{eq:chiralcrossingu} and \eqref{eq:chiralcrossingt} imposes non-trivial constraints on the structure constants $C_{ij}^{\mathcal{O}}$ appearing in $\alpha_{n,\{k_i\}},\beta_{n,\{k_i\}}$ for $\{k_i\}$ and its $1\leftrightarrow4$ and $2\leftrightarrow4$ crossed configurations. These constraints will turn out to be the same as those derived using the VOA bootstrap. As a consistency check for our methodology, we conducted this crossing analysis for all of the correlators in this work and obtained the same constraints on the $\mathcal{W}$-algebra structure constants as those computed using \texttt{OPEconf} and recorded in Appendix \ref{VOAbootstrapconstraints}. The upshot is that every twisted correlator can be expressed in terms of only $c(\mathfrak{g})$ and either $C_{33}^4$ or $C_{44}^4(\mathfrak{g})$. For example, we have
+\begin{align}
+    \FF_{22pp}(\chi)=&\;1+\delta _{2p}\left(\frac{1}{(1-\chi )^4}+1\right) \chi ^4 +\frac{2 p \chi ^2 (\chi  (p \chi -2)+2)}{c (\chi -1)^2}, \nonumber \\
+    \FF_{2p2p}(\chi)=&\;\delta _{2p}\frac{\chi ^{p-2}(2 (\chi -1) \chi  ((\chi -1) \chi +2)+1)}{(\chi -1)^4}+\frac{\chi ^p \left(c (\chi -1)^2 \chi ^2+2 p^2+4 p (\chi -1) \chi \right)}{c (\chi -1)^2}, \nonumber \\
+    \FF_{2334}(\chi)=&\;\frac{\sqrt{2} \chi ^3 (\chi  (3 \chi -2)+3)}{ (\chi -1)^2} \frac{C_{33}^4}{\sqrt{c}},\hspace{2cm} \FF_{2444}(\chi)=\frac{4 \sqrt{2} \chi ^4 ((\chi -1) \chi +1)}{(\chi -1)^4}\frac{ C_{44}^4}{\sqrt{c}},\nonumber \\
+    \FF_{3344}(\chi)=&\;1-\frac{12 (\chi  (5 \chi +2)-2) \chi ^2}{c (\chi -1)^2}\nonumber \\
+    &\;+\frac{\chi ^4  \left(3 (c+2) \chi ^4-8 (c+2) \chi ^3+(17 c+43) \chi ^2-18 (c+3) \chi +9 (c+3)\right)}{3(\chi -1)^4}\frac{\left(C^4_{33}\right)^2}{c+2}.
+\label{eq:twistedFexamples}
+\end{align}
+We have computed all $\FF_{k_1k_2k_3k_4}(\chi)$ up to and including $\{k_i\}=4$ and display them explicitly in the ancilliary \texttt{Mathematica} file. We point out that the authors of \cite{Behan:2021pzk} use a similar bootstrap procedure to write down a closed-form expression for $\FF_{k_1k_2k_3k_4}(\chi)$ to leading order in $c^{-1}$. The authors of \cite{Rastelli:2017ymc} previously wrote down formulae for $\FF_{kkkk}(\chi)$ up to $k=4$ to leading order in $c^{-1}$, which match our results.
+\par
+An immediate consequence is that we can uplift the 2d correlator $\mathcal{F}_{k_1k_2k_3k_4}(\chi)$ to the 6d inhomogeneous correlator $\hat{\mathcal{F}}_{k_1k_2k_3k_4}\left(U,V;\sigma,\tau\right)$. The latter is constrained to be a polynomial of degree $\{k_i\}$ in $\sigma,\tau$ (times $\tau^\delta$), to satisfy the crossing relations \eqref{eq:sucross} and \eqref{eq:stcross}, and to reduce to $\mathcal{F}_{k_1k_2k_3k_4}(\chi)$ upon twisting. We can applying these constraints to the examples in \eqref{eq:twistedFexamples} to find\footnote{Note that our expression for $\mathcal{F}_{22pp}\left(U,V;\sigma,\tau\right)$ corrects a typo in Equation (2.17) of \cite{Alday:2020tgi}.}
+\begin{align}
+   \hat{\mathcal{F}}_{22pp}\left(U,V;\sigma,\tau\right)=&\;1+\delta _{2p} \left(\sigma ^2 U^4+\frac{\tau ^2 U^4}{V^4}\right)+\frac{2 p}{c} \left(\frac{(p-1) \sigma  \tau  U^4}{V^2}+\sigma  U^2+\frac{\tau  U^2}{V^2}\right), \\
+   \hat{\mathcal{F}}_{2p2p}\left(U,V;\sigma,\tau\right)=&\;\sigma ^2 U^4+\delta _{2p} \left(1+\frac{\tau ^2 U^4}{V^4}\right)+\frac{2 p}{c} \left(\frac{(p-1) \tau  U^2}{V^2}+\frac{\sigma  \tau  U^4}{V^2}+\sigma  U^2\right), \\
+   \hat{\mathcal{F}}_{2334}\left(U,V;\sigma,\tau\right)=&\; \frac{C_{33}^4 }{\sqrt{c}}\left(\frac{2 \sqrt{2} \sigma  \tau  U^4}{V^2}+\sqrt{2} \sigma  U^2+\frac{2 \sqrt{2} \tau  U^2}{V^2}\right),\\
+   \hat{\mathcal{F}}_{2444}\left(U,V;\sigma,\tau\right)=&\; \frac{C_{44}^4}{\sqrt{c}} \left(\frac{2 \sqrt{2} \sigma  \tau  U^4}{V^2}+\frac{2 \sqrt{2} \tau ^2 U^4}{V^4}+\frac{2 \sqrt{2} \sigma  \tau ^2 U^6}{V^4}\right),\\
+   \hat{\mathcal{F}}_{3344}\left(U,V;\sigma,\tau\right)=&\; 1+\frac{12}{c}\left(\sigma  U^2+\frac{\tau  U^2}{ V^2}-6\frac{\sigma\tau U^4}{V^2}\right)\nonumber \\&\;+\frac{\left(C_{33}^4\right)^2}{3}\left(\sigma ^2 U^4+\frac{\tau ^2 U^4}{V^4}+\frac{2 \sigma  \tau ^2 U^6}{ V^4}+\frac{2 \sigma ^2 \tau  U^6}{V^2}
+   \right)+\frac{(7 c+23) \left(C_{33}^4\right)^2}{3 (c+2)} \frac{\sigma  \tau  U^4}{V^2},
+\end{align}
+where the hats are a reminder to reinstate the factor $U^{k_{34}}$ to obtain the $\mathcal{F}_{k_1k_2k_3k_4}\left(U,V;\sigma,\tau\right)$ contribution to $\mathcal{G}_{k_1k_2k_3k_4}\left(U,V;\sigma,\tau\right)$. The uplift and decomposition in \eqref{eq:Gscwidecomp} are not unique and one can always ``improve" $\mathcal{F}_{k_1k_2k_3k_4}\left(U,V;\sigma,\tau\right)$, e.g. to organize $\mathcal{G}_{k_1k_2k_3k_4}\left(U,V;\sigma,\tau\right)$ in a reduced superblock expansion as done for $\langle S_2S_2S_pS_p\rangle$ in \cite{Alday:2020tgi}.
+
+
+
+\subsection{Extracting 6d CFT data}
+Equipped with a closed-form expression for $\mathcal{F}_{k_1k_2k_3k_4}(\chi)$ in \eqref{eq:closedformchiralcorrelator}, we can simply compare this with the twisted 6d block expansion \eqref{eq:superblockdecomptwist} in a small-$\chi$ expansion to obtain 6d data $\lambda_{k_1 k_2 \mathcal{X}}\lambda_{k_3 k_4 \mathcal{X}}$ in terms of minimal $\WW_\mathfrak{g}$ data. This method is necessarily case-by-case and we have confirmed the formulae for $\lambda_{k_1 k_2 \mathcal{B}[p,0]_\ell}\lambda_{k_3 k_4 \mathcal{B}[p,0]_\ell}$ reported below for at least 100 values of $\ell$\footnote{This exceeds the range of exchanged spins included in the numerical implementations of the analogous multi-correlator bootstrap for 3d $\mathcal{N}=8$ theories \cite{Agmon:2019imm} and 4d $\NN=4$ theories \cite{Bissi:2020jve}.}\footnote{It would be nice to reproduce these results using the Lorentzian inversion formula. This would require explicitly computing every superblock appearing in each $\langle S_{k_1}S_{k_2}S_{k_3}S_{k_4}\rangle$ and applying the inversion formula of \cite{Caron-Huot:2017vep}. Alternatively, one could derive reduced superblocks and compute this data using the modified inversion formula of \cite{Lemos:2021azv}.}. Some expressions for $\lambda_{k_1 k_2 \mathcal{B}[p,0]_\ell}\lambda_{k_3 k_4 \mathcal{B}[p,0]_\ell}$ are unwieldy and unilluminating so we relegate them to the ancillary \texttt{Mathematica} notebook.
+\par
+We begin with the data appearing in $\langle S_2S_2S_pS_p\rangle$, where we find that:
+\begin{align}
+    &\;\lambda_{22\mathcal{D}[2,0]}\lambda_{pp\mathcal{D}[2,0]}=\frac{2p}{c},\hspace{2cm}\lambda_{22\mathcal{D}[4,0]}\lambda_{pp\mathcal{D}[4,0]}=\frac{1}{3}\delta _{2,p}+\frac{p (10p+2)}{30 c}, \nonumber \\
+    %
+    &\;\lambda_{22\mathcal{B}[2,0]_\ell}\lambda_{pp\mathcal{B}[2,0]_\ell}=\nonumber\\
+    &\;\delta_{2p}\frac{\sqrt{\pi }  (\ell+1) (\ell+4) (\ell+5) \Gamma [\ell+9]}{2^{2(\ell+6)}9 \Gamma \left[\ell+\frac{11}{2}\right]}+\frac{1}{c}\frac{\sqrt{\pi } (\ell+1) (\ell+4) (\ell+5) p ((\ell+4) (\ell+7) p+2) \Gamma [\ell+3]}{2^{2 \ell+9} \Gamma \left[\ell+\frac{11}{2}\right]}. 
+\label{eq:data22pp}
+\end{align}
+The data appearing in $\langle S_2S_pS_2S_p\rangle$ obeys
+\begin{align}
+    &\;\lambda_{2p\mathcal{D}[p,0]}^2=\frac{2p}{c},\hspace{3cm}\lambda_{2p\mathcal{D}[p+2,0]}^2=\frac{2}{(p+1)(p+2)}\left(\delta_{2p}+1+\frac{1}{c}\frac{2 p (8 p-5)}{2 p+1}\right), \nonumber \\
+     %
+    &\;\lambda_{2p\mathcal{D}[p,2]}^2=\frac{2}{(p+1)(p+2)}\left(p+1+\frac{1}{c}\left(p-2\right)\left(3p-1\right)\right). 
+\label{eq:data2p2p}
+\end{align}
+We could not deduce a complete formula for the coefficients $\lambda_{2p\mathcal{B}[p,0]_\ell}$ for even and odd $\ell$, however we include our results for $2\leq p\leq 10$ in the attached \texttt{Mathematica} file. The form of our R-symmetry polynomials $Y^{a,b}_{mn}(\sigma,\tau)$ and the transformation property of OPE coefficients of two scalars and a spin-$\ell$ operator imply that $s$- and $u$-channel data obey 
+\begin{align}
+    \lambda_{k_1k_2\mathcal{O}_{\Delta,\ell,mn}}\lambda_{k_3k_4\mathcal{O}_{\Delta,\ell,mn}}=(-1)^\ell\lambda_{k_2k_1\mathcal{O}_{\Delta,\ell,mn}}\lambda_{k_3k_4\mathcal{O}_{\Delta,\ell,mn}},
+\end{align}
+and we will not separately write out data obtainable by this relation. Moving beyond the Virasoro sector, we find that in $\langle S_3S_3S_3S_3\rangle$,
+\begin{align}
+    &\;\lambda_{33\mathcal{D}[2,0]}^2=\frac{9}{c},\hspace{2cm}
+    \lambda_{33\mathcal{D}[4,0]}^2=\frac{1}{6} \left(C_{33}^4\right)^2+\frac{768}{5 c (5 c+22)}, \nonumber \\
+    %
+    &\;\lambda_{33\mathcal{D}[6,0]}^2=\frac{1}{10}+\frac{971}{308 c}+\frac{1}{90} \left(C_{33}^4\right)^2-\frac{3}{10} \lambda_{3,3,\mathcal{B}[2,0]_0}^2-\frac{128}{55 (5 c+22)}.
+\label{eq:data3333}
+\end{align}
+In $\langle S_2S_3S_3S_4\rangle$, we find
+\begin{align}
+    &\;\lambda_{23\mathcal{D}[3,0]}\lambda_{34\mathcal{D}[3,0]}=\frac{\sqrt{2}C_{33}^4}{\sqrt{c}},\nonumber \\ 
+    &\;\lambda_{23\mathcal{D}[5,0]}\lambda_{34\mathcal{D}[5,0]}=\frac{13 \sqrt{2} C_{33}^4}{35 \sqrt{c}},\hspace{1cm}\lambda_{23\mathcal{D}[3,2]}\lambda_{34\mathcal{D}[3,2]}=\frac{\sqrt{2} C_{33}^4}{5 \sqrt{c}}.
+\end{align}
+\begin{comment}
+\begin{align}
+    %
+    &\;\lambda_{23\mathcal{B}[3,0]_{\ell_\text{even}}}\lambda_{34\mathcal{B}[3,0]_{\ell_\text{even}}}=\frac{\sqrt{\pi }  (\ell+1) (\ell+4) (\ell+5) (\ell+7) (\ell (\ell+13)+38) (\ell (\ell+13)+48) \Gamma (\ell+3)}{2^{2 \ell+13}3 \Gamma \left(\ell+\frac{13}{2}\right)}\frac{\sqrt{2}C_{33}^4}{\sqrt{c}},\nonumber \\
+    %
+    &\;\lambda_{23\mathcal{B}[3,0]_{\ell_\text{odd}}}\lambda_{34\mathcal{B}[3,0]_{\ell_\text{odd}}}=\frac{\left(\sqrt{\pi } (\ell+1) (\ell+5) (\ell+10) \Gamma (\ell+9)\right)}{2^{2 \ell+13} 3 (\ell+6) \Gamma \left(\ell+\frac{13}{2}\right)}\frac{\sqrt{2}C_{33}^4}{\sqrt{c}} .
+\end{align}
+\end{comment}
+In $\langle S_3S_3S_2S_4\rangle$, we find
+\begin{align}
+    &\;\lambda_{33\mathcal{D}[4,0]}\lambda_{24\mathcal{D}[4,0]}=\frac{2 \sqrt{2} C_{33}^4}{\sqrt{c}},\hspace{2cm}
+    \lambda_{33\mathcal{D}[6,0]}\lambda_{24\mathcal{D}[6,0]}=\frac{11 \sqrt{2} C_{33}^4}{15 \sqrt{c}},\nonumber \\
+    %
+    &\;\lambda_{33\mathcal{B}[4,0]_\ell}\lambda_{24\mathcal{B}[4,0]_\ell}=\frac{\sqrt{\pi }  (\ell+1) (\ell (\ell+15)+48) \Gamma [\ell+10]}{2^{2 \ell+15}(\ell+3) \Gamma \left[\ell+\frac{15}{2}\right]}\frac{\sqrt{2} C_{33}^4}{\sqrt{c}}.
+\end{align}
+In $\langle S_2S_4S_4S_4\rangle$, we find
+\begin{align}
+    &\;\lambda_{24\mathcal{D}[4,0]}\lambda_{44\mathcal{D}[4,0]}=\frac{2 \sqrt{2} C_{44}^4}{\sqrt{c}},\hspace{2cm}
+    \lambda_{24\mathcal{D}[6,0]}\lambda_{44\mathcal{D}[6,0]}=\frac{14 \sqrt{2} C_{44}^4}{15 \sqrt{c}},\nonumber \\
+    %
+    &\;\lambda_{24\mathcal{B}[4,0]_\ell}\lambda_{44\mathcal{B}[4,0]_\ell}=\frac{\sqrt{\pi} (\ell+1) (\ell (\ell+15)+47) \Gamma [\ell+10]}{2^{2 \ell+13}3 (\ell+3) \Gamma \left[\ell+\frac{15}{2}\right]}\frac{\sqrt{2} C_{44}^4}{\sqrt{c}}.
+\end{align}
+In $\langle S_3S_3S_4S_4\rangle$, we find
+\begin{align}
+    &\;\lambda_{33\mathcal{D}[2,0]}\lambda_{44\mathcal{D}[2,0]}=\frac{12}{c},\hspace{2cm}
+    \lambda_{33\mathcal{D}[4,0]}\lambda_{44\mathcal{D}[4,0]}=\frac{(c+3) \left(C_{33}^4\right)^2}{2 (c+2)}-\frac{48}{5 c}, \nonumber \\
+    %
+    &\;\lambda_{33\mathcal{D}[6,0]}\lambda_{44\mathcal{D}[6,0]}=\frac{(5 c+11) \left(C_{33}^4\right)^2}{30 (c+2)}-\frac{23}{35 c}-\frac{3}{10} \lambda _{33\mathcal{B}[2,0]_0} \lambda _{44\mathcal{B}[2,0]_0}.
+\end{align}
+In $\langle S_3S_4S_3S_4\rangle$, we find
+\begin{align}
+    &\;\lambda_{34\mathcal{D}[3,0]}^2=\frac{1}{3}\left(C_{33}^4\right)^2,\hspace{1.5cm}
+    \lambda_{34\mathcal{D}[5,0]}^2=\frac{(25 c+71) \left(C_{33}^4\right)^2}{70 (c+2)}-\frac{6}{c},\hspace{1.5cm}\lambda_{34\mathcal{D}[3,2]}^2=\frac{\left(C_{33}^4\right)^2}{5 (c+2)}, \nonumber \\
+    %
+    &\;\lambda_{34\mathcal{D}[7,0]}^2=\frac{1}{35}+\frac{276}{385 c}+\frac{(457 c+1121) \left(C_{33}^4\right)^2}{6930 (c+2)}-\frac{9}{35} \lambda_{34\mathcal{B}[3,0]_0}^2,\nonumber \\
+    %
+    &\;\lambda_{34\mathcal{D}[5,2]}^2=\frac{6}{35}+\frac{78}{35 c}-\frac{(13 c+17) \left(C_{33}^4\right)^2}{455 (c+2)}-\frac{3}{10} \lambda_{34\mathcal{B}[3,0]_1}^2.
+\end{align}
+In $\langle S_4S_4S_4S_4\rangle$, we find
+\begin{align}
+    &\;\lambda_{44\mathcal{D}[2,0]}^2=\frac{16}{c},\hspace{2cm}
+    \lambda_{44\mathcal{D}[4,0]}^2=\frac{1}{6} \left(C_{44}^4\right)^2+\frac{2352}{5 c (5 c+22)}, \nonumber \\
+    %
+    &\;\lambda_{44\mathcal{D}[6,0]}^2=\frac{24 (882-5 c)}{(5 c+22) (70 c+29)}+\frac{7968}{c (5 c+22) (70 c+29)}+\frac{1}{9} \left(C_{44}^4\right)^2,\nonumber \\
+    %
+    &\;\lambda_{44\mathcal{D}[8,0]}^2=\frac{1}{35}+\frac{1948}{363 c}+\frac{493 \left(C_{44}^4\right)^2}{20020}-\frac{124236}{7865 (5 c+22)}-\frac{1}{21} \lambda_{44\mathcal{B}[2,0]_2}^2-\frac{9}{35} \lambda _{44\mathcal{B}[4,0]_0}^2.
+\end{align}
+Our method produces sum rules for CFT data, most of which can be disentangled using the 11 independent crossing equations we consider. While nearly all semi-short data $\lambda _{k_1k_2\mathcal{B}[p,0]_\ell}\lambda _{k_3k_4\mathcal{B}[p,0]_\ell}$ can easily be read off from our expansion matching procedure, more work is needed to distinguish $\lambda _{44\mathcal{B}[4,0]_\ell}^2$ from $\lambda _{44\mathcal{B}[6,0]_{\ell-2}}^2$. This is because although we can extract the $:S_2\partial^\ell S_4:$ and $:S_3\partial^\ell S_3:$ contributions from $\lambda _{24\mathcal{B}[4,0]_\ell}\lambda _{44\mathcal{B}[4,0]_\ell}$ and $\lambda _{33\mathcal{B}[4,0]_\ell}\lambda _{44\mathcal{B}[4,0]_\ell}$, there is additionally a triple-trace $:S_2S_2\partial^\ell S_2$ operator that is only exchanged in $\langle S_4S_4S_4S_4\rangle$ and beyond. We convert our $\lambda _{k_1k_2\mathcal{B}[4,0]_\ell}\lambda _{44\mathcal{B}[4,0]_\ell}$ results into contributions to $\lambda _{44\mathcal{B}[4,0]_\ell}^2$ by writing
+\begin{align}
+    \lambda _{44\mathcal{B}[4,0]_\ell}^2 \supset&\; \frac{1}{\mathcal{Y}_{33}^{0,0}\mathcal{C}^{\mathcal{B}[4,0]_\ell,0,0}_{\mathcal{O}_{14+\ell,\ell+2,3\;3}}}
+    \frac{\left(\mathcal{Y}_{33}^{-2,0}\mathcal{C}^{\mathcal{B}[4,0]_\ell,-4,0}_{\mathcal{O}_{14+\ell,\ell+2,3\;3}}\right)^2}{\mathcal{Y}_{33}^{-2,-2}\mathcal{C}^{\mathcal{B}[4,0]_\ell,-4,-4}_{\mathcal{O}_{14+\ell,\ell+2,3\;3}}}
+    \frac{(\lambda_{24\mathcal{B}[4,0]_\ell}\lambda_{44\mathcal{B}[4,0]_\ell})^2}{\lambda_{24\mathcal{B}[4,0]_\ell}\lambda_{24\mathcal{B}[4,0]_\ell}},
+    \label{eq:B40extract2444}\\
+    \lambda _{44\mathcal{B}[4,0]_\ell}^2 \supset&\;\frac{(\lambda_{33\mathcal{B}[4,0]_\ell}\lambda_{44\mathcal{B}[4,0]_\ell})^2}{\lambda_{33\mathcal{B}[4,0]_\ell}\lambda_{33\mathcal{B}[4,0]_\ell}},
+    \label{eq:B40extract3344}
+\end{align}
+where in the $D_{N>3}$ theory there is no $\lambda _{33\mathcal{B}[4,0]_\ell}\lambda _{44\mathcal{B}[4,0]_\ell}$. On general grounds, the $:S_2S_2\partial^\ell S_2:$ contribution will start at $O\left(c^{-3}\right)$ and will be independent of $C^4_{44}(\mathfrak{g})$. This contribution can in principle be extracted by recasting our expressions in terms of the underlying $\WW$-algebra data $C^\OO_{44}G_{\OO\OO'}C^{\OO'}_{44}$ for operators $\OO=[TW_4]^{(\ell)},[W_3W_3]^{(\ell)},[TTT]^{(\ell)}$ etc. using a convenient basis like the one used for quasi-primaries involving $:T^{n}:$ in \cite{Heckman:2024erd}. This would isolate the $:S_2S_2\partial^\ell S_2$ contributions to $\lambda _{44\mathcal{B}[4,0]_\ell}^2$, leaving only the $:S_4\partial^{\ell-2} S_4:$ contributions which are associated with $\lambda _{44\mathcal{B}[6,0]_{\ell-2}}^2$. However, it is computationally expensive to generate enough norms and coefficients using \texttt{OPEdefs} to extrapolate a general pattern. We conclude by emphasizing that these sum rules are sufficient to solve the twisted multi-correlator problem involving all $\FF_{k_1k_2k_3k_4}(\chi)$ up to $\{k_i\}=4$.
+
+
+\subsection{Regge trajectories}
+The authors of \cite{Lemos:2021azv} explored the interplay between $\mathcal{N}=(2,0)$ supersymmetry and analyticity in spin \cite{Caron-Huot:2017vep}  to organize CFT data appearing in $\langle S_2S_2S_2S_2\rangle$ into conformal Regge trajectories. Given the collection of CFT data we computed in the previous section, it will be interesting to confirm that the data appearing in more complicated correlators continues to be compatible with this structure. As a first step, we observe that the $\langle S_2S_2S_pS_p\rangle$ data in \eqref{eq:data22pp} are related along Regge trajectories for even $\ell$:
+\begin{align}
+    \lambda_{22\mathcal{D}[2,0]}\lambda_{pp\mathcal{D}[2,0]}=&\;\lim_{\ell\rightarrow-4}\left[\frac{\mathcal{Y}_{22}^{0,0}}{\mathcal{Y}_{11}^{0,0}}\;\mathcal{C}^{\mathcal{B}[2,0]_\ell,0,0}_{\mathcal{O}_{10+\ell,\ell+2,2\;2}}\;\lambda_{22\mathcal{B}[2,0]_\ell}\lambda_{pp\mathcal{B}[2,0]_\ell}\right], \label{eq:d20limit}\\
+    \lambda_{22\mathcal{D}[4,0]}\lambda_{pp\mathcal{D}[4,0]}=&\;\lim_{\ell\rightarrow-2}\left[\mathcal{C}^{\mathcal{B}[2,0]_\ell,0,0}_{\mathcal{O}_{10+\ell,\ell+2,2\;2}}\;\lambda_{22\mathcal{B}[2,0]_\ell}\lambda_{pp\mathcal{B}[2,0]_\ell}\right], \label{eq:d40limit}
+\end{align}
+where the additional factors are needed to correctly relate conformal block coefficients, as can be seen in \eqref{eq:superblockdecomptwist}. For the $\langle S_2S_pS_2S_p\rangle$ data we computed with $2< p\leq 10$, we find 
+\begin{align}
+    \lambda_{2p\mathcal{D}[p,0]}^2=&\;\lim_{\ell\rightarrow-4}\left[\;\frac{\mathcal{Y}_{\frac{p}{2}+1\frac{p}{2}+1}^{2-p,2-p}}{\mathcal{Y}_{\frac{p}{2}\frac{p}{2}}^{2-p,2-p}}\;\mathcal{C}^{\mathcal{B}[p,0]_\ell,2(2-p),2(2-p)}_{\mathcal{O}_{2p+6+\ell,\ell+2,\frac{p}{2}+1\frac{p}{2}+1}}\;\lambda_{2p\mathcal{B}[p,0]_{\ell_\text{even}}}^2\right], \\
+    \lambda_{2p\mathcal{D}[p+2,0]}^2=&\;\lim_{\ell\rightarrow-2}\left[\;\mathcal{C}^{\mathcal{B}[p,0]_\ell,2(2-p),2(2-p)}_{\mathcal{O}_{2p+6+\ell,\ell+2,\frac{p}{2}+1\frac{p}{2}+1}}\;\lambda_{2p\mathcal{B}[p,0]_{\ell_\text{even}}}^2\right], \\
+    \lambda_{2p\mathcal{D}[p,2]}^2=&\;\lim_{\ell\rightarrow-1}\left[\;\frac{\mathcal{C}^{\mathcal{B}[p,0]_\ell,2(2-p),2(2-p)}_{\mathcal{O}_{2p+6+\ell,\ell+2,\frac{p}{2}+1\frac{p}{2}+1}}}{\mathcal{C}^{\mathcal{D}[p,2],2(2-p),2(2-p)}_{\mathcal{O}_{2p+5,1,\frac{p}{2}+1\frac{p}{2}+1}}}\;\lambda_{2p\mathcal{B}[p,0]_{\ell_\text{odd}}}^2\right].
+\end{align}
+The separate relations involving even and odd $\ell$ are consistent with the results in \cite{Caron-Huot:2017vep}, wherein even and odd spin data are organized in two independent analytic functions. This separation persists for data $\lambda_{k_1k_2\mathcal{B}[p,0]_l}\lambda_{k_3k_4\mathcal{B}[p,0]_l}$ in more complicated mixed correlators, whereby data associated with 1/4-BPS $\DD[p,2]$ operators lie at $\ell=-1$ limits of $\BB[p,0]_{\ell_\text{odd}}$ data. 
+In the correlators $\langle S_3S_3S_pS_q\rangle$, we find relations like 
+\begin{align}
+    \lambda_{33\mathcal{D}[2,0]}\lambda_{pp\mathcal{D}[2,0]}=&\;\lim_{\ell\rightarrow-4}\left[\frac{\mathcal{Y}_{22}^{0,0}}{\mathcal{Y}_{11}^{0,0}}\;\mathcal{C}^{\mathcal{B}[2,0]_\ell,0,0}_{\mathcal{O}_{10+\ell,\ell+2,2\;2}}\;\lambda_{33\mathcal{B}[2,0]_\ell}\lambda_{pp\mathcal{B}[2,0]_\ell}\right],
+    \\
+    \lambda_{33\mathcal{D}[4,0]}\lambda_{pq\mathcal{D}[4,0]}=&\;\delta_{pq}\lim_{\ell\rightarrow-2}\left[\mathcal{C}^{\mathcal{B}[2,0]_\ell,0,0}_{\mathcal{O}_{10+\ell,\ell+2,2\;2}}\;\lambda_{33\mathcal{B}[2,0]_\ell}\lambda_{pp\mathcal{B}[2,0]_\ell}\right]\nonumber \\
+    &\;\hspace{2cm}+\lim_{\ell\rightarrow-4}\left[\frac{\mathcal{Y}_{33}^{0,p-q}}{\mathcal{Y}_{22}^{0,p-q}}\;\mathcal{C}^{\mathcal{B}[4,0]_\ell,0,2(p-q)}_{\mathcal{O}_{14+\ell,\ell+2,3\;3}}\;\lambda_{33\mathcal{B}[4,0]_\ell}\lambda_{pq\mathcal{B}[4,0]_\ell}\right], \\
+    \lambda_{33\mathcal{D}[6,0]}\lambda_{pq\mathcal{D}[6,0]}=&\;\lim_{\ell\rightarrow-2}\left[\mathcal{C}^{\mathcal{B}[4,0]_\ell,0,2(p-q)}_{\mathcal{O}_{14+\ell,\ell+2,3\;3}}\;\lambda_{33\mathcal{B}[4,0]_\ell}\lambda_{pq\mathcal{B}[4,0]_\ell}\right].\;
+\end{align}
+Finally, the data appearing in $\langle S_4S_4S_4S_4\rangle$ obeys
+\begin{align}
+    \lambda_{44\mathcal{D}[2,0]}^2=&\;\lim_{\ell\rightarrow-4}\left[\frac{\mathcal{Y}_{22}^{0,0}}{\mathcal{Y}_{11}^{0,0}}\;\mathcal{C}^{\mathcal{B}[2,0]_\ell,0,0}_{\mathcal{O}_{10+\ell,\ell+2,2\;2}}\;\lambda_{44\mathcal{B}[2,0]_\ell}^2\right], \\
+    \lambda_{44\mathcal{D}[4,0]}^2=&\;\lim_{\ell\rightarrow-2}\left[\mathcal{C}^{\mathcal{B}[2,0]_\ell,0,0}_{\mathcal{O}_{10+\ell,\ell+2,2\;2}}\;\lambda_{44\mathcal{B}[2,0]_\ell}^2\right]+\lim_{\ell\rightarrow-4}\left[\frac{\mathcal{Y}_{33}^{0,0}}{\mathcal{Y}_{22}^{0,0}}\;\mathcal{C}^{\mathcal{B}[4,0]_\ell,0,0}_{\mathcal{O}_{14+\ell,\ell+2,3\;3}}\;\lambda_{44\mathcal{B}[4,0]_\ell}^2\right], \label{eq:44D40Regge} \\
+    \lambda_{44\mathcal{D}[6,0]}^2=&\;\lim_{\ell\rightarrow-2}\left[\mathcal{C}^{\mathcal{B}[4,0]_\ell,0,0}_{\mathcal{O}_{14+\ell,\ell+2,3\;3}}\;\lambda_{44\mathcal{B}[4,0]_\ell}^2\right]+\lim_{\ell\rightarrow-4}\left[\frac{\mathcal{Y}_{44}^{0,0}}{\mathcal{Y}_{33}^{0,0}}\;\mathcal{C}^{\mathcal{B}[6,0]_\ell,0,0}_{\mathcal{O}_{18+\ell,\ell+2,4\;4}}\;\lambda_{44\mathcal{B}[6,0]_\ell}^2\right] ,
+    \label{eq:44D60Regge}
+    \\
+    \lambda_{44\mathcal{D}[8,0]}^2=&\;\lim_{\ell\rightarrow-2}\left[\mathcal{C}^{\mathcal{B}[6,0]_\ell,0,0}_{\mathcal{O}_{18+\ell,\ell+2,4\;4}}\;\lambda_{44\mathcal{B}[6,0]_\ell}^2\right].\;
+\end{align}
+which holds even with our partial result for $\lambda_{44\BB[4,0]_\ell}^2$\footnote{In particular, the sum rule relating $\lambda_{44\BB[6,0]_\ell}^2$ and $\lambda_{44\BB[4,0]_{\ell+2}}^2$ causes \eqref{eq:44D60Regge} to be satisfied automatically, regardless of the value of $\lambda_{44\BB[4,0]_{\ell}}^2$. The identity \eqref{eq:44D40Regge} holds when $\lim_{\ell\rightarrow-4}\left[\lambda_{44\BB[4,0]_{\ell}}^2\right]=\frac{1}{2}\left(C^4_{44}\right)^2$, which is true for both double-trace contributions in \eqref{eq:B40extract2444} and \eqref{eq:B40extract3344}.}. While we will not list every relation here, we have confirmed that the data of every $\DD[p,q]$ superprimary in our work can be found as a linear combination of  negative $\ell$ limits of semi-short $\BB[p,0]_\ell$ data. 
+\par
+These relations stem from analyticity in spin of the underlying $\mathcal{W}$-algebra\footnote{Importantly, the map $\rho$ in \eqref{eq:rhomap} associates a 6d operator with spin $\ell_{6d}$ with a 2d chiral operator with spin $\ell_{2d}=\ell_{6d}+6$. This means that even when we take a 6d negative spin continuation down to $\ell_{6d}=-4$, we still remain within $\ell_{2d}>1$ which was range of validity of the analyticity in spin proposed in \cite{Caron-Huot:2017vep}.}. $\mathcal{N}=(2,0)$ supersymmetry will require us to be more careful in studying analyticity in spin in 6d. It was demonstrated in \cite{Lemos:2021azv} that supersymmetry softens the Regge behavior of the four-point function $\mathcal{G}_{2222}$.
+The R-symmetry channel functions $A_{mn}^{k_{12},k_{34}}$ in \eqref{eq:blockdecomp}, encoding $\mathfrak{so}(5)_R$ representations with Dynkin label $[2n,2(m-n)]$, displayed Regge behavior such that according to \cite{Caron-Huot:2017vep}, they can be analytically continued down to spin $J>1-m-n$\footnote{While we observe this pattern in Equation (3.1) of \cite{Lemos:2021azv}, we certainly do not claim it will be true for $A_{mn}^{k_{12},k_{34}}$ functions in a general correlator $\mathcal{G}_{k_1k_2k_3k_4}$.}\footnote{ Due to the organization by the authors of \cite{Lemos:2021azv} of $\mathcal{G}_{2222}$ into reduced superblocks, we need to introduce an effective spin label $J(\mathcal{X})$, where $J(\mathcal{L}[0,0])=\ell$ and $J(\mathcal{B}[2,0])=\ell+2$.}. 
+
+A crucial point is that the Regge trajectory for a superconformal primary is accompanied by trajectories for all of the superdescendent conformal primaries. Naively extrapolating superdescendant trajectories to the (possibly negative) bound $J>1-m-n$ can give rise to spurious blocks and mismatched block coefficients. Such issues were resolved in \cite{Lemos:2021azv} for $\langle S_2S_2S_2S_2\rangle$ using an interplay between superdescendent trajectories of \textit{a priori} unrelated supermultiplets. For example, taking \eqref{eq:d20limit} for $p=2$ and analytically continuing the full superblock $\mathfrak{G}_{\mathcal{B}[2,0]_\ell}^{0,0}$ to $\ell=-4\leftrightarrow J=-2$ gives rise to numerous spurious blocks not appearing in $\mathfrak{G}_{\mathcal{D}[2,0]}^{0,0}$. Certain negative-$\ell$ blocks are accounted for using the 6d block identities
+\begin{align}
+    G^{0,0}_{\Delta,-2}(U,V)=0,\hspace{1cm}G^{0,0}_{\Delta,-4-\ell}(U,V)=\frac{\ell+1}{\ell+3}\;G^{0,0}_{\Delta,\ell}(U,V)\hspace{1cm}\text{for}\hspace{1cm} \ell\geq-1.
+\end{align}
+However, spurious blocks were only fully canceled by the conjecture that the $\mathcal{D}[2,0]$ supermultiplet is obtained be a linear combination of the $\ell\rightarrow-4$ continuation of $\mathcal{B}[2,0]_\ell$ and the $(\Delta,\ell)\rightarrow(2,-2)$ continuation of the unprotected $\mathcal{L}[0,0]_{\Delta,\ell}$ multiplet. In our conventions, the statement of \cite{Lemos:2021azv} is that
+\begin{align}
+    \lambda_{22 \mathcal{D}[2,0]}^2\mathfrak{G}_{\mathcal{D}[2,0]}^{0,0}=\lim_{l\rightarrow-4}\left[\frac{\mathcal{Y}_{22}^{0,0}}{\mathcal{Y}_{11}^{0,0}}\;\mathcal{C}^{\mathcal{B}[2,0]_l,0,0}_{\mathcal{O}_{10+l,l+2,2\;2}}\lambda_{22 \mathcal{B}[2,0]_{l}}^2\;\mathfrak{G}_{\mathcal{B}[2,0]_{l}}^{0,0}\right]-2\lambda_{22 \mathcal{D}[2,0]}^2\lim_{\substack{\Delta\rightarrow\;2\\l\rightarrow\;-2}}\left[\mathfrak{G}_{\mathcal{L}[0,0]_{\Delta,l}}^{0,0}\right].
+\end{align}
+In principle, this conjectures the following dynamical constraint on the unprotected datum $\lambda_{22\mathcal{L}[0,0]_{\Delta,\ell}}^2$:
+\begin{align}
+    \lim_{\substack{\Delta\rightarrow\;2\\\ell\rightarrow\;-2}}\left[\lambda_{22\mathcal{L}[0,0]_{\Delta,\ell}}^2\right]=-2\lambda_{22\DD[2,0]}^2=-\frac{8}{c}.
+\end{align}
+Another issue they considered arose from \eqref{eq:d40limit} for $p=2$, where they found
+\begin{align}
+    \lambda_{22 \mathcal{D}[4,0]}^2\mathfrak{G}_{\mathcal{D}[4,0]}^{0,0}=\lim_{\ell\rightarrow-2}\left[\mathcal{C}^{\mathcal{B}[2,0]_\ell,0,0}_{\mathcal{O}_{10+\ell,\ell+2,2\;2}}\lambda_{22 \mathcal{B}[2,0]_{\ell}}^2\;\mathfrak{G}_{\mathcal{B}[2,0]_{\ell}}^{0,0}\right]-\left(\text{spurious blocks}\right).
+\label{eq:d40resolution}
+\end{align}
+The spurious blocks in this limit amount to a $(\Delta,\ell)=(8,0)$ block in the $[0,0]$ R-symmetry channel, as well as $(7,-1)$ and $(9,-1)$ blocks in the $[0,2]$ channel, none of which appear in $\mathfrak{G}_{\mathcal{D}[4,0]}^{0,0}$. It was noted that the limit $l=-2\leftrightarrow J=0$ falls outside of the domain of analyticity in spin for the channels $[0,0]$ and $[0,2]$ and the authors suggested that we can accept this non-analyticity and ignore any spurious blocks\footnote{\cite{Lemos:2021azv} alternatively proposed that an unprotected $\mathcal{L}$ multiplet with $(\Delta,\ell)=(4,-4)$ could cancel these spurious blocks. We were unable to achieve this with $\mathcal{L}[0,0]_{4,-4}$ without introducing several other unwanted blocks and will therefore not pursue this resolution.}.
+\par
+While we have not endeavored to compute the full set of superblocks $\mathfrak{G}_\mathcal{X}^{\Delta_{12},\Delta_{34}}$ needed to analyze Regge trajectories of all correlators studied in this work, the superblocks presented in the ancillary \texttt{Mathematica} file of \cite{Alday:2020tgi} are sufficient to study the $\langle S_3S_3S_pS_p\rangle$ cases explicitly. Consider the analytic continuation to $\mathcal{D}[4,0]$ in these more complicated correlators. In $\langle S_3S_3S_3S_3\rangle$, the datum $\lambda_{33\mathcal{D}[4,0]}^2$ in \eqref{eq:data3333} splits neatly into single-trace and double-trace pieces. We find that these pieces are separately the limits of two different semi-short multiplets:
+\begin{align}
+    \lambda_{33\mathcal{D}[4,0]}^2\big|_{:S_2S_2:}=&\;\frac{768}{5 c (5 c+22)}=\lim_{l\rightarrow-2}\left[\mathcal{C}^{\mathcal{B}[2,0]_l,0,0}_{\mathcal{O}_{10+l,l+2,2\;2}}\;\lambda_{33\mathcal{B}[2,0]_l}^2\right], \\
+    \lambda_{33\mathcal{D}[4,0]}^2\big|_{S_4}=&\;\frac{1}{6} \left(C_{33}^4\right)^2=\lim_{l\rightarrow-4}\left[\frac{\mathcal{Y}_{33}^{0,0}}{\mathcal{Y}_{22}^{0,0}}\;\mathcal{C}^{\mathcal{B}[4,0]_l,0,0}_{\mathcal{O}_{14+l,l+2,3\;3}}\;\lambda_{33\mathcal{B}[4,0]_l}^2\right].
+\end{align}
+The $:S_2S_2:$ contribution is the same kind that appears in $\langle S_2S_2S_2S_2\rangle$ and can be treated analogously to \eqref{eq:d40resolution}, i.e.
+\begin{align}
+    \frac{768}{5 c (5 c+22)}\mathfrak{G}_{\mathcal{D}[4,0]}^{0,0}=\lim_{l\rightarrow-2}\left[\mathcal{C}^{\mathcal{B}[2,0]_l,0,0}_{\mathcal{O}_{10+l,l+2,2\;2}}\lambda_{33 \mathcal{B}[2,0]_{l}}^2\;\mathfrak{G}_{\mathcal{B}[2,0]_{l}}^{0,0}\right]-\left(\text{spurious blocks}\right).
+\end{align}
+The $S_4$ contribution is a novelty of studying the $S_3\times S_3$ OPE and requires a different resolution. Indeed, we find that we acheive the same cancellation of (most) spurious blocks with the combination
+\begin{align}
+    \frac{1}{6} \left(C_{33}^4\right)^2\mathfrak{G}_{\mathcal{D}[4,0]}^{0,0}=\lim_{l\rightarrow-4}\left[\frac{\mathcal{Y}_{33}^{0,0}}{\mathcal{Y}_{22}^{0,0}}\;\mathcal{C}^{\mathcal{B}[4,0]_l,0,0}_{\mathcal{O}_{14+l,l+2,3\;3}}\lambda_{33 \mathcal{B}[4,0]_{\ell}}^2\;\mathfrak{G}_{\mathcal{B}[4,0]_{\ell}}^{0,0}\right]
+    &\;-\frac{1}{2} \left(C_{33}^4\right)^2\lim_{\substack{\Delta\rightarrow\;6\\\ell\rightarrow\;-2}}\left[\mathfrak{G}_{\mathcal{L}[2,0]_{\Delta,l}}^{0,0}\right] \nonumber \\&\;- \left(\text{spurious blocks}\right),
+\label{eq:33D40blockRegge}
+\end{align}
+where now the unprotected $\mathcal{L}[2,0]_{\Delta,\ell}$ multiplet is needed to cancel unwanted operators and we have the constraint that 
+\begin{align}
+    \lim_{\substack{\Delta\rightarrow\;6\\\ell\rightarrow\;-2}}\lambda_{33\LL[2,0]_{\Delta,\ell}}^2=-3\lambda_{33\mathcal{D}[4,0]}^2\big|_{S_4}=-\frac{1}{2}\left(C_{33}^4\right)^2.
+\end{align}
+With this combination, we are left with precisely $\mathfrak{G}_{\mathcal{D}[4,0]}^{0,0}$ plus the same set of spurious blocks with identical coefficients in the $[0,0]$ and $[0,2]$ channels as in \eqref{eq:d40resolution}. To argue that we can again ignore these spurious blocks would require knowledge of the Regge behavior of $\langle S_3S_3S_3S_3\rangle$\footnote{While it is plausible that the $\langle S_3S_3S_3S_3\rangle$ channel functions $A_{m n}^{0,0}$ continue to exhibit analyticity in spin for $J>1-m-n$ for the cases $m+n\leq4$ that appeared in $\langle S_2S_2S_2S_2\rangle$, the new superblocks arising in $\DD[3,0]\times\DD[3,0]$ may modify this. To conduct the analogous study as in \cite{Lemos:2021azv}, we would need to analyze the three reduced correlator functions $a_{0,0}(z,\bar{z})$, $a_{1,0}(z,\bar{z})$, and $a_{0,1}(z,\bar{z})$ that arise in $\langle S_3S_3S_3S_3\rangle$ \cite{Dolan:2004mu} and their behavior on the second sheet around the branch cut starting at  $\bar{z}=1$. The (unknown) reduced block decomposition of $a_{i,j}(z,\bar{z})$ would yield $J(\BB[4,0]_\ell)$ and hence, the extent to which we can neglect certain spurious blocks that appear when considering negative-$\ell$ limits to $\DD[4,0]$ and $\DD[6,0]$ in \eqref{eq:33D40blockRegge} and \eqref{eq:33D60blockRegge}.\label{footnote3333reducedblock}}. We postpone further speculation and note that the superblocks in $\langle S_3S_3S_3S_3\rangle$ are sufficient to make the analogous observation for $\langle S_3S_3S_pS_p\rangle$. When $p=4$ for instance,
+\begin{align}
+    \lambda_{33\mathcal{D}[4,0]}\lambda_{44\mathcal{D}[4,0]}\big|_{:S_2S_2:}=&\;\frac{1344}{5 c (5 c+22)}=\lim_{l\rightarrow-2}\left[\mathcal{C}^{\mathcal{B}[2,0]_l,0,0}_{\mathcal{O}_{10+l,l+2,2\;2}}\;\lambda_{33\mathcal{B}[2,0]_l}\lambda_{44\mathcal{B}[2,0]_l}\right], \nonumber \\
+    \lambda_{33\mathcal{D}[4,0]}\lambda_{44\mathcal{D}[4,0]}\big|_{S_4}=&\;\frac{(c+3) \left(C_{33}^4\right)^2}{2 (c+2)}-\frac{48 (c+10)}{c (5 c+22)}=\lim_{l\rightarrow-4}\left[\frac{\mathcal{Y}_{33}^{0,0}}{\mathcal{Y}_{22}^{0,0}}\;\mathcal{C}^{\mathcal{B}[4,0]_l,0,0}_{\mathcal{O}_{14+l,l+2,3\;3}}\;\lambda_{33\mathcal{B}[4,0]_l}\lambda_{44\mathcal{B}[4,0]_l}\right].
+\end{align}
+Then similarly we have 
+\begin{align}
+\frac{1344}{5 c (5 c+22)}\mathfrak{G}_{\mathcal{D}[4,0]}^{0,0}=\lim_{l\rightarrow-2}\left[\mathcal{C}^{\mathcal{B}[2,0]_l,0,0}_{\mathcal{O}_{10+l,l+2,2\;2}}\lambda_{33 \mathcal{B}[2,0]_{l}}\lambda_{44 \mathcal{B}[2,0]_{l}}\;\mathfrak{G}_{\mathcal{B}[2,0]_{l}}^{0,0}\right]-\left(\text{spurious blocks}\right),
+\end{align}
+and
+\begin{align}
+    \left(\frac{(c+3) \left(C_{33}^4\right)^2}{2 (c+2)}-\frac{48 (c+10)}{c (5 c+22)}\right)\mathfrak{G}_{\mathcal{D}[4,0]}^{0,0}=&\;\lim_{l\rightarrow-4}\left[\frac{\mathcal{Y}_{33}^{0,0}}{\mathcal{Y}_{22}^{0,0}}\;\mathcal{C}^{\mathcal{B}[4,0]_l,0,0}_{\mathcal{O}_{14+l,l+2,3\;3}}\lambda_{33 \mathcal{B}[4,0]_{\ell}}\lambda_{44 \mathcal{B}[4,0]_{\ell}}\;\mathfrak{G}_{\mathcal{B}[4,0]_{\ell}}^{0,0}\right] \nonumber \\
+    &\;-3\left(\frac{(c+3) \left(C_{33}^4\right)^2}{2 (c+2)}-\frac{48 (c+10)}{c (5 c+22)}\right)\lim_{\substack{\Delta\rightarrow\;6\\\ell\rightarrow\;-2}}\left[\mathfrak{G}_{\mathcal{L}[2,0]_{\Delta,l}}^{0,0}\right] \nonumber \\ &\;- \left(\text{spurious blocks}\right),
+\end{align}
+which would give the constraint that 
+\begin{align}
+    \lim_{\substack{\Delta\rightarrow\;6\\\ell\rightarrow\;-2}}\lambda_{33\LL[2,0]_{6,-2}}\lambda_{44\LL[2,0]_{6,-2}}=-3\lambda_{33\mathcal{D}[4,0]}\lambda_{44\mathcal{D}[4,0]}\big|_{S_4}=-3\left(\frac{(c+3) \left(C_{33}^4\right)^2}{2 (c+2)}-\frac{48 (c+10)}{c (5 c+22)}\right).
+\end{align}
+The $\DD[6,0]$ contribution to $\langle S_3S_3S_pS_p\rangle$ involves $:S_3S_3:$ and other multi-traces\footnote{In particular, when $p=3$ we only have $:S_3S_3:$ while for $p>3$ we have a linear combination of $:S_3 S_3:$, $:S_2 S_4:$, and $:S_2 S_2S_2:$.} and obeys
+\begin{align}
+    \lambda_{33\mathcal{D}[6,0]}\lambda_{pp\mathcal{D}[6,0]}\mathfrak{G}_{\DD[6,0]}^{0,0}=&\;\lim_{l\rightarrow-2}\left[\mathcal{C}^{\mathcal{B}[4,0]_l,0,0}_{\mathcal{O}_{14+l,l+2,3\;3}}\;\lambda_{33\mathcal{B}[4,0]_l}\lambda_{pp\mathcal{B}[4,0]_l}\mathfrak{G}_{\BB[4,0]_\ell}^{0,0}\right]\;-\text{(spurious blocks)},
+\label{eq:33D60blockRegge}
+\end{align}
+where the spurious blocks are $\ell=-1$ blocks in the $[0,2]$ and $[2,2]$ channels and a $\Delta=12$ scalar in the $[0,4]$ channel. This is analogous to the situation with the $:S_2S_2:$ superprimary of $\DD[4,0]$ in $\langle S_2S_2S_pS_p\rangle$. Again, whether or not we can neglect these spurious blocks and attribute them to a breakdown of analyticity in spin will depend on the Regge behavior of $\GG_{33pp}$ and the effective spin label $J(\BB[4,0]_\ell)$, i.e. how $\BB[4,0]_\ell$ blocks are organized in the reduced superblock decomposition of $\langle S_3S_3S_pS_p\rangle$ alluded to in Footnote \ref{footnote3333reducedblock}. Considering this discussion and the relation \eqref{eq:44D60Regge}, in $\langle S_4S_4S_pS_p\rangle$ we might expect an additional relation involving $\BB[6,0]_{-4}$ and $\LL[4,0]_{10,-2}$ which would capture the single-trace $S_6$ exchange that only appears in $S_4\times S_4$ and beyond. 
+\begin{comment}
+\textcolor{red}{Our observations that single-trace 1/2-BPS $\DD[p,0]$ operators seem to lie on unprotected $\LL[p-2,0]$ Regge tractories could be the supersymmetric, higher-spin generalization of the phenomena in Ising or $O(N)$ models where numerical evidence suggests that the stress tensor lies on the leading curved trajectory.}
+\end{comment}
+We postpone further discussion and alternative resolutions to the spurious block problems to a more comprehensive study of $\langle S_3S_3S_pS_p\rangle$ and $\langle S_4S_4S_pS_p\rangle$ in future work.
+
+\section{Consistency with perturbative M-theory}
+\label{Mtheory}
+6d (2,0) theories of type $\mathfrak{g}=A_{N-1}$ were conjectured to be holographically dual to M-theory on $AdS_7\times S^4$ in one of the earliest examples of the AdS/CFT correspondence \cite{Maldacena:1997re}. The duality was extended to relate (2,0) theories of type $\mathfrak{g}=D_{N}$ to the M-theory orbifold $AdS_7\times S^4/\mathbb{Z}_2$ in \cite{Aharony:1998rm, Witten:1998xy}. It will be convenient to collectively refer to these M-theory duals as $AdS_7\times S_4/\mathbb{Z}_\mathfrak{o}$, where the ``orbifold factor" $\mathfrak{o}$ equals 1 for $\mathfrak{g}=A_{N-1}$ and 2 for $\mathfrak{g}=D_{N}$. 
+\par
+It has been a long-standing goal in holography to constrain the full S-matrix of supergravitons in $D$-dimensional string or M-theory on $\mathbb{R}^D$ using CFT$_d$ correlators, their duality to scattering on $AdS_{d+1}\times \MM_{D-d-1}$, and an appropriate $D$-dimensional flat space limit thereof  \cite{Polchinski:1999ry,Susskind:1998vk,Giddings:1999jq,Penedones:2010ue,Fitzpatrick:2011jn,Fitzpatrick:2011hu}. This program has been initiated for M-theory on $\mathbb{R}^{11}$ from the perspective of 3d $\NN=8$ ABJM theory in \cite{Chester:2018aca,Binder:2018yvd,Binder:2019mpb,Alday:2020dtb,Alday:2021ymb,Alday:2022rly,Chester:2023qwo,Chester:2024bij} and for 6d $(2,0)$ theory in \cite{Chester:2018dga,Alday:2020tgi,Alday:2020dtb,Alday:2020lbp}. 
+\begin{comment}
+Starting with an M-theory effective action of the form
+\begin{align}
+    S=\frac{1}{2\ell_{11}^9}\int d^{11}x\left(R+\text{SUSY completion}\right)+,
+\end{align}
+\end{comment}
+The M-theory supergraviton S-matrix $\AA$ can be organized in small-momentum expansion in terms of the 11d Planck length $\ell_{11}$ as 
+\begin{align}
+\AA(s,t)=\ell_{11}^9\AA_{R}\big(1&\;+\ell_{11}^{6}f_{R^4}+\text{\textcolor{red}{$\cancel{\ell_{11}^{8}f_{D^2R^4}}$}}+\ell_{11}^9f_{R|R}+\text{\textcolor{red}{$\cancel{\ell_{11}^{10}f_{D^4R^4}}$}}+\ell_{11}^{12}f_{D^6R^4}\nonumber \\&\;+\ell_{11}^{14}f_{D^8R^4}+\ell_{11}^{15}f_{R|R^4}+\ell_{11}^{16}f_{D^{10}R^4}+\ell_{11}^{18}\left(f_{R|R|R}+f_{D^{12}R^4}\right)+\dots\big),
+\label{eq:Mtheoryamplitude}
+\end{align}
+where $R$ denotes contributions from 11d supergravity, $f_{\OO}=\frac{\AA_{\OO}}{\AA_{R}}$ are polynomials in the 11d Mandelstam variables $s,t$ with \textit{a priori} unfixed coefficients, and the expressions ``$\OO_1|\dots|\OO_{n+1}$" denote an $n$-loop diagram with vertices $\OO_i$. Among these terms, only the tree-level higher derivative terms up to $D^6R^4$ are believed to be protected by supersymmetry and known via duality to type II string theory. Further, the $D^2R^4$ term is redundant while $D^4R^4$ was can be shown to vanish via string theory. As a proof of concept of this M-theory bootstrap, \cite{Chester:2018dga} used the $A_{N-1}$ theory and its reduction to $\WW_N$ to demonstrate consistency between M-theory EFT and CFT data appearing in $\langle S_{k}S_{k}S_{k}S_{k}\rangle$ and exactly recovered the $R^4$ term from $\langle S_{3}S_{3}S_{3}S_{3}\rangle$. The authors of \cite{Alday:2020tgi} also recovered 1-loop terms involving $R$ and $R^4$ vertices using the analytic bootstrap\footnote{By contrast, more progress can made be from the ABJM (i.e. M2 brane) perspective thanks to its Lagrangian formulation \cite{Aharony:2008ug}. Using constraints from supersymmetric localization, \cite{Chester:2018aca} and \cite{Binder:2018yvd} recovered the $R^4$ and (lack of a) $D^4R^4$ term, while \cite{Chester:2024bij} numerically recovers the $D^6R^4$ term and offers a prediction for the unprotected $D^8R^4$ term. The authors of \cite{Alday:2022rly} recovered 1-loop terms involving $R$ and $R^4$ vertices using the analytic bootstrap, fixing contact terms using localization.}. In this section, we will demonstrate that the conjecture of \cite{Beem:2014kka} continues to be consistent with M-theory EFT expectations for any four-point correlator $\langle S_{k_1}S_{k_2}S_{k_3}S_{k_4}\rangle$ in 6d (2,0) theories of type $\mathfrak{g}=A_{N-1},D_N$.
+\par
+Compactification on $AdS_7\times S^4/\mathbb{Z}_\mathfrak{o}$ introduces powers of $L_{S^4}=\frac{1}{2}L_{AdS_7}$ into our expansion parameter, which we wish to recast in terms holographic 6d (2,0) theory quantities. The holographic dictionary \cite{Maldacena:1997re} and the anomaly arguments of \cite{Intriligator:2000eq} identify 
+\begin{align}
+    \left(\frac{L_{AdS_7}}{\ell_{11}}\right)^9=16\mathfrak{o}c_\mathfrak{g}+O\left(c_\mathfrak{g}^{0}\right).
+\end{align}
+The author of \cite{Intriligator:2000eq} demonstrated that at large $N$, the central charge $c_\mathfrak{g}$ can itself be organized in terms of $\mathfrak{o}$ as\footnote{$O(N^2)$ terms are absent in $A_{N-1}$ theories, however holography allowed the $O(N^1)$ term to be computed from $R^4$ corrections in \cite{Tseytlin:2000sf} and the $O(N^0)$ term from 1-loop 11d supergravity calculations in \cite{Beccaria:2014qea,Mansfield:2003bg}.} 
+\begin{align}
+c_\mathfrak{g}=\left(2\mathfrak{o}\right)^{2}N^3+O(N^2),
+\label{eq:orbifoldc}
+\end{align}
+allowing us to arrange our perturbative M-theory expansion \eqref{eq:Mtheoryamplitude} in terms of $c_\mathfrak{g}$ and $\mathfrak{o}$\footnote{This is analogous to the situation in ABJM theory, i.e. the 3d $\NN=8$ $U(N)_k\times U(N)_{-k}$ Chern-Simons theory which, for fixed $k=1,2$, is the worldvolume theory of M2 branes on a $\mathbb{C}^4/\mathbb{Z}_k$ singularity. At large $N$ this is dual to $AdS_4\times S^7/\mathbb{Z}_k$ and the dictionary and sphere free energy computations give \cite{Chester:2018aca}
+\begin{align}
+    \left(\frac{L_{AdS_4}}{\ell_{11}}\right)^9=\frac{3\pi}{2^{11}}k 
+ c_{N,k}+O( c_{N,k}^0), \hspace{2cm}  c_{N,k}=\frac{2^6}{3\pi}(2k)^{1/2}N^{3/2}+O(k^{-1/2}N^{1/2}).
+\end{align}}.
+Compactification and holography allow us to recast the 11d supergraviton amplitude \eqref{eq:Mtheoryamplitude} into the 6d (2,0) correlator $\mathcal{G}_{k_1k_2k_3k_4}\equiv\GG_{\{k_i\}}$, which we expand as
+\begin{align}
+    \GG_{\{k_i\}}=\GG_{\{k_i\}}^{\text{(GFF)}}
+    +\frac{1}{c_\mathfrak{g}}\GG_{\{k_i\}}^{(R)}
+    +\frac{1}{\mathfrak{o}^{2/3}c_\mathfrak{g}^{5/3}}\GG_{\{k_i\}}^{(R^4)}
+    +\frac{1}{\mathfrak{o}^{4/3}c_\mathfrak{g}^{7/3}}\GG_{\{k_i\}}^{(D^6R^4)}
+    &\;+\sum_{n=8}^\infty\frac{1}{\mathfrak{o}^{\frac{2n+6}{9}}c_\mathfrak{g}^{\frac{2n+15}{9}}}\GG_{\{k_i\}}^{(D^{2n}R^4)}
+    \nonumber \\&\;
+    + \sum_{\substack{\{l\}}}\frac{F_{\{l\},\mathfrak{o}}}{c_\mathfrak{g}^{\#_{\{l\}}}}\GG_{\{k_i\}}^{(\text{loops}_{\{l\}})}.
+\end{align}
+\begin{comment}
+where the $c_\mathfrak{g}$-dependence of $\GG_{\{k_i\}}$ lies in the CFT data $\{\Delta,\lambda_{k_ik_j\chi}\}$.
+\end{comment}
+The first line contains the generalized free field contribution and tree-level contributions from supergravity and the higher derivative corrections $D^{2n}R^4$ with $n\neq1,2$ allowed by M-theory. The second line contains all loop corrections constructed from the vertices in the first line, where the exponent $\#_{\{l\}}$ can be determined by dimensional analysis. In analogy to the ABJM discussion in \cite{Chester:2024bij}, integrating out the $S^4/\mathbb{Z}_\mathfrak{o}$ yields a factor $\text{Vol}(S^4/\mathbb{Z}_\mathfrak{o})\sim\mathfrak{o}^{-1}$ in the $AdS_7$ effective action which cancels the $\mathfrak{o}$-dependence in the supergravity terms and staggers the power-law $\mathfrak{o}$-dependence in the remaining tree-level higher derivative terms $D^{2n}R^4$. The loop terms require a sum over Kaluza-Klein modes on $S^4/\mathbb{Z}_\mathfrak{o}$ and therefore have a more complicated $\mathfrak{o}$-dependence encoded in $F_{\{l\},\mathfrak{o}}$.
+\par
+The authors of \cite{Chester:2018dga} argued that CFT data associated with $\WW$-algebra type multiplets $\XX$ appearing in \eqref{eq:twistmultiplets} should only encode properties of the protected terms in M-theory, i.e. $R$, $R^4$, and $D^6R^4$. Their  data should therefore truncate to include just
+\begin{align}
+    \lambda_{k_1k_2\XX} \lambda_{k_3k_4\XX}=\lambda_{k_1k_2\XX}^{(0)} \lambda_{k_3k_4\XX}^{(0)}
+    +\frac{1}{c_\mathfrak{g}}\lambda_{k_1k_2\XX}^{(R)} \lambda_{k_3k_4\XX}^{(R)}
+    &\;+\frac{1}{\mathfrak{o}^{2/3}c_\mathfrak{g}^{5/3}}\lambda_{k_1k_2\XX}^{(R^4)} \lambda_{k_3k_4\XX}^{(R^4)}
+    +\frac{1}{\mathfrak{o}^{4/3}c_\mathfrak{g}^{7/3}}\lambda_{k_1k_2\XX}^{(D^6R^4)} \lambda_{k_3k_4\XX}^{(D^6R^4)}\nonumber 
+    \\&\;+ \sum_{\substack{i,j,k\\i+j+k>1}}\frac{F_{i,j,k,\mathfrak{o}}}{c_\mathfrak{g}^{i+\frac{5}{3}j+\frac{7}{3}k}}\lambda_{k_1k_2\XX}^{(\text{loops}_{i,j,k})} \lambda_{k_3k_4\XX}^{(\text{loops}_{i,j,k})},
+\label{eq:Wdatascaling}
+\end{align}
+where the last term is a sum over contributions from ($i+j+k-1$)-loop diagrams involving $i$, $j$, and $k$  vertices of type $R$, $R^4$, and $D^6R^4$, respectively.
+\par
+The first check of our $\WW$-algebra results is at $O(c_{\mathfrak{g}}^{-1})$, where 11d supergravity calculations provide an independent expression for $\lambda_{k_1k_2\mathcal{D}[p,0]}^{(R)} \lambda_{k_3k_4\mathcal{D}[p,0]}^{(R)}$ for $p<k_i+k_j$. Recall from Section \ref{OPEselectionrules} that these non-extremal couplings are dual to cubic couplings of single-particle states in supergravity. As summarized in \cite{Alday:2020dtb}, we have that
+\begin{align}
+    \frac{1}{c_\mathfrak{g}}\lambda_{k_1k_2\mathcal{D}[p,0]}^{(R)} \lambda_{k_3k_4\mathcal{D}[p,0]}^{(R)} =\left(\mathcal{Y}_{\frac{p}{2}\frac{p}{2}}^{k_{12},k_{34}}\right)^{-1}g_{k_1k_2p}\;g_{k_3k_4p}.
+\label{eq:11dsugraOPE}
+\end{align}
+where $\mathcal{Y}_{\frac{p}{2}\frac{p}{2}}^{k_{12},k_{34}}$ was defined in \eqref{eq:Rgluing}. The quantities $g_{k_ik_jp}$ are cubic couplings between Kaluza-Klein scalars $\phi_{k_i}$ in the $AdS_7$ effective action. They were computed in \cite{Bastianelli:1999en,Corrado:1999pi} for $AdS_7\times S^4$, which using \eqref{eq:orbifoldc} implies that for $AdS_7\times S^4/\mathbb{Z}_\mathfrak{o}$ we have
+\begin{align}
+    g_{k_1k_2k_3}=\frac{2^{k_1+k_2+k_3-1}}{\left(\pi^3 c_\mathfrak{g}\right)^\frac{1}{2}}\Gamma\left[\frac{k_1+k_2+k_3}{2}\right]\frac{\Gamma\left[\frac{k_2+k_3-k_1+1}{2}\right]\Gamma\left[\frac{k_3+k_1-k_2+1}{2}\right]\Gamma\left[\frac{k_1+k_2-k_3+1}{2}\right]}{\sqrt{\Gamma\left[2k_1-1\right]\Gamma\left[2k_2-1\right]\Gamma\left[2k_3-1\right]}},
+\end{align}
+Our results for all (non-extremal) $\lambda_{k_1k_2\mathcal{D}[p,0]} \lambda_{k_3k_4\mathcal{D}[p,0]}$ in both $A_{N-1}$ and $D_N$ theories up to $\{k_i\}=4$ match \eqref{eq:11dsugraOPE} exactly. This agreement was demonstrated in \cite{Beem:2014kka} for $\mathfrak{g}=A_{N-1}$ for any $\lambda_{k_1k_2\mathcal{D}[p,0]}^{(R)}$ using a closed-form expression for $\WW_N$ structure constants at large-$N$ derived from \cite{Campoleoni:2011hg}. We are unaware of analogous results for truncations of $\WW_\infty^\text{e}$ which we need for a general matching when $\mathfrak{g}=D_{N}$.
+\par
+To move beyond 11d supergravity contributions, we need to study the non-trivial $c_{\mathfrak{g}}^{-1}$ expansion in the structure constants of $\WW_\mathfrak{g}$. As a result of the VOA bootstrap analysis, we only need to study the expansion of $C^4_{44}(\mathfrak{g})^2$. By expressing \eqref{eq:C444A} and \eqref{eq:C444D} in terms of $c_\mathfrak{g}$, we have the following large-$c_\mathfrak{g}$ expansions\footnote{We note that at higher orders in $1/c_D$, the $C^4_{44}(D_{N})^2$ expansion develops complex factors (cubic roots of unity) which depend on the choice of root $N(c_{D})$ chosen when inverting \eqref{eq:2dcD}. The quantity $C^4_{44}(D_{N})^2$ is manifestly real and the complex factors are artifacts of expanding \eqref{eq:C444D} in large $c_D$ instead of $N$. With these considerations, one can unambiguously extract the real coefficient of any desired order in $1/c_D$.}
+\begin{align}
+    C^4_{44}(A_{N-1})^2=&\; \frac{144}{5 c_A}-\frac{2^\frac{1}{3}1080 }{c_A^{5/3}}-\frac{88848}{25 c_A^2}+\frac{2^{\frac{2}{3}}1080}{c_A^{7/3}}+\frac{2^\frac{1}{3}25128 }{c_A^{8/3}}+\frac{2^\frac{2}{3}790632}{c_A^{10/3}}+O(c_A^{-3}) \nonumber \\
+    C^4_{44}(D_{N})^2=&\; \frac{144}{5 c_D}-\frac{2^{\frac{2}{3}}\;540}{c_D^{5/3}}-\frac{61848}{25 c_D^2}+\frac{2^\frac{1}{3}540}{c_D^{7/3}}+\frac{2^\frac{2}{3}11214}{c_D^{8/3}}+\frac{2^\frac{1}{3}280566}{c_D^{10/3}}+O(c_D^{-3}),
+\label{eq:C444largeC}
+\end{align}
+which we can unify by writing
+\begin{align}
+    C^4_{44}(\mathfrak{g})^2=&\;\frac{1}{ c_\mathfrak{g}}\frac{144}{5}-\frac{1}{\mathfrak{o}^{2/3}c_\mathfrak{g}^{5/3}}2^\frac{1}{3}1080+\frac{1}{\mathfrak{o}^{4/3}c_\mathfrak{g}^{7/3}}2^{\frac{2}{3}}1080+ \sum_{\substack{i,j,k\\i+j+k>1}}\frac{F_{i,j,k,\mathfrak{o}}}{c_\mathfrak{g}^{i+\frac{5}{3}j+\frac{7}{3}k}}\left(C^{4\;\;(\text{loops}_{i,j,k})}_{44}\right)^2.
+\label{eq:C444largec}
+\end{align}
+This is precisely the structure \eqref{eq:Wdatascaling} that we expect from M-theory arguments. In particular, there are no $\mathfrak{o}^{-8/9}c_\mathfrak{g}^{-17/9}$ 
+ or $\mathfrak{o}^{-10/9}c_\mathfrak{g}^{-19/9}$ terms, consistent with absence of $D^2R^4$ and $D^4R^4$ terms in M-theory EFT. In addition, the $A_{N-1}$ and $D_N$ theory values differ by orbifold factors in the expected way, which was not obvious from the constructions of $\WW_{N}$ and $\WW_{D_N}$ in Section \ref{Wg}. Finally, the $c_\mathfrak{g}^{-(2n+7)/9}$ terms with $n>7$ do not have power-law scalings in $\mathfrak{o}$, so we associate them with loops built from $R$, $R^4$, and $D^6R^4$ vertices, as opposed to unprotected tree-level $D^{2m}R^4$ vertices with $m\geq8$ which are not expected to be captured by $\WW_\mathfrak{g}$. Some correlators depend instead on the combinations $(C^4_{33})^2$, $c_A^{-1/2}C^4_{33}$ , or $c_\mathfrak{g}^{-1/2}C^4_{44}(\mathfrak{g})$ and one can check that these combinations exhibit the same $c_{\mathfrak{g}}^{-1}$ expansion structure as \eqref{eq:C444largec}.
+\par
+The discussion in Section \ref{merobootstrap} implied that every twisted correlator $\FF_{k_1k_2k_3k_4}$ for any $\{k_i\}$ can be expressed in terms of just $c_\mathfrak{g}$ and $C^4_{44}(\mathfrak{g})$, so all CFT data in this protected subsector will inherit the scaling \eqref{eq:Wdatascaling}, other than for $\langle S_2S_2S_pS_p\rangle$ and its crossed channels where data is $c_{\mathfrak{g}}^{-1}$-exact. In particular, semi-short coefficients $\lambda_{k_1k_2\mathcal{B}[p,0]_\ell} \lambda_{k_3k_4\mathcal{B}[p,0]_\ell}$ receives  $R^4$ and $D^6R^4$ higher derivative corrections. This comes in contrast to the computation of other unknown coefficients and anomalous dimensions in in \cite{Alday:2020tgi,Heslop:2017sco,Abl:2019jhh}, where long $\lambda_{22\LL[0,0]_{\Delta,\ell}}^2$ data only receives $R^4$ corrections for $\ell=0$ and semi-short $\lambda_{22\BB[0,2]_{\ell}}^2$ data receive no $R^4$ correction at all. Similarly, semi-short data in the ABJM theory does not receive $R^4$ corrections \cite{Chester:2018aca,Chester:2024bij}. These restrictions come from the strategy proposed by \cite{Heemskerk:2009pn}, wherein unknown CFT data is determined exactly by demanding crossing symmetry on a truncated superconformal block expansion order-by-order in $c^{-1}$. By virtue of VOA associativity, the $\WW_\mathfrak{g}$ algebra sector of 6d (2,0) theories satisfies crossing symmetry automatically at every order in $c_\mathfrak{g}^{-1}$ and all data in this sector is corrected by $R^4$, $D^6R^4$, and loops thereof thanks to their dependence on $C^4_{44}(\mathfrak{g})$.
+\par
+By incorporating the second family of holographic 6d (2,0) theories, i.e. those of type $D_N$, our results complete a non-trivial consistency check between the 6d (2,0)/$\WW$-algebra conjecture, holography, and the protected structures in perturbative M-theory. 
+
+\section{Discussion and outlook}
+The main result of our paper was to extract explicit formulae for 6d (2,0) CFT data $\lambda_{k_1k_2\XX}\lambda_{k_3k_4\XX}$ from the conjectured correspondence to $\WW_\mathfrak{g}$ algebras. Along the way, we outlined technicalities involving the superblocks of mixed correlators in (2,0) theories and their chiral algebra twist. We also elucidated finite-$N$ aspects of 6d (2,0) $\WW_\mathfrak{g}$ algebras beyond the Virasoro algebra, including $\WW_{D_N}$, which have not previously appeared in the 6d (2,0) literature. Using our explicit 6d data, we commented on generalizations of the Regge trajectory discussion in \cite{Lemos:2021azv} for the correlators $\langle S_3S_3S_pS_p\rangle$. Finally, we demonstrated the consistency of the $\WW_\mathfrak{g}$ algebra conjecture for $\mathfrak{g}=A_{N-1},D_N$ with protected higher derivative corrections in M-theory.
+\par
+The most obvious future direction is to use our CFT data in a numerical multi-correlator bootstrap program analogous to the studies of 3d $\mathcal{N}=8$ theories in \cite{Agmon:2019imm} and 4d $\NN=4$ theories in \cite{Bissi:2020jve}. This could involve either comparing bounds on $\WW$-algebra data with our explicit formulae or inputting these formulae to obtain sharper bounds on data not captured by the $\WW$-algebra. If one pursued the former strategy and the exact data saturated the numerical bounds, one could use the extremal functional method of \cite{El-Showk:2012vjm} to extract the spectrum and approximations of OPE coefficients for all remaining CFT data. It would also be nice to devise a way to impose the Regge trajectory constraints that relate certain protected single-trace data to negative spin limits of unprotected $\LL$ data.
+\par
+One obstacle is that the standard numerical bootstrap used in \cite{Beem:2015aoa,Alday:2022ldo} converges substantially more slowly in 6d than in lower dimensions. While the semidefinite program solver \texttt{SDBP} \cite{Simmons-Duffin:2015qma} 
+has been upgraded \cite{Chang:2024whx} since the implementation in \cite{Alday:2022ldo}, it would be interesting to attack the 6d (2,0) bootstrap using alternative numerical strategies. For example, the iterative application of the Lorentzian inversion formula in \cite{Lemos:2021azv} could be applied to more complicated four-point functions where the $\WW$-algebra seed data is more complicated and theory-dependent. One could also incorporate the dispersion relation of \cite{Carmi:2019cub} in intermediate steps in the iteration, especially now that a mixed correlator dispersion kernel has been derived in \cite{Carmi:2025mtx}, which is needed given the form of reduced superblocks of $\langle S_2S_2S_pS_p\rangle$.
+\par
+The reinforcement learning approach proposed in \cite{Kantor:2021kbx,Kantor:2021jpz} was applied to 6d (2,0) theories in \cite{Kantor:2022epi}. Their method was subsequently improved and complemented by another non-convex optimization algorithm in \cite{Niarchos_BootSTOP}. The implementation for a 1d defect CFT bootstrap problem in
+ \cite{Niarchos:2023lot} demonstrated these strategies' ability to reproduce rigorous results in \cite{Cavaglia:2021bnz,Cavaglia:2022qpg}, especially once supplied with known theoretical input. One difference is that the theoretical input we propose in 6d are a set of explicit OPE coefficients, whereas the input in the defect problem \cite{Niarchos:2023lot,Cavaglia:2021bnz,Cavaglia:2022qpg} were integrated correlator constraints obtained from localization.
+\par
+Another direction is to examine 6d (2,0) correlation functions in the presence of defects, as has been pursued in e.g. \cite{Drukker:2020swu,Drukker:2020atp,Meneghelli:2022gps,Chen:2023yvw,Rigatos:2025sar}\footnote{We note that \cite{Rigatos:2025sar} appeared on the arXiv the day after the appearance of the first version of this work.}. Surface defects inserted orthogonal to the chiral algebra $(z,\bar{z})$ plane preserve the supercharge $\mathbf{Q}$ needed to define the cohomology, allowing us to extract exact defect CFT data from the VOA. It would be interesting to compute such data beyond leading order in $1/c_\mathfrak{g}$ (i.e. the 11d supergravity approximation) using our closed-form expressions for $C_{44}^4(\mathfrak{g})$. More generally, in 4d $\mathcal{N}=2$ SCFTs the authors of \cite{Argyres:2022npi} used an adapted topological descent procedure to construct and classify extended operators which live in the cohomology of twisted Schur supercharges found in the original chiral algebra construction of \cite{Beem:2013sza}. There should be no obstruction, at least in principle, to carry out the same construction and classification for the analogous extended operators in 6d $(2,0)$ theories.
+\par
+Beyond the conformal bootstrap, it would be interesting to understand how the holographic dual of $\WW$-algebras arises from a top-down construction in 11d supergravity. The result should match the bottom-up picture given by minimal model holography and its even-spin counterpart \cite{Ahn:2011pv,Gaberdiel:2012uj,Gaberdiel:2012ku,Candu:2012ne}, where $\mathcal{W}_N$ and $\mathcal{W}_{D_N}$ appear naturally as boundary duals. A top-down derivation would involve a localization procedure using the cohomology of a certain Killing spinor, i.e. the bulk realization of the supercharge $\mathbf{Q}$. The analogous question was addressed in the duality between 4d $\mathcal{N}=4$ SCFTs and type IIB string theory on $AdS_5\times S^5$ in \cite{Bonetti:2016nma} where as a proof of concept, the authors performed this localization on a simplified setup involving 5d super Yang-Mills on a non-dynamical $AdS_5$ background. A similar toy model is not available for $AdS_7$ and recovering the bulk dual to 6d (2,0) $\WW$-algebras will require a full 11d supergravity localization computation.
+
+\section*{Acknowledgments}
+
+We are very grateful to Shai Chester and Costis Papageorgakis for numerous helpful discussions about 6d (2,0) theories and especially to Costis Papageorgakis for comments on the draft. This work was funded by a Science and Technology Facilities Council (STFC) studentship. 
+
+\begin{appendix}
+
+\section{6d (2,0) superconformal block conventions}
+\label{superblockconventions}
+While we will not work with block expansions of the full 6d four-point function \eqref{eq:full4pt}, our analysis of the twisted correlator will depend on our conventions in 6d. In particular, we will follow the conventions of \cite{Alday:2020tgi} by expressing 6d bosonic blocks found in \cite{Dolan:2000ut,Dolan:2011dv} as
+\begin{align}
+&\;G_{\Delta, \ell}^{\Delta_{12}, \Delta_{34}}(z, \bar{z})= \nonumber \\
+&\;\mathcal{F}_{0,0}-\frac{(\ell+3)}{\ell+1} \mathcal{F}_{-1,1}+\frac{2(\Delta-4) \Delta_{12} \Delta_{34}(\ell+3)}{(\Delta+\ell)(\Delta+\ell-2)(\Delta-\ell-4)(\Delta-\ell-6)} \mathcal{F}_{0,1} \nonumber \\
+&\;+\frac{(\Delta-4)(\ell+3)\left(\Delta-\Delta_{12}-\ell-4\right)\left(\Delta+\Delta_{12}-\ell-4\right)\left(\Delta+\Delta_{34}-\ell-4\right)\left(\Delta-\Delta_{34}-\ell-4\right)}{16(\Delta-2)(\ell+1)(\Delta-\ell-5)(\Delta-\ell-4)^2(\Delta-\ell-3)} \mathcal{F}_{0,2} \nonumber \\
+&\;-\frac{(\Delta-4)\left(\Delta-\Delta_{12}+\ell\right)\left(\Delta+\Delta_{12}+\ell\right)\left(\Delta+\Delta_{34}+\ell\right)\left(\Delta-\Delta_{34}+\ell\right)}{16(\Delta-2)(\Delta+\ell-1)(\Delta+\ell)^2(\Delta+\ell+1)} \mathcal{F}_{1,1},
+\end{align}
+\noindent
+where we define
+\begin{align}
+& \mathcal{F}_{m,n}(z, \bar{z}) \equiv \nonumber \\
+&\;\frac{(z \bar{z})^{\frac{\Delta-\ell}{2}}}{(z-\bar{z})^3}\left((-z)^{\ell} z^{m+3} \bar{z}^n{ }_2 F_1\left(\frac{\Delta+\ell-\Delta_{12}}{2}+m, \frac{\Delta+\ell+\Delta_{34}}{2}+m, \Delta+\ell+2 m ; z\right)\right. \nonumber \\
+&\;\left.{ }_2 F_1\left(\frac{\Delta-\ell-\Delta_{12}}{2}-3+n, \frac{\Delta-\ell+\Delta_{34}}{2}-3+n, \Delta-\ell-6+2 n ; \bar{z}\right)-(z \leftrightarrow \bar{z})\right).
+\end{align}
+\par
+The $\mathfrak{so}(5)_R$ harmonic functions $Y_{mn}^{a,b}(\sigma,\tau)$ are computed using the scheme described in \cite{Nirschl:2004pa,Alday:2020dtb}. In particular, $Y_{mn}^{a,b}(\sigma,\tau)$ are polynomials 
+\begin{align}
+Y_{mn}^{a,b}(\sigma,\tau)=\sum_{i=0}^{m}\sum_{j=0}^{m-i}c_{i,j}\sigma^i\tau^j,
+\end{align}
+where we solve for the coefficients $c_{i,j}$ using the $SO(\text{\texttt{d}})$ Casimir eigenfunction equation
+\begin{align}
+    L^2Y_{mn}^{a,b}(\sigma,\tau)=-2C^{a,b}_{mn}Y_{mn}^{a,b}(\sigma,\tau),
+\end{align}
+with quadratic Casimir operator\footnote{We correct a typo in the definition of $L^2$ in \cite{Alday:2020dtb} as compared with \cite{Nirschl:2004pa}.}
+\begin{align}
+    L^2=2\mathcal{D}_\text{\texttt{d}}^{a,b}-(a+b)(a+b+\text{\texttt{d}}-2),
+\end{align}
+in terms of operators
+\begin{align}
+    \mathcal{D}_\text{\texttt{d}}^{a,b}=&\;\mathcal{D}_\text{\texttt{d}}+(1-\sigma-\tau)(a\partial_\tau+b\partial_\sigma)-2a\sigma\partial_\sigma-2b\tau\partial_\tau,  \\
+    \mathcal{D}_\text{\texttt{d}}=&\;(1-\sigma-\tau)(\partial_\sigma\sigma\partial_\sigma+\partial_\tau\tau\partial_\tau)-4\sigma\tau\partial_\sigma\partial_\tau-(\text{\texttt{d}}-2)(\sigma\partial_\sigma+\tau\partial_\tau),
+\end{align}
+and eigenvalues
+\begin{align}
+    C_{mn}^{a,b}=\left(m+\frac{a+b}{2}\right)\left(m+\frac{a+b}{2}+\text{\texttt{d}}-3\right)+\left(n+\frac{a+b}{2}\right)\left(n+\frac{a+b}{2}+1\right).
+\end{align}
+We normalize $Y_{mn}^{a,b}(\sigma,\tau)$ such that the $\sigma^m$ term has coefficient $c_{m,0}=1$. For consistency with crossing symmetry, we must normalize solutions corresponding to $1\leftrightarrow2$ crossed channels such that the $\tau^m$ term has coefficient $c_{0,m}=1$.
+\par
+Twisting a 6d superblock \eqref{eq:superblock} in the manner described in Section \ref{chiraltwist} will leave us with a global $SL(2,\mathbb{R})$ block of the form 
+\begin{align}
+    g_{\Delta,l}^{\Delta_{12},\Delta_{34}}(\chi)=(-1)^l\chi^{\frac{\Delta+l}{2}}{ }_2 F_1\left(\frac{\Delta+l}{2}-\frac{\Delta_{12}}{2},\frac{\Delta+l}{2}+\frac{\Delta_{34}}{2},\Delta+l,\chi\right).
+\end{align}
+
+\section{$\mathcal{W}$-algebra structure constant relations from the VOA bootstrap}
+\label{VOAbootstrapconstraints}
+\subsection{$\mathcal{W}_{A_{N-1}}=\mathcal{W}_N$}
+\label{VOAbootstrapconstraintsA}
+Here, we list the explicit $\mathcal{W}_N$ structure constants that appear in the 6d four-point functions considered in this work. The complete set of data determined by Jacobi identities $(W_iW_jW_k)$ up to $i+j+k\leq12$ can be found in the ancilliary \texttt{Mathematica} file. The latter corrects a small number of typos in \cite{Prochazka:2014gqa}. From the $(W_3W_3W_4)$ Jacobi identities, we have
+\begin{align}
+C_{34}^3=&\;\frac{C_{33}^4 C_{44}^0}{C_{33}^0},
+&\;C_{35}^4=&\;\frac{5 (c+7) (5 c+22)}{(c+2) (7 c+114)}\frac{ \left(C_{33}^4\right)^2 C_{44}^0}{C_{33}^0 C_{34}^5}-\frac{60}{c}\frac{C_{33}^0}{C_{34}^5},
+\nonumber \\
+C_{44}^4=&\;\frac{3 (c+3) }{c+2}\frac{C_{33}^4 C_{44}^0}{C_{33}^0}-\frac{288 (c+10) }{c (5 c+22) }\frac{C_{33}^0}{C_{33}^4},
+&\;&\; 
+\nonumber \\
+C_{44}^6=&\; \frac{4}{5}\frac{C_{34}^5 C_{35}^6}{C_{33}^4 },
+&\;C_{44}^{[33]^{(0)}}=&\; \frac{4}{5}\frac{ C_{34}^5 C_{35}^{[33]^{(0)}}}{ C_{33}^4}+\frac{30 (5 c+22) }{(c+2) (7 c+114)}\frac{C_{44}^0}{C_{33}^{0}}.
+\nonumber \\
+\label{eq:WArelations}
+\end{align}
+The normalization of $W_6$ is indirectly captured by the structure constant $C_{35}^6$. The shift symmetry of $W_6$ with respect to the spin-6 composite primary $[W_3W_3]^{(0)}$ is fixed by $C_{35}^{[33]^{(0)}}$. However, these choices drop out of the correlators we will consider. From the $(W_3W_4W_5)$ Jacobi identities, we have
+\begin{align}
+C_{55}^0= \frac{5 (c+7) (5 c+22) }{(c+2) (7 c+114) }\frac{\left(C_{33}^4\right)^2 \left(C_{44}^0\right)^2}{C_{33}^0 \left(C_{34}^5\right)^2}-\frac{60}{c}\frac{C_{33}^0 C_{44}^0}{ \left(C_{34}^5\right)^2},
+\label{eq:C550}
+\end{align}
+where normalizing $W_5$ through $C_{55}^0$ fixes $\left(C_{34}^5\right)^2$.
+For brevity, we will not list structure constants involving $T$ and composites thereof. These are determined by Virasoro symmetry and are automatically computed using the \texttt{MakeOPE} command in \texttt{OPEconf}.
+
+We should point out that, in contrast to our case-by-case approach using \texttt{OPEdefs}, other methods conjecture more general expressions for $\WW_N$ structure constants $C_{ij}^k$. For example, \cite{Campoleoni:2011hg} provides a closed form expression for all structure constants in the classical $\WW_\infty[\mu]$ algebra in the primary basis. When $\mu=N$, \cite{Beem:2014kka} argue these should match those of $\WW_N$ to leading order in the double scaling limit $N\rightarrow\infty,c\rightarrow\infty,\frac{c}{4N^3}\rightarrow1$. Alternatively, the bounded nonlinearity of the quadratic basis allowed \cite{Prochazka:2014gqa} to conjecture a closed-form expression for all $\WW_N$ structure constants in this basis.
+\begin{comment}
+Note a typo in $C_{554}$ in \cite{Prochazka:2014gqa}, namely that $(c+22)$ should be $(5c+22)$.
+\end{comment}
+
+\subsection{$\mathcal{W}_{D_{N}}$}
+\label{VOAbootstrapconstraintsD}
+The complete set of $\mathcal{W}_{D_N}$ associativity relations determined from Jacobi identities $(W_iW_jW_k)$ up to $i+j+k\leq16$ can be found in Appendix A of \cite{Prochazka:2019yrm}, where no normalizations and orthogonality conditions were imposed. The only relation we need in our work is derived from the Jacobi identities for $(W_4W_4W_4)$ and $(W_4W_4W_6)$ and reads
+\begin{align}
+    C_{66}^0= \frac{4 (5 c+22) }{9 (c+24) }\frac{C_{44}^0 \left(C_{44}^4\right)^2}{\left(C_{44}^6\right)^2}-\frac{96 ((c-172) c+196) }{c (2 c-1) (7 c+68) }\frac{\left(C_{44}^0\right)^2}{\left(C_{44}^6\right)^2}.
+\end{align}
+In analogy to \eqref{eq:C550}, this relation fixes $\left(C^6_{44}\right)^2$ in terms of $\left(C^4_{44}\right)^2$ upon choosing normalizations for $W_4$ and $W_6$ through $C^0_{44}$ and $C^0_{66}$. For the reader's convenience, we include the full list of relations from $(W_iW_jW_k)$ up to $i+j+k\leq14$ in the ancilliary \texttt{Mathematica} file.
+
+\subsection{$\mathcal{W}_{E_{n}}$ with $n=\{6,7,8\}$}
+\label{VOAbootstrapconstraintsE}
+For the curious reader, we list some low-lying associativity constraints on the structure constants of $\mathcal{W}$-algebras associated with the 6d (2,0) theories of exceptional type $\mathfrak{g}=E_6,E_7,E_8$. According to \eqref{eq:6d2dc}, these theories and their $\mathcal{W}$-algebras have central charges 
+\begin{align}
+    c(E_6)=%4\times78\times12+6=%
+    3750, \hspace{2cm}c(E_7)=%4\times133\times18+7=%
+    9583,\hspace{2cm} c(E_8)=%4\times248\times30+8=%
+    29768.
+\end{align}
+We begin with $E_6$, where the algebra $\mathcal{W}_{E_6}$ should be generated by currents 
+\begin{align}
+    \{T,W_5,W_6,W_8,W_9,W_{12}\}. \nonumber
+\end{align}
+After encoding these and the most general ansatz for their OPEs in \texttt{OPEconf}, the Jacobi identies for $(W_5W_5W_5)$ and $(W_5W_5W_6)$ yield
+\begin{align}
+C_{55}^6=&\; \frac{30404351116253971248}{106383311368274257291175}\frac{C_{55}^0}{C_{66}^6}, 
+&\;C_{55}^8=&\; \frac{10293716465979085952 }{44556149344718466714675 }\frac{C_{55}^0 C_{66}^8}{
+\left(C_{66}^6\right)^2},\nonumber\\
+%
+C_{56}^5=&\; \frac{11914010550 }{1985085221}C_{66}^6,
+&\;C_{58}^5=&\;\frac{37690828101055559033536725 }{1166128012510074836999206 }\frac{\left(C_{66}^6\right)^2}{C_{66}^8},&\;\nonumber\\
+%
+C_{59}^6=&\; \frac{1431429014008559307}{165914847495201472 } \frac{C_{59}^8 C_{66}^6}{ C_{66}^8},\nonumber
+&\;C_{56}^9=&\;\frac{2235484260987977728 }{2032698883175699376625 } \frac{C_{55}^0 C_{66}^8}{ C_{59}^8 C_{66}^6},\nonumber \\ 
+%
+C_{68}^8=&\;-\frac{10511936419336 }{11642524821165}C_{66}^6,
+&\;C_{68}^6=&\; \frac{45247875130269756381327932069}{1585934097013701778318920160 }\frac{\left(C_{66}^6\right)^2}{C_{66}^8}. 
+\end{align}
+Next we consider $E_7$, where the algebra $\mathcal{W}_{E_7}$ has generating currents 
+\begin{align}\{T,W_6,W_8,W_{10},W_{12},W_{14},W_{18}\}, \nonumber 
+\end{align}
+and the Jacobi identities from $(W_6,W_6,W_6)$ yield
+\begin{align}
+C_{66}^0=&\;\frac{2745805149620258838999485395069 }{1076044622523216113178984000}\left(C_{66}^6\right)^2\nonumber \\&\hspace{2cm}+\frac{46576717347116449213903}{115954583233039833405}C_{66}^8 C_{68}^6-\frac{148807403664908783431}{169839797234930640} C_{66}^{10} C_{6,10}^6,\nonumber \\
+C_{6,10}^8=&\; \frac{93595}{65542 }\frac{C_{68}^8 C_{66}^8}{C_{66}^{10}}+\frac{209315479477}{128296806525}\frac{C_{66}^6 C_{66}^8}{C_{66}^{10}},
+\hspace{2cm}C_{6,10}^{10}= \frac{76680}{32771}\frac{C_{66}^8 C_{68}^{10}}{C_{66}^{10}}-\frac{63943397}{160621980}C_{66}^6. 
+\end{align}
+Finally, we consider $E_8$, where $\mathcal{W}_{E_8}$ is generated by
+\begin{align}
+    \{T,W_8,W_{12},W_{14},W_{18},W_{20},W_{24},W_{30}\}. \nonumber
+\end{align}
+The $(W_8,W_8,W_8)$ Jacobi identities result in the constraints
+\begin{align}
+    C_{88}^0=&\; \frac{6925404577403590259188816316880997984169199616 }{88045345956435607219790306820008146219375}\left(C_{88}^8\right)^2\nonumber\\&\hspace{6cm}-\frac{1262945634053482878813101747538432 }{22228721313722652718481896625}C_{88}^{12} C_{8,12}^8,\nonumber\\
+    C_{8,14}^8=&\;\frac{7746803635871960523136925916831176283}{286342000415603964136102039657877878 }\frac{C_{88}^{12} C_{8,12}^{8}}{C_{88}^{14}}\nonumber\\&\hspace{1.5cm}-\frac{6083452292682129493352095131537521402807334281560497720000 }{187613109448471242498376677968303642792143371445967210167 }\frac{\left(C_{88}^8\right)^2}{C_{88}^{14}},\nonumber\\
+    C_{8,14}^{12}=&\; \frac{29467}{46649 }\frac{C_{8,12}^{12} C_{88}^{12}}{C_{88}^{14}}+\frac{22575331947537763420222641169 }{22923542293722842594405548875 }\frac{C_{88}^8 C_{88}^{12}}{C_{88}^{14}},\nonumber\\
+    C_{8,14}^{14}=&\; \frac{285831 }{186596 }\frac{C_{88}^{12} C_{8,12}^{14}}{C_{88}^{14}}-\frac{175997875616173190655435383}{503814116345556980096825250}C_{88}^8.
+    \nonumber\\
+\end{align}
+We are not aware of results that determine these coefficients in analogy to the minimal representation strategies used to determine $C_{33}^4$ in $\mathcal{W}_{N}$ and $C_{44}^4$ in $\mathcal{W}_{D_N}$. Nonetheless, these results demonstrate non-trivial relations between three-point coefficients of single-trace\footnote{Again, ``single-trace" is improper terminology and we can only regard these as the generators of the 1/2-BPS chiral ring $\mathcal{M}^{1/2}_\mathfrak{g}:=\mathbb{C}^{r_\mathfrak{g}}/\text{Weyl}_\mathfrak{g}$.} operators in the exceptional 6d (2,0) theories that are accessible neither via holography nor by any convenient string or M-theory construction. 
+
+\end{appendix}
+
+%% Bibliography
+
+%%\bibliography{6dWalgebra}
+
+\printbibliography
+
+\end{document}

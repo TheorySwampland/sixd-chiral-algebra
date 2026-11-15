@@ -1,0 +1,176 @@
+%!TEX root = ../6d_chiral.tex
+
+\section{Chiral symmetry in a protected sector}
+\label{sec:chiral_derivation}
+
+In this section we set up the general algebraic machinery that is responsible for the existence of a protected chiral algebra of six-dimensional $(2,0)$ theories. Our approach is a direct generalization of the approach of \cite{Beem:2013sza} that was used to uncover a similar structure in four-dimensional $\NN=2$ SCFTs. That such a  generalization should exist is made apparent by observing that the four-dimensional $\NN=2$ superconformal algebra is a subalgebra of the six-dimensional $(2,0)$ superconformal algebra. The six-dimensional case turns out to be somewhat richer, however, due to the intricacies of $(2,0)$ superconformal representation theory. We will keep the exposition relatively brief. We refer the interested reader to the early sections of \cite{Beem:2013sza} for a detailed description of the analogous four-dimensional case.
+
+We first select a fixed  \emph{chiral algebra plane} $\Rb^2\subset\Rb^6$ on which our chiral algebra will live. The first order of business is to determine the maximal subalgebra of the full superconformal algebra that fixes this plane. The $(2,0)$ superconformal algebra is reviewed in detail in Appendix \ref{app:algebras}. It is isomorphic to the $D(4,2)$ superalgebra,%
+%%%%%%
+\footnote{This is the \emph{complexified} superalgebra. The relevant real form is $\ospf(8^\star|4)$. Our construction is perhaps most naturally phrased in terms of complexified algebras, but we will not be overly concerned with the distinction between complexified algebras and their real forms. Using the natural real forms can be  mnemonically helpful, \eg, in distinguishing the $\slf(2)$ M\"obius transformations from the $\suf(2)_R$ subalgebra of the $\uspf(4)$ R-symmetry that will be introduced shortly.}
+%%%%%%
+the maximal bosonic subalgebra of which is the product of the $\sof(6,2)$ conformal algebra times a $\uspf(4)$ R-symmetry algebra. The choice of $\Rb^2\subset\Rb^6$ breaks $\sof(6,2)$ to the $\slf(2)\times\ol{\slf(2)}$ conformal algebra on the plane, times the $\sof(4) \cong \suf(2)_1 \times \suf(2)_2$ algebra of rotations in the transverse $\Rb^4$. We can regard $\ol{\slf(2)}\times\suf(2)_2\times\uspf(4)$ as the bosonic subalgebra of the superalgebra $D(2,2)\subset D(4,2)$, so all told we are concerned with the embeddings
+%%%%%%
+\begin{equation}\label{eq:algebraembedding}
+\slf(2)\times\suf_1(2)\times\left(\ol{\slf(2)} \times \suf(2)_2 \times \uspf(4) \right) \subset   \slf(2) \times \suf(2)_1 \times D(2, 2) \subset D(4, 2)~.
+\end{equation}
+%%%%%%
+Crucially, $D(2,2)$ contains a $\suf(1,1|2)$ subalgebra, which is a necessary condition for the cohomological construction of \cite{Beem:2013sza} to go through.\footnote{An inequivalent choice of maximal subalgebra preserving the plane is $D(2,1)\times D(2,1)\subset D(4,2)$, but this is not relevant for our purposes since $D(2,1)$ does \emph{not} have an $\suf(1,1|2)$ subalgebra.}
+
+Let us describe this embedding more explicitly. Introducing coordinates $x_\mu$, $\mu=1,\ldots,6$ for $\Rb^6$, we take the chiral algebra plane to have complex coordinates $z=x_1+ix_2$ and $\zb=x_1-ix_2$. The generators of the two-dimensional conformal algebra $\slf(2)\times\ol{\slf(2)}$ that acts on this plane can be identified as follows (see Appendix \ref{app:algebras} for our conventions):
+%%%%%%
+\begin{alignat}{6}
+\label{eq:two_dimensional_conformal_generators}
+&L_0	 &~=~&\tfrac12\left(\HH+\LL_1\right)~,		\qquad\quad &
+&L_{+1}	 &~=~&\KK^{21}~,							\qquad\quad &
+&L_{-1}	 &~=~&\PP_{12}~,\\
+&\bar L_0	 &~=~&\tfrac12\left(\HH-\LL_1\right)~,		\qquad\quad &
+&\bar L_{+1}&~=~&\KK^{43}~,							\qquad\quad &
+&\bar L_{-1}&~=~&\PP_{34}~.\nn
+\end{alignat}
+%%%%%%
+We have introduced Cartan generators $\LL_{1,2,3}$ that generate rotations in the $\{x_1,x_2\}$, $\{x_3,x_4\}$, and $\{x_5,x_6\}$ planes, with eigenvalues $h_{1,2,3}$, respectively.%
+%%%%%%
+\footnote{Our conventions are such that the highest- and lowest-weight components of an $\sof(6)$ vector $v_\mu$ are $v_{h.w.}=(v_1+iv_2)/\sqrt{2}$ and $v_{l.w.}=(v_1-iv_2)/\sqrt{2}$.}
+%%%%%%
+The $\suf(2)_1$ and $\suf(2)_2$ subalgebras correspond to self-dual and anti-self dual rotations in the $\{x_3,x_4,x_5,x_6\}$ directions, with generators
+%%%%%%
+\begin{eqnarray}\label{eq:transverse_rotation_generators}
+\suf(2)_1\, & : & \qquad  \MM^1_2\,, \quad \MM^2_1\,, \quad \MM^1_1 - \MM^2_2 ~\equiv~	\LL_2 + \LL_3 ~,\\
+\suf(2)_2\, & : & \qquad  \MM^3_4\,, \quad \MM^4_3\,, \quad \MM^3_3 - \MM^4_4 ~\equiv~	\LL_2 - \LL_3 ~.\nn
+\end{eqnarray}
+%%%%%%
+The $\uspf(4)$ generators are denoted by $\RR_{\bA\bB}$ with $\bA,\bB=1,\ldots,4$. Finally the fermionic generators of the $D(2,2)$ subalgebra comprise eight \Poincare\ supercharges $\{Q_{\bA},\wt{Q}_{\bA}\}$ and their special conformal conjugates $(S_{\bA},\wt{S}_{\bA})$, transforming under a $\uspf(4)\times\suf(2)_2$ R-symmetry. The embedding of these supercharges into the six-dimensional superalgebra is given by
+%%%%%%
+\begin{equation}\label{eq:supercharge_identification}
+   {Q}_{\bA}\ceq \QQ_{\bA4} ~,\qquad 
+\wt{Q}_{\bA}\ceq \QQ_{\bA3} ~,\qquad 
+   {S}_{\bA}\ceq \SS_{\bA}^4~,\qquad
+\wt{S}_{\bA}\ceq \SS_{\bA}^3~.
+\end{equation}
+%leo not quite sure about definition of S's, need to check indices and signs
+%%%%%%
+The identification makes it clear that $(Q_{\bA},\wt{Q}_{\bA})$  and  $(S_{\bA},\wt{S}_{\bA})$ transform as doublets of $\suf(2)_2$. 
+
+From the $D(2,2)$ supercharges, we construct \emph{four} interesting nilpotent supercharges and their conjugates, generalizing the two that appeared in \cite{Beem:2013sza}:
+%%%%%%
+\begin{alignat}{4}
+\label{eq:chiral_supercharge_def}
+&\qq_1&~~\ceq~~& \wt{ Q}_{\bOn}-S_{\bTh}~,\qquad\qquad&&\qq_1^\dag&~~\ceq~~& \wt{S}_{\bFo}- Q_{\bTw}~,   \\ 
+&\qq_2&~~\ceq~~&  Q_{\bOn}+\wt{S}_{\bTh}~,\qquad\qquad&&\qq_2^\dag&~~\ceq~~& S_{\bFo}+\wt{ Q}_{\bTw}~,\nn\\
+&\qq_3&~~\ceq~~& \wt{ Q}_{\bTw}-S_{\bFo}~,\qquad\qquad&&\qq_3^\dag&~~\ceq~~& \wt{S}_{\bTh}- Q_{\bOn}~,\nn\\
+&\qq_4&~~\ceq~~&  Q_{\bTw}+\wt{S}_{\bFo}~,\qquad\qquad&&\qq_4^\dag&~~\ceq~~& S_{\bTh}+\wt{ Q}_{\bOn}~.\nn
+\end{alignat}
+%%%%%%
+Because the $D(2, 2)$ superalgebra is the supersymmetrization of the right-moving $\ol{\slf(2)}$ conformal algebra, all of these supercharges commute with the left-moving $\slf(2)$ generators. The key point, as in four dimensions, is to define an $R$-symmetry twist of $\ol{\slf(2)}$ that is \emph{exact} with respect to the $\qq_i$. If we take the maximal subalgebra $\suf(2)_R\times\mf{u}(1)_r\subset\uspf(4)_R$,%
+%%%%%%
+\footnote{This is the subalgebra under which the $\bFi$ of $\uspf(4)$ decomposes as $\bf3_0\oplus\bf1_{+1}\oplus\bf1_{-1}$.}
+%%%%%%
+then such a twisted algebra $\wh{\slf(2)}$ can be defined as the diagonal subalgebra of $\ol{\slf(2)}\times\suf(2)_R$,
+%%%%%%
+\begin{equation}\label{eq:twisted_sl2_definition}
+\Lh_{-1} \ceq \bar L_{-1}+\RR^-  \, , \qquad  \Lh_{0} \ceq \bar L_{0}-\RR  \, , \qquad \Lh_{+1} \ceq \bar L_{+1}-\RR^+  \, .
+\end{equation}
+%%%%%%
+The twisted generators occur as $\qq_i$ commutators as follows,
+%%%%%%
+\begin{alignat}{5}
+\label{eq:twisted_L_def}
+&	2\Lh_{0}&~ = ~~&\{\qq_1,\qq_1^\dagger\}&~~=~~&\{\qq_2,\qq_2^\dagger\}&~~=~~&\{\qq_3,\qq_3^\dagger\}&~~=~~&\{\qq_4,\qq_4^\dagger\}~,\\
+&	\Lh_{-1}&~ = ~~&\{\qq_1, Q_{\bFo}\}	&~~=~~&-\{\qq_2,\wt{ Q}_{\bFo}\}&~~=~~&\{\qq_3, Q_{\bTh}\}&~~=~~&-\{\qq_4,\wt{ Q}_{\bTh}\}~,\nn\\
+&	\Lh_{+1}&~ = ~~&-\{\qq_1,\wt{S}_{\bTw}\}&~~=~~&\{\qq_2,S_{\bTw}\}&~~=~~&-\{\qq_3,\wt{S}	_{\bOn}\}&~~=~~&\{\qq_4,S_{\bOn}\}~.\nn
+\end{alignat}
+%%%%%%
+In any unitary superconformal representation one will necessarily have $\Lh_{0} \geq 0$ on any $\Lh_{0}$ eigenstate, with the equality saturated if and only if all $\qq_i$ and their conjugates $\qq_i^\dagger$ annihilate the state. Additional interesting bosonic generators are those that appear in mutual commutators of the $\qq_i$. Defining $\ZZ_{ij}\ceq\{\qq_i,\qq_j\}$, we have
+%%%%%
+\begin{eqnarray}\label{eq:Z_defs}
+\ZZ_{12}&~=~&\ph{-}\ZZ_{34}~=~0~,\\
+\ZZ_{13}&~=~&-\ZZ_{24}~=~\MM_3^4~,\nn\\
+\ZZ_{14}&~=~&\ph{-}\LL_2-\LL_3-2r =  \MM^3_3 - \MM^4_4  - 2r  ~,\nn\\
+\ZZ_{23}&~=~&\ph{-}\LL_2-\LL_3+2r =  \MM^3_3 - \MM^4_4  + 2r  ~.\nn
+\end{eqnarray}
+%%%%%%
+
+We are now in a position to define the protected chiral algebra of a six-dimensional $(2,0)$ theory. In principle, the cohomology of any one of the $\qq_i$ will have the structure of a chiral algebra. It turns out that all four $\qq_i$ define the same cohomology, and so the structure of interest is the simultaneous cohomology of all four nilpotent supercharges. Let us outline the main points of the construction.
+
+A local operator $\OO(0)$ inserted at the origin is a ``harmonic representative'' of a $\qq_i$ cohomology class if it is annihilated by $\qq_i$ and its conjugate $\qq_i^\dagger$ (separately for each $i$), which happens if and only if it obeys $[\Lh_0,\OO (0)]=0$, \ie, if it has quantum numbers satisfying
+%%%%%%
+\begin{equation}\label{eq:chirality_condition}
+\frac{E-h_1}{2}- R=0~.
+\end{equation}
+%%%%%%
+It follows that, as stated above, the cohomology classes of all four $\qq_i$ coincide. Moreover, from Eqn. \eqref{eq:Z_defs} we can deduce that a state obeying the above condition is \emph{necessarily} invariant under $\uf(1)_r$ and $\suf(2)_2$, and so must satisfy the additional relations
+%%%%%%
+\begin{equation}\label{eq:extra_quantum_number_conditions}
+ r=0,\qquad h_2-h_3=0~.
+\end{equation}
+%%%%%%
+\emph{A priori}, $h_2 = h_3$ need not be zero, so $\qq_i$ cohomology classes are allowed to form non-trivial representations of $\suf(2)_1$.
+
+At this point, the construction of \cite{Beem:2013sza} can be carried over \emph{verbatim}. Operators obeying the condition \eqref{eq:chirality_condition} can be translated away from the origin (within the chiral algebra plane) by means of the twisted momentum operator $\Lh_{-1}$,
+%%%%%%
+\begin{equation}\label{eq:twisted_translation}
+\OO(z,\zb)=e^{z L_{-1} + \zb \Lh_{-1} }\OO(0,0)e^{-z L_{-1}- \zb \Lh_{-1}}~.
+\end{equation}
+%%%%%%
+A local operator at the origin with $[\Lh_0,\OO(0)] = 0$ is necessarily an $\suf(2)_R$ highest weight state, carrying the maximum eigenvalue $R$ of the Cartan. Indeed, if this were not the case, states with greater values of $R$ would have negative $\Lh_0$ eigenvalue, violating unitarity. We denote the whole spin $k$ representation of $\suf(2)_R$ as $\OO^{(\II_1\cdots\II_{2k})}$, with $\II_i = 1,2$. Then the operator obeying \eqref{eq:chirality_condition} is $\OO^{11\cdots1}(0)$, and the twisted-translated operator at any other point is given by
+%%%%%%
+\begin{equation}\label{displaced}
+\OO(z, \zb) \colonequals u_{\II_1}(\zb)\,\cdots\,u_{\II_{2k} }(\zb) \; \OO^{(\II_1\cdots\II_{2k})} (z, \zb) \,, \qquad\quad u_{\II} (\zb) \colonequals (1, \zb) \,.
+\end{equation}
+%%%%%%
+By construction, such an operator is annihilated by $\qq_i$, and thanks to the second line of Eqn. \eqref{eq:twisted_L_def} its $\zb$ dependence is $\qq_i$-exact. It follows that the cohomology class of the twisted-translated operator defines a purely meromorphic operator,
+%%%%%%
+\begin{equation}\label{eq:cohomology_to_chiral}
+[\OO(z,\zb)]_\qq~~~\leadsto~~~\OO(z)~.
+\end{equation}
+%%%%%%
+Operators constructed in this manner have correlation functions that are meromorphic functions of the insertion points, and enjoy well-defined meromorphic OPEs at the level of the cohomology. These are precisely the ingredients that define a two-dimensional chiral algebra.
+%%%%%%
+
+\subsection{Elements of the \texorpdfstring{$\qq$}{Q} cohomology}
+\label{subsec:chiral_op_list}
+
+The next step is to determine precisely which operators in a $(2,0)$ SCFT have the right properties to play a role in the protected chiral algebra. The representation theory of the $(2,0)$ superconformal algebra has been worked out in \cite{Dobrev:1985qv,Dobrev:2002dt,Bhattacharya:2008zy} and is discussed in detail in Appendix \ref{app:rep_theory}. Let us summarize the salient points here.
+
+A generic representation is specified by a set of $\sof(6)$ Dynkin labels, $[c_1,c_2,c_3]$, a pair of $\uspf(4)_R$ Dynkin labels, $[d_1,d_2]$, and the scaling dimension, $E$, of the superconformal primary operator. In terms of the $\sof(6)$ quantum numbers $(h_1, h_2, h_3)$ and $\uspf(4)$ quantum numbers $(R,r)$ introduced above, the Dynkin labels can be written as
+%%%%%%
+\begin{eqnarray}\label{eq:orthogonal_to_dynkin}
+&& c_1 = h_2 - h_3~, 	\quad  c_2 = h_1 - h_2~,  \quad c_3 = h_2 + h_3~,\\
+&& d_1 = R-r~, \; \;\;	\quad  d_2 = 2 r~. 
+\end{eqnarray}
+%%%%%%
+Shortening conditions arise when certain linear relations for these quantum numbers are satisfied. In particular, (semi-)short representations come in four series, for which the quantum numbers introduced here satisfy the following conditions,
+%%%%%%
+\begin{alignat}{3}
+\label{eq:semishort_series}
+&\AA~&:&~ E=h_1+h_2-h_3+2R+2r+6~,\qquad	&&								\\
+&\BB~&:&~ E=h_1+2R+2r+4~, 				&& h_1\geqslant h_2=h_3~,\nn 	\\
+&\CC~&:&~ E=h_1+2R+2r+2~, 				&& h_1=h_2=h_3~,\nn 			\\
+&\DD~&:&~ E=2R+2r~,	   					&& h_1=h_2=h_3=0~.\nn
+\end{alignat}
+%%%%%%
+Operators satisfying \eqref{eq:chirality_condition} only appear in a select subset of these representations. The complete list, along with the location within the full representation of the relevant operator, is determined in Appendices \ref{app:characters} and \ref{app:chiral_ops}. The results are summarized in Table \ref{Tab:Q_chiral_operators}.
+%%%%%%
+\begin{table}[t]
+\centering
+\begin{tabular}{c|c|c|c}
+Series & Primary & $\qq$-chiral & Level \\[.3ex] 
+\hline
+$\BB^{(\star)}$ 	 & $[c_1,c_2,0];\hfill[d_1,0]$ 	& $[c_1,c_2+2,0];\hfill[d_1+2,0]$ 	& 4 \\[.3ex]
+$\BB^{\ph{(\star)}}$ & $[0,c_2,0];\hfill[d_1,0]$ 	& $[0,c_2+2,0];\hfill[d_1+2,0]$ 	& 4 \\[.3ex]
+$\CC^{(\star)}$ 	 & $[c_1,0,0];\hfill[d_1,1]$ 	& $[c_1+1,1,0];\hfill[d_1+2,0]$ 	& 3 \\[.3ex]
+$\CC^{(\star)}$ 	 & $[c_1,0,0];\hfill[d_1,0]$ 	& $[c_1+2,0,0];\hfill[d_1+1,0]$ 	& 2 \\[.3ex]
+$\DD^{\ph{(\star)}}$ & $[0,0,0];\hfill[d_1,2]$ 		& $[0,1,0];\hfill[d_1+2,0]$ 		& 2 \\[.3ex]
+$\DD^{(\star)}$ 	 & $[0,0,0];\hfill[d_1,1]$ 		& $[1,0,0];\hfill[d_1+1,0]$ 		& 1 \\[.3ex]
+$\DD^{\ph{(\star)}}$ & $[0,0,0];\hfill[d_1,0]$ 		& $[0,0,0];\hfill[d_1+0,0]$ 		& 0
+\end{tabular} 
+\caption{Summary of superconformal representations that contain chiral algebra currents. The quantum numbers of the primary and the $\qq$-chiral operators are displayed, along with the level in the representation where one may find the $\qq$-chiral operators. Representations labelled with a star are those that seem to be absent from actual $(2,0)$ theories.\label{Tab:Q_chiral_operators}}
+\end{table}
+%%%%%%
+
+Of the representations listed, the most familiar are those in the $\DD$ series. In these representations the superconformal primary is quarter-BPS (half-BPS if $d_2=0$). It is interesting to note that in practice, all $\DD$ series multiplets in the known $(2,0)$ theories are believed to transform in representations that appear in the tensor product of sufficiently many copies of the $[1,0]$, and for this reason representations of type $\DD[0,0,0;d_1,1]$ are expected to be absent \cite{Bhattacharyya:2007sa}.
+
+The half-BPS operators form a ring, the \emph{half-BPS ring}, which is a generalization of the chiral ring in four-dimensional supersymmetric theories. An important property of the half-BPS operators is that they are the operators with the lowest possible dimension given their $\suf(2)_R$ quantum numbers. Using this fact in conjunction with $\suf(2)$ selection rules, one quickly sees that the chiral algebra operator associated to a generator of the half-BPS ring can never appear as a normal ordered product. This means that the generators of the half-BPS ring are necessarily mapped to generators of the chiral algebra. This is a structurally identical result to the fact that in the four-dimensional case, generators of the so-called ``Hall-Littlewood chiral ring'' are mapped to chiral algebra generators.
+
+The $\BB$ and $\CC$ series appearing in Table \ref{Tab:Q_chiral_operators} are more exotic representations that satisfy semi-shortening conditions at level two or greater. Although these are somewhat unfamiliar, we will see in the rest of this paper that the presence of $\BB$ series representations is necessary and natural from the point of view of the protected chiral algebra.

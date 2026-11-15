@@ -1,0 +1,75 @@
+%!TEX root = ../6d_chiral.tex
+
+\subsection{Testing with the superconformal index}
+\label{subsec:index_test}
+
+Certain limits of the superconformal index for the $A_n$ theories have been computed via supersymmetric localization in five-dimensional supersymmetric Yang-Mills theory \cite{Kim:2012ava,Kim:2013nva}. The most general superconformal index (defined here with respect to the supercharge $\QQ_{\bOn4}$) takes the form \cite{Bhattacharya:2008zy}
+%%%%%%
+\begin{equation}\label{eq:refined_index_def}
+\II(p,q,s,t)\colonequals\Tr(-1)^Fe^{\beta\{\QQ_{\bOn4},\SS_{\bFo}^4\}}q^{E-R}p^{h_2-h_3+2r}t^{R-r}s^{h_2+h_3}~.
+\end{equation}
+%%%%%%
+The states that contribute to this index obey a shortening condition,
+%%%%%%
+\begin{equation}\label{eq:index_shortening}
+\{\QQ_{\bOn4},\SS_{\bFo}^4\}=E-2R-2r-h_1-h_2+h_3=0~.
+\end{equation}
+%%%%%%
+The index undergoes a radical simplification when the fugacities are specified so that the combinations of Cartan generators that appear in the exponents all commute with some additional supercharge. In particular, we may choose the fugacities so that the index has an enhanced supersymmetry with respect to $\QQ_{\bTw3}$. In this case, the resulting partition function will only receive contributions from operators that obey the additional shortening condition
+%%%%%%
+\begin{equation}\label{eq:additional_index_shortening}
+\{\QQ_{\bTw3},\SS_{\bTh}^3\}=E-2R+2r-h_1+h_2-h_3=0~.
+\end{equation}
+%%%%%%
+The relevant index with this property is equivalent to the \emph{unrefined index} studied in the aforementioned paper. In our conventions, the unrefined index is recovered by setting $t=1$, whereupon the index becomes independent of $p$ as well, and we are left with an index that depends on only two fugacities
+%%%%%%
+\begin{equation}\label{eq:unrefined_index_def}
+\II(q,s)\colonequals \Tr(-1)^Fe^{\beta\{\QQ_{\bOn4},\SS_{\bFo}^4\}}q^{E-R}s^{h_2+h_3}~.
+\end{equation}
+%%%%%%
+This is the six-dimensional analogue of the \emph{Schur index} that was defined for four-dimensional $\NN=2$ SCFTs in \cite{Gadde:2011uv}.
+
+The operators that contribute to this index are \emph{exactly} the $\qq$-chiral operators defined in \S\ref{sec:chiral_derivation}. As a consequence, this index can be reinterpreted as a Witten index of the associated chiral algebra. Recall that the construction of \S\ref{sec:chiral_derivation} includes an $SU(2)$ global symmetry inherited from the $\suf(2)_1$ rotations transverse to the chiral algebra plane in six dimensions. In particular, the combination $h_2+h_3$ plays the role of (twice) the Cartan of this flavor symmetry, and we have
+%%%%%%
+\begin{equation}\label{eq:6d_index_is_2d_index}
+\II(q,s) = \II_{2d}(q,s) \colonequals \Tr_{\HH_\chi(n)}(-1)^Fq^{L_0}s^{2j_1}~,
+\end{equation}
+%%%%%%
+where we have denoted the Hilbert space of the chiral algebra by $\HH_\chi(n)$. In terms of the six-dimensional Lorentz group, $\qq$-chiral operators necessarily occur in representations with Dynkin labels $[c_1,c_2,0]$. The spin-statistics theorem in six dimensions implies that $c_1+c_3$ is equal to fermion number (mod $2$). Now because $c_1=2j_1$ for a $\qq$-chiral operator, it follows that $j_1$ is half-integral for fermionic operators appearing in the index and integral for bosonic operators. Consequently there can be no cancellation between bosonic and fermionic operators that contribute to the unrefined index.\footnote{This is a notable feature that, in particular, does not hold for the Schur index in four dimensions. In that setting, there can be ``accidental'' cancellations between protected operators that individually do contribute to the index.}
+
+In \cite{Kim:2013nva}, the unrefined index of the worldvolume theory of $n$ coincident M5 branes was computed in $U(n)$ five-dimensional SYM. The resulting expression is relatively simple,
+%%%%%%
+\begin{equation}\label{eq:unrefined_index_branes}
+\II(q,s;n)=\prod_{k=1}^n\prod_{m=0}^\infty\frac{1}{1-q^{k+m}}=\PE\Bigg[\frac{q+q^2+\cdots+q^n}{1-q}\Bigg]~,
+\end{equation}
+%%%%%%
+where $\PE$ denotes plethystic exponentiation,
+\begin{equation}\label{eq:plethystic_definition}
+\PE\big[f(x)\big]\ceq\exp\Bigg[\sum_{m=1}^\infty\frac{f(x^m)}{m}\Bigg]~.
+\end{equation}
+Since the calculation was done in the $U(n)$ theory, it contains an extra factor corresponding to the index of the free tensor multiplet that describes the center of mass degrees of freedom. In other words, for the interacting theory we have
+%%%%%%
+\begin{equation}\label{eq:unrefined_index_irreducible}
+\II_{A_{n-1}}(q,s)=\frac{\II_{(2,0)}(q,s;n)}{\II_{(2,0)}(q,s;1)}=\prod_{k=2}^{n}\prod_{m=0}^\infty\frac{1}{1-q^{k+m}}=\PE\Bigg[\frac{q^2+\cdots+q^n}{1-q}\Bigg]~.
+\end{equation}
+%%%%%%
+Note that this index is actually independent of the fugacity $s$. In conjunction with the above argument for the absence of cancellation between states with the same $\suf(2)_1$ spins, this implies that in the $A_n$ series theories there are no $\qq$-chiral operators transforming in representations with non-zero $c_1$ -- namely the only superconformal representations from the list in \S\ref{sec:chiral_derivation} that actually make an appearance will be $\BB[0,c_2,0;d_1,\{0,1\}]$ and $\DD[0,0,0;d_1,\{0,2\}]$. Consequently all operators contributing to the unrefined index are bosonic, and the index can be reinterpreted as the \emph{partition function} of the chiral algebra,
+%%%%%%
+\begin{equation}\label{eq:index_is_partition_function}
+\II_{A_{n-1}}(q)=\Tr_{\HH_\chi(n)}q^{L_0}~.
+\end{equation}
+%%%%%%
+
+The index in Eqn. \eqref{eq:unrefined_index_irreducible} has precisely the form of the vacuum character of a chiral algebra generated by currents of spins $s=2,3,\ldots,n$ (with no null states appearing in the vacuum Verma module). The algebra $\WW_{A_{n-1}}$ is precisely such a chiral algebra, and indeed when the central charge is set as in \eqref{eq:2d_central_charge_An} then the vacuum module can be seen to contain no null states (aside from those obtained by acting with $L_{-1}$ and the higher-spin equivalents) \cite{Bouwknegt:1992wg}. In fact, given the stated spectrum of generating currents, $\WW_{A_{n-1}}$ is very likely to be the \emph{unique} solution of crossing symmetry with no nulls (up to the choice of central charge).%
+%%%%%%
+\footnote{For the $A_1$, $A_2$, $A_3$, and $A_5$ cases the corresponding $\WW_{\gf}$ is the only solution to crossing symmetry with the given generators, while for $A_4$ there is an additional solution for which the vacuum module contains singular vectors for arbitrary central charge \cite{Blumenhagen:1990jv,Hornfeck:1992tm}.} 
+%%%%%%
+This provides compelling support for the claim that the protected chiral algebra of a $(2,0)$ theory is the corresponding $\WW_{\gf}$ (at least for the $A_n$ series). Turning the logic around, we have a simple prediction for the generalization of \eqref{eq:unrefined_index_irreducible} for general $\gf$:
+%%%%%%
+\begin{eqnarray}\label{eq:unrefined_index_prediction}
+\II_{D_n}(q,s)&=&\PE\Bigg[\frac{q^n+(q^2+q^4+\cdots+q^{2n-2})}{1-q}\Bigg]~,\\
+\II_{E_6}(q,s)&=&\PE\Bigg[\frac{q^2+q^5+q^6+q^8+q^9+q^{12}}{1-q}\Bigg]~,\nn\\
+\II_{E_7}(q,s)&=&\PE\Bigg[\frac{q^2+q^6+q^8+q^{10}+q^{12}+q^{14}+q^{18}}{1-q}\Bigg]~,\nn\\
+\II_{E_8}(q,s)&=&\PE\Bigg[\frac{q^2+q^8+q^{12}+q^{14}+q^{18}+q^{20}+q^{24}+q^{30}}{1-q}\Bigg]~.\nn
+\end{eqnarray}
+%%%%%%

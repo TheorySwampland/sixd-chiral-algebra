@@ -1,0 +1,3985 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.3 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{none/global//global/global/global}
+    \entry{Beem:2014kka}{article}{}{}
+      \name{author}{3}{}{%
+        {{hash=477e5d46ce8ad12368383fdd6fa44d4c}{%
+           family={Beem},
+           familyi={B\bibinitperiod},
+           given={Christopher},
+           giveni={C\bibinitperiod}}}%
+        {{hash=438546fbeae5e139a4b78ee590f1ea56}{%
+           family={Rastelli},
+           familyi={R\bibinitperiod},
+           given={Leonardo},
+           giveni={L\bibinitperiod}}}%
+        {{hash=6d277eb0d20f0e47723953f62bf481aa}{%
+           family={Rees},
+           familyi={R\bibinitperiod},
+           given={Balt\bibnamedelima C.},
+           giveni={B\bibinitperiod\bibinitdelim C\bibinitperiod},
+           prefix={van},
+           prefixi={v\bibinitperiod}}}%
+      }
+      \strng{namehash}{d99677e43707084033c4eb055902f9e1}
+      \strng{fullhash}{d99677e43707084033c4eb055902f9e1}
+      \strng{fullhashraw}{d99677e43707084033c4eb055902f9e1}
+      \strng{bibnamehash}{d99677e43707084033c4eb055902f9e1}
+      \strng{authorbibnamehash}{d99677e43707084033c4eb055902f9e1}
+      \strng{authornamehash}{d99677e43707084033c4eb055902f9e1}
+      \strng{authorfullhash}{d99677e43707084033c4eb055902f9e1}
+      \strng{authorfullhashraw}{d99677e43707084033c4eb055902f9e1}
+      \field{extraname}{1}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprintclass}{hep-th}
+      \field{eprinttype}{arXiv}
+      \field{journaltitle}{JHEP}
+      \field{title}{{$ \mathcal{W} $ symmetry in six dimensions}}
+      \field{volume}{05}
+      \field{year}{2015}
+      \field{pages}{017}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1007/JHEP05(2015)017
+      \endverb
+      \verb{eprint}
+      \verb 1404.1079
+      \endverb
+    \endentry
+    \entry{Headrick:2015gba}{article}{}{}
+      \name{author}{4}{}{%
+        {{hash=4c6b79daf5eea5cf04d9a151c95dc0ec}{%
+           family={Headrick},
+           familyi={H\bibinitperiod},
+           given={Matthew},
+           giveni={M\bibinitperiod}}}%
+        {{hash=8343e67491d4dd9d47b8729af8ce32aa}{%
+           family={Maloney},
+           familyi={M\bibinitperiod},
+           given={Alexander},
+           giveni={A\bibinitperiod}}}%
+        {{hash=c5d51b06c82931754eed6d0465a803c7}{%
+           family={Perlmutter},
+           familyi={P\bibinitperiod},
+           given={Eric},
+           giveni={E\bibinitperiod}}}%
+        {{hash=c6ecf43fd7ce3fd226a9c81cf44eec69}{%
+           family={Zadeh},
+           familyi={Z\bibinitperiod},
+           given={Ida\bibnamedelima G.},
+           giveni={I\bibinitperiod\bibinitdelim G\bibinitperiod}}}%
+      }
+      \strng{namehash}{5cbbfe0b9d5c59d89ffe6077d5001d2f}
+      \strng{fullhash}{1b4a2e3df947ef5b29ac54b9b6f67e32}
+      \strng{fullhashraw}{1b4a2e3df947ef5b29ac54b9b6f67e32}
+      \strng{bibnamehash}{5cbbfe0b9d5c59d89ffe6077d5001d2f}
+      \strng{authorbibnamehash}{5cbbfe0b9d5c59d89ffe6077d5001d2f}
+      \strng{authornamehash}{5cbbfe0b9d5c59d89ffe6077d5001d2f}
+      \strng{authorfullhash}{1b4a2e3df947ef5b29ac54b9b6f67e32}
+      \strng{authorfullhashraw}{1b4a2e3df947ef5b29ac54b9b6f67e32}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprintclass}{hep-th}
+      \field{eprinttype}{arXiv}
+      \field{journaltitle}{JHEP}
+      \field{title}{{Rényi entropies, the analytic bootstrap, and 3D quantum gravity at higher genus}}
+      \field{volume}{07}
+      \field{year}{2015}
+      \field{pages}{059}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1007/JHEP07(2015)059
+      \endverb
+      \verb{eprint}
+      \verb 1503.07111
+      \endverb
+    \endentry
+    \entry{Witten:1995zh}{inproceedings}{}{}
+      \name{author}{1}{}{%
+        {{hash=499139cc4d3fda9ba3955fa766a07270}{%
+           family={Witten},
+           familyi={W\bibinitperiod},
+           given={Edward},
+           giveni={E\bibinitperiod}}}%
+      }
+      \strng{namehash}{499139cc4d3fda9ba3955fa766a07270}
+      \strng{fullhash}{499139cc4d3fda9ba3955fa766a07270}
+      \strng{fullhashraw}{499139cc4d3fda9ba3955fa766a07270}
+      \strng{bibnamehash}{499139cc4d3fda9ba3955fa766a07270}
+      \strng{authorbibnamehash}{499139cc4d3fda9ba3955fa766a07270}
+      \strng{authornamehash}{499139cc4d3fda9ba3955fa766a07270}
+      \strng{authorfullhash}{499139cc4d3fda9ba3955fa766a07270}
+      \strng{authorfullhashraw}{499139cc4d3fda9ba3955fa766a07270}
+      \field{extraname}{1}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Proceedings of STRINGS 95: Future Perspectives in String Theory}
+      \field{eprinttype}{arXiv}
+      \field{month}{7}
+      \field{title}{Some Comments on String Dynamics}
+      \field{year}{1995}
+      \field{pages}{501\bibrangedash 523}
+      \range{pages}{23}
+      \verb{eprint}
+      \verb hep-th/9507121
+      \endverb
+    \endentry
+    \entry{Strominger:1995ac}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=2ae7833d8fed77f92f9059c728c1f5e5}{%
+           family={Strominger},
+           familyi={S\bibinitperiod},
+           given={Andrew},
+           giveni={A\bibinitperiod}}}%
+        {{hash=c0c6171bb63be740517f42f1669329e8}{%
+           family={Dine},
+           familyi={D\bibinitperiod},
+           given={M.},
+           giveni={M\bibinitperiod}}}%
+      }
+      \strng{namehash}{d5fea2f8d8c57d5500861f48f65db1e8}
+      \strng{fullhash}{d5fea2f8d8c57d5500861f48f65db1e8}
+      \strng{fullhashraw}{d5fea2f8d8c57d5500861f48f65db1e8}
+      \strng{bibnamehash}{d5fea2f8d8c57d5500861f48f65db1e8}
+      \strng{authorbibnamehash}{d5fea2f8d8c57d5500861f48f65db1e8}
+      \strng{authornamehash}{d5fea2f8d8c57d5500861f48f65db1e8}
+      \strng{authorfullhash}{d5fea2f8d8c57d5500861f48f65db1e8}
+      \strng{authorfullhashraw}{d5fea2f8d8c57d5500861f48f65db1e8}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprinttype}{arXiv}
+      \field{journaltitle}{Phys. Lett. B}
+      \field{title}{{Open p-branes}}
+      \field{volume}{383}
+      \field{year}{1996}
+      \field{pages}{44\bibrangedash 47}
+      \range{pages}{4}
+      \verb{doi}
+      \verb 10.1201/9781482268737-13
+      \endverb
+      \verb{eprint}
+      \verb hep-th/9512059
+      \endverb
+    \endentry
+    \entry{Maldacena:1997re}{article}{}{}
+      \name{author}{1}{}{%
+        {{hash=079c123438be36bf505a43408cb4991c}{%
+           family={Maldacena},
+           familyi={M\bibinitperiod},
+           given={Juan\bibnamedelima Martin},
+           giveni={J\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+      }
+      \strng{namehash}{079c123438be36bf505a43408cb4991c}
+      \strng{fullhash}{079c123438be36bf505a43408cb4991c}
+      \strng{fullhashraw}{079c123438be36bf505a43408cb4991c}
+      \strng{bibnamehash}{079c123438be36bf505a43408cb4991c}
+      \strng{authorbibnamehash}{079c123438be36bf505a43408cb4991c}
+      \strng{authornamehash}{079c123438be36bf505a43408cb4991c}
+      \strng{authorfullhash}{079c123438be36bf505a43408cb4991c}
+      \strng{authorfullhashraw}{079c123438be36bf505a43408cb4991c}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprinttype}{arXiv}
+      \field{journaltitle}{Adv. Theor. Math. Phys.}
+      \field{title}{{The Large $N$ limit of superconformal field theories and supergravity}}
+      \field{volume}{2}
+      \field{year}{1998}
+      \field{pages}{231\bibrangedash 252}
+      \range{pages}{22}
+      \verb{doi}
+      \verb 10.4310/ATMP.1998.v2.n2.a1
+      \endverb
+      \verb{eprint}
+      \verb hep-th/9711200
+      \endverb
+    \endentry
+    \entry{Witten:1998xy}{article}{}{}
+      \name{author}{1}{}{%
+        {{hash=499139cc4d3fda9ba3955fa766a07270}{%
+           family={Witten},
+           familyi={W\bibinitperiod},
+           given={Edward},
+           giveni={E\bibinitperiod}}}%
+      }
+      \strng{namehash}{499139cc4d3fda9ba3955fa766a07270}
+      \strng{fullhash}{499139cc4d3fda9ba3955fa766a07270}
+      \strng{fullhashraw}{499139cc4d3fda9ba3955fa766a07270}
+      \strng{bibnamehash}{499139cc4d3fda9ba3955fa766a07270}
+      \strng{authorbibnamehash}{499139cc4d3fda9ba3955fa766a07270}
+      \strng{authornamehash}{499139cc4d3fda9ba3955fa766a07270}
+      \strng{authorfullhash}{499139cc4d3fda9ba3955fa766a07270}
+      \strng{authorfullhashraw}{499139cc4d3fda9ba3955fa766a07270}
+      \field{extraname}{2}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprinttype}{arXiv}
+      \field{journaltitle}{JHEP}
+      \field{title}{{Baryons and branes in anti-de Sitter space}}
+      \field{volume}{07}
+      \field{year}{1998}
+      \field{pages}{006}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1088/1126-6708/1998/07/006
+      \endverb
+      \verb{eprint}
+      \verb hep-th/9805112
+      \endverb
+    \endentry
+    \entry{Aharony:1998rm}{article}{}{}
+      \name{author}{3}{}{%
+        {{hash=3a1047cebfc75be3b1b0e7598accac07}{%
+           family={Aharony},
+           familyi={A\bibinitperiod},
+           given={Ofer},
+           giveni={O\bibinitperiod}}}%
+        {{hash=309b4bcdcdf7af74037096aa232d6a3c}{%
+           family={Oz},
+           familyi={O\bibinitperiod},
+           given={Yaron},
+           giveni={Y\bibinitperiod}}}%
+        {{hash=45437b8fc0edec6c1a1c360649da95e8}{%
+           family={Yin},
+           familyi={Y\bibinitperiod},
+           given={Zheng},
+           giveni={Z\bibinitperiod}}}%
+      }
+      \strng{namehash}{cca9aa03742b0579f2b35aa54dd887f0}
+      \strng{fullhash}{cca9aa03742b0579f2b35aa54dd887f0}
+      \strng{fullhashraw}{cca9aa03742b0579f2b35aa54dd887f0}
+      \strng{bibnamehash}{cca9aa03742b0579f2b35aa54dd887f0}
+      \strng{authorbibnamehash}{cca9aa03742b0579f2b35aa54dd887f0}
+      \strng{authornamehash}{cca9aa03742b0579f2b35aa54dd887f0}
+      \strng{authorfullhash}{cca9aa03742b0579f2b35aa54dd887f0}
+      \strng{authorfullhashraw}{cca9aa03742b0579f2b35aa54dd887f0}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprinttype}{arXiv}
+      \field{journaltitle}{Phys. Lett. B}
+      \field{title}{{M theory on AdS(p) x S(11-p) and superconformal field theories}}
+      \field{volume}{430}
+      \field{year}{1998}
+      \field{pages}{87\bibrangedash 93}
+      \range{pages}{7}
+      \verb{doi}
+      \verb 10.1016/S0370-2693(98)00508-5
+      \endverb
+      \verb{eprint}
+      \verb hep-th/9803051
+      \endverb
+    \endentry
+    \entry{Beem:2013qxa}{article}{}{}
+      \name{author}{3}{}{%
+        {{hash=477e5d46ce8ad12368383fdd6fa44d4c}{%
+           family={Beem},
+           familyi={B\bibinitperiod},
+           given={Christopher},
+           giveni={C\bibinitperiod}}}%
+        {{hash=438546fbeae5e139a4b78ee590f1ea56}{%
+           family={Rastelli},
+           familyi={R\bibinitperiod},
+           given={Leonardo},
+           giveni={L\bibinitperiod}}}%
+        {{hash=6d277eb0d20f0e47723953f62bf481aa}{%
+           family={Rees},
+           familyi={R\bibinitperiod},
+           given={Balt\bibnamedelima C.},
+           giveni={B\bibinitperiod\bibinitdelim C\bibinitperiod},
+           prefix={van},
+           prefixi={v\bibinitperiod}}}%
+      }
+      \strng{namehash}{d99677e43707084033c4eb055902f9e1}
+      \strng{fullhash}{d99677e43707084033c4eb055902f9e1}
+      \strng{fullhashraw}{d99677e43707084033c4eb055902f9e1}
+      \strng{bibnamehash}{d99677e43707084033c4eb055902f9e1}
+      \strng{authorbibnamehash}{d99677e43707084033c4eb055902f9e1}
+      \strng{authornamehash}{d99677e43707084033c4eb055902f9e1}
+      \strng{authorfullhash}{d99677e43707084033c4eb055902f9e1}
+      \strng{authorfullhashraw}{d99677e43707084033c4eb055902f9e1}
+      \field{extraname}{2}
+      \field{sortinit}{6}
+      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprintclass}{hep-th}
+      \field{eprinttype}{arXiv}
+      \field{journaltitle}{Phys. Rev. Lett.}
+      \field{title}{{The $\mathcal N=4$ Superconformal Bootstrap}}
+      \field{volume}{111}
+      \field{year}{2013}
+      \field{pages}{071601}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1103/PhysRevLett.111.071601
+      \endverb
+      \verb{eprint}
+      \verb 1304.1803
+      \endverb
+    \endentry
+    \entry{Rattazzi:2010yc}{article}{}{}
+      \name{author}{3}{}{%
+        {{hash=52c93137a45519d587dcd4e85e9b4714}{%
+           family={Rattazzi},
+           familyi={R\bibinitperiod},
+           given={Riccardo},
+           giveni={R\bibinitperiod}}}%
+        {{hash=5d7bd6d47a8bccf9abc7b1ad149ecebc}{%
+           family={Rychkov},
+           familyi={R\bibinitperiod},
+           given={Slava},
+           giveni={S\bibinitperiod}}}%
+        {{hash=9d74816875782a3968a2dcf76fca4bbc}{%
+           family={Vichi},
+           familyi={V\bibinitperiod},
+           given={Alessandro},
+           giveni={A\bibinitperiod}}}%
+      }
+      \strng{namehash}{287b80dcb5da91ac220bf01238d2766a}
+      \strng{fullhash}{287b80dcb5da91ac220bf01238d2766a}
+      \strng{fullhashraw}{287b80dcb5da91ac220bf01238d2766a}
+      \strng{bibnamehash}{287b80dcb5da91ac220bf01238d2766a}
+      \strng{authorbibnamehash}{287b80dcb5da91ac220bf01238d2766a}
+      \strng{authornamehash}{287b80dcb5da91ac220bf01238d2766a}
+      \strng{authorfullhash}{287b80dcb5da91ac220bf01238d2766a}
+      \strng{authorfullhashraw}{287b80dcb5da91ac220bf01238d2766a}
+      \field{sortinit}{8}
+      \field{sortinithash}{a231b008ebf0ecbe0b4d96dcc159445f}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprintclass}{hep-th}
+      \field{eprinttype}{arXiv}
+      \field{journaltitle}{J. Phys. A}
+      \field{title}{{Bounds in 4D Conformal Field Theories with Global Symmetry}}
+      \field{volume}{44}
+      \field{year}{2011}
+      \field{pages}{035402}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1088/1751-8113/44/3/035402
+      \endverb
+      \verb{eprint}
+      \verb 1009.5985
+      \endverb
+    \endentry
+    \entry{Simmons-Duffin:2015qma}{article}{}{}
+      \name{author}{1}{}{%
+        {{hash=0a5ad5a8a6b643bcc451a17714572945}{%
+           family={Simmons-Duffin},
+           familyi={S\bibinithyphendelim D\bibinitperiod},
+           given={David},
+           giveni={D\bibinitperiod}}}%
+      }
+      \strng{namehash}{0a5ad5a8a6b643bcc451a17714572945}
+      \strng{fullhash}{0a5ad5a8a6b643bcc451a17714572945}
+      \strng{fullhashraw}{0a5ad5a8a6b643bcc451a17714572945}
+      \strng{bibnamehash}{0a5ad5a8a6b643bcc451a17714572945}
+      \strng{authorbibnamehash}{0a5ad5a8a6b643bcc451a17714572945}
+      \strng{authornamehash}{0a5ad5a8a6b643bcc451a17714572945}
+      \strng{authorfullhash}{0a5ad5a8a6b643bcc451a17714572945}
+      \strng{authorfullhashraw}{0a5ad5a8a6b643bcc451a17714572945}
+      \field{sortinit}{8}
+      \field{sortinithash}{a231b008ebf0ecbe0b4d96dcc159445f}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprintclass}{hep-th}
+      \field{eprinttype}{arXiv}
+      \field{journaltitle}{JHEP}
+      \field{title}{{A Semidefinite Program Solver for the Conformal Bootstrap}}
+      \field{volume}{06}
+      \field{year}{2015}
+      \field{pages}{174}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1007/JHEP06(2015)174
+      \endverb
+      \verb{eprint}
+      \verb 1502.02033
+      \endverb
+    \endentry
+    \entry{Beem:2015aoa}{article}{}{}
+      \name{author}{4}{}{%
+        {{hash=477e5d46ce8ad12368383fdd6fa44d4c}{%
+           family={Beem},
+           familyi={B\bibinitperiod},
+           given={Christopher},
+           giveni={C\bibinitperiod}}}%
+        {{hash=e3873560e208a38b4dbbcc7fad594cb8}{%
+           family={Lemos},
+           familyi={L\bibinitperiod},
+           given={Madalena},
+           giveni={M\bibinitperiod}}}%
+        {{hash=438546fbeae5e139a4b78ee590f1ea56}{%
+           family={Rastelli},
+           familyi={R\bibinitperiod},
+           given={Leonardo},
+           giveni={L\bibinitperiod}}}%
+        {{hash=6d277eb0d20f0e47723953f62bf481aa}{%
+           family={Rees},
+           familyi={R\bibinitperiod},
+           given={Balt\bibnamedelima C.},
+           giveni={B\bibinitperiod\bibinitdelim C\bibinitperiod},
+           prefix={van},
+           prefixi={v\bibinitperiod}}}%
+      }
+      \strng{namehash}{7d7fae3eec696fe224289c52d2f33823}
+      \strng{fullhash}{c30ac82b90117ee54c8864516c7403db}
+      \strng{fullhashraw}{c30ac82b90117ee54c8864516c7403db}
+      \strng{bibnamehash}{7d7fae3eec696fe224289c52d2f33823}
+      \strng{authorbibnamehash}{7d7fae3eec696fe224289c52d2f33823}
+      \strng{authornamehash}{7d7fae3eec696fe224289c52d2f33823}
+      \strng{authorfullhash}{c30ac82b90117ee54c8864516c7403db}
+      \strng{authorfullhashraw}{c30ac82b90117ee54c8864516c7403db}
+      \field{extraname}{1}
+      \field{sortinit}{9}
+      \field{sortinithash}{0a5ebc79d83c96b6579069544c73c7d4}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprintclass}{hep-th}
+      \field{eprinttype}{arXiv}
+      \field{journaltitle}{Phys. Rev. D}
+      \field{number}{2}
+      \field{title}{{The (2, 0) superconformal bootstrap}}
+      \field{volume}{93}
+      \field{year}{2016}
+      \field{pages}{025016}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1103/PhysRevD.93.025016
+      \endverb
+      \verb{eprint}
+      \verb 1507.05637
+      \endverb
+    \endentry
+    \entry{Alday:2022ldo}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=2fb1c63534938fed546b13d9b6392fed}{%
+           family={Alday},
+           familyi={A\bibinitperiod},
+           given={Luis\bibnamedelima F.},
+           giveni={L\bibinitperiod\bibinitdelim F\bibinitperiod}}}%
+        {{hash=906626cb604173f1eced48267f65282d}{%
+           family={Chester},
+           familyi={C\bibinitperiod},
+           given={Shai\bibnamedelima M.},
+           giveni={S\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+      }
+      \strng{namehash}{b4874dce61c6e4f7fac2967d6441ad65}
+      \strng{fullhash}{b4874dce61c6e4f7fac2967d6441ad65}
+      \strng{fullhashraw}{b4874dce61c6e4f7fac2967d6441ad65}
+      \strng{bibnamehash}{b4874dce61c6e4f7fac2967d6441ad65}
+      \strng{authorbibnamehash}{b4874dce61c6e4f7fac2967d6441ad65}
+      \strng{authornamehash}{b4874dce61c6e4f7fac2967d6441ad65}
+      \strng{authorfullhash}{b4874dce61c6e4f7fac2967d6441ad65}
+      \strng{authorfullhashraw}{b4874dce61c6e4f7fac2967d6441ad65}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprintclass}{hep-th}
+      \field{eprinttype}{arXiv}
+      \field{journaltitle}{Phys. Rev. Lett.}
+      \field{number}{21}
+      \field{title}{{Pure Anti–{}de Sitter Supergravity and the Conformal Bootstrap}}
+      \field{volume}{129}
+      \field{year}{2022}
+      \field{pages}{211601}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1103/PhysRevLett.129.211601
+      \endverb
+      \verb{eprint}
+      \verb 2207.05085
+      \endverb
+    \endentry
+    \entry{Lemos:2021azv}{article}{}{}
+      \name{author}{3}{}{%
+        {{hash=e3873560e208a38b4dbbcc7fad594cb8}{%
+           family={Lemos},
+           familyi={L\bibinitperiod},
+           given={Madalena},
+           giveni={M\bibinitperiod}}}%
+        {{hash=6d277eb0d20f0e47723953f62bf481aa}{%
+           family={Rees},
+           familyi={R\bibinitperiod},
+           given={Balt\bibnamedelima C.},
+           giveni={B\bibinitperiod\bibinitdelim C\bibinitperiod},
+           prefix={van},
+           prefixi={v\bibinitperiod}}}%
+        {{hash=eb98b169c11fb26edc7149a20a3137da}{%
+           family={Zhao},
+           familyi={Z\bibinitperiod},
+           given={Xiang},
+           giveni={X\bibinitperiod}}}%
+      }
+      \strng{namehash}{905f695a488d9991a5bbc816c6928568}
+      \strng{fullhash}{905f695a488d9991a5bbc816c6928568}
+      \strng{fullhashraw}{905f695a488d9991a5bbc816c6928568}
+      \strng{bibnamehash}{905f695a488d9991a5bbc816c6928568}
+      \strng{authorbibnamehash}{905f695a488d9991a5bbc816c6928568}
+      \strng{authornamehash}{905f695a488d9991a5bbc816c6928568}
+      \strng{authorfullhash}{905f695a488d9991a5bbc816c6928568}
+      \strng{authorfullhashraw}{905f695a488d9991a5bbc816c6928568}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprintclass}{hep-th}
+      \field{eprinttype}{arXiv}
+      \field{journaltitle}{JHEP}
+      \field{title}{{Regge trajectories for the (2, 0) theories}}
+      \field{volume}{01}
+      \field{year}{2022}
+      \field{pages}{022}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1007/JHEP01(2022)022
+      \endverb
+      \verb{eprint}
+      \verb 2105.13361
+      \endverb
+    \endentry
+    \entry{Kantor:2022epi}{article}{}{}
+      \name{author}{4}{}{%
+        {{hash=2694c484fab1f8b78f883801c16987e3}{%
+           family={Kántor},
+           familyi={K\bibinitperiod},
+           given={Gergely},
+           giveni={G\bibinitperiod}}}%
+        {{hash=b7a611cb7f8006f18ae92088ca688a9f}{%
+           family={Niarchos},
+           familyi={N\bibinitperiod},
+           given={Vasilis},
+           giveni={V\bibinitperiod}}}%
+        {{hash=053bd45dbff6b6bd9aea7b6f97f832f5}{%
+           family={Papageorgakis},
+           familyi={P\bibinitperiod},
+           given={Constantinos},
+           giveni={C\bibinitperiod}}}%
+        {{hash=871ccd703da5de164fa0ad8cf2450e60}{%
+           family={Richmond},
+           familyi={R\bibinitperiod},
+           given={Paul},
+           giveni={P\bibinitperiod}}}%
+      }
+      \strng{namehash}{f4037512c8f663154d36b071164bc6a7}
+      \strng{fullhash}{256206094fb755504704ecfb7385bf9a}
+      \strng{fullhashraw}{256206094fb755504704ecfb7385bf9a}
+      \strng{bibnamehash}{f4037512c8f663154d36b071164bc6a7}
+      \strng{authorbibnamehash}{f4037512c8f663154d36b071164bc6a7}
+      \strng{authornamehash}{f4037512c8f663154d36b071164bc6a7}
+      \strng{authorfullhash}{256206094fb755504704ecfb7385bf9a}
+      \strng{authorfullhashraw}{256206094fb755504704ecfb7385bf9a}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprintclass}{hep-th}
+      \field{eprinttype}{arXiv}
+      \field{journaltitle}{Phys. Rev. D}
+      \field{number}{2}
+      \field{title}{{6D (2,0) bootstrap with the soft-actor-critic algorithm}}
+      \field{volume}{107}
+      \field{year}{2023}
+      \field{pages}{025005}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1103/PhysRevD.107.025005
+      \endverb
+      \verb{eprint}
+      \verb 2209.02801
+      \endverb
+    \endentry
+    \entry{Agmon:2019imm}{article}{}{}
+      \name{author}{3}{}{%
+        {{hash=f25d3d6694865952b1b8b061b7e6b0ba}{%
+           family={Agmon},
+           familyi={A\bibinitperiod},
+           given={Nathan\bibnamedelima B.},
+           giveni={N\bibinitperiod\bibinitdelim B\bibinitperiod}}}%
+        {{hash=906626cb604173f1eced48267f65282d}{%
+           family={Chester},
+           familyi={C\bibinitperiod},
+           given={Shai\bibnamedelima M.},
+           giveni={S\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+        {{hash=46a51798c7f62ae8f91f90d5f7913ed2}{%
+           family={Pufu},
+           familyi={P\bibinitperiod},
+           given={Silviu\bibnamedelima S.},
+           giveni={S\bibinitperiod\bibinitdelim S\bibinitperiod}}}%
+      }
+      \strng{namehash}{b453e27e6336d25d7db40a4e5d9863d3}
+      \strng{fullhash}{b453e27e6336d25d7db40a4e5d9863d3}
+      \strng{fullhashraw}{b453e27e6336d25d7db40a4e5d9863d3}
+      \strng{bibnamehash}{b453e27e6336d25d7db40a4e5d9863d3}
+      \strng{authorbibnamehash}{b453e27e6336d25d7db40a4e5d9863d3}
+      \strng{authornamehash}{b453e27e6336d25d7db40a4e5d9863d3}
+      \strng{authorfullhash}{b453e27e6336d25d7db40a4e5d9863d3}
+      \strng{authorfullhashraw}{b453e27e6336d25d7db40a4e5d9863d3}
+      \field{extraname}{1}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprintclass}{hep-th}
+      \field{eprinttype}{arXiv}
+      \field{journaltitle}{JHEP}
+      \field{title}{{The M-theory Archipelago}}
+      \field{volume}{02}
+      \field{year}{2020}
+      \field{pages}{010}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1007/JHEP02(2020)010
+      \endverb
+      \verb{eprint}
+      \verb 1907.13222
+      \endverb
+    \endentry
+    \entry{Bissi:2020jve}{article}{}{}
+      \name{author}{3}{}{%
+        {{hash=7427d30fcdc67d3780a612d12900ca5b}{%
+           family={Bissi},
+           familyi={B\bibinitperiod},
+           given={Agnese},
+           giveni={A\bibinitperiod}}}%
+        {{hash=80392bea8a0afbca36099e196257aef6}{%
+           family={Manenti},
+           familyi={M\bibinitperiod},
+           given={Andrea},
+           giveni={A\bibinitperiod}}}%
+        {{hash=9d74816875782a3968a2dcf76fca4bbc}{%
+           family={Vichi},
+           familyi={V\bibinitperiod},
+           given={Alessandro},
+           giveni={A\bibinitperiod}}}%
+      }
+      \strng{namehash}{5721950661ef86f87914b8e30c4b0d2b}
+      \strng{fullhash}{5721950661ef86f87914b8e30c4b0d2b}
+      \strng{fullhashraw}{5721950661ef86f87914b8e30c4b0d2b}
+      \strng{bibnamehash}{5721950661ef86f87914b8e30c4b0d2b}
+      \strng{authorbibnamehash}{5721950661ef86f87914b8e30c4b0d2b}
+      \strng{authornamehash}{5721950661ef86f87914b8e30c4b0d2b}
+      \strng{authorfullhash}{5721950661ef86f87914b8e30c4b0d2b}
+      \strng{authorfullhashraw}{5721950661ef86f87914b8e30c4b0d2b}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprintclass}{hep-th}
+      \field{eprinttype}{arXiv}
+      \field{journaltitle}{JHEP}
+      \field{title}{{Bootstrapping mixed correlators in $ \mathcal{N} $ = 4 super Yang-Mills}}
+      \field{volume}{05}
+      \field{year}{2021}
+      \field{pages}{111}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1007/JHEP05(2021)111
+      \endverb
+      \verb{eprint}
+      \verb 2010.15126
+      \endverb
+    \endentry
+    \entry{Alday:2020dtb}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=2fb1c63534938fed546b13d9b6392fed}{%
+           family={Alday},
+           familyi={A\bibinitperiod},
+           given={Luis\bibnamedelima F.},
+           giveni={L\bibinitperiod\bibinitdelim F\bibinitperiod}}}%
+        {{hash=7639571dd82e027f8ccfd6a59a34be9a}{%
+           family={Zhou},
+           familyi={Z\bibinitperiod},
+           given={Xinan},
+           giveni={X\bibinitperiod}}}%
+      }
+      \strng{namehash}{aacc3b5e29756892ee31d31792fb65d3}
+      \strng{fullhash}{aacc3b5e29756892ee31d31792fb65d3}
+      \strng{fullhashraw}{aacc3b5e29756892ee31d31792fb65d3}
+      \strng{bibnamehash}{aacc3b5e29756892ee31d31792fb65d3}
+      \strng{authorbibnamehash}{aacc3b5e29756892ee31d31792fb65d3}
+      \strng{authornamehash}{aacc3b5e29756892ee31d31792fb65d3}
+      \strng{authorfullhash}{aacc3b5e29756892ee31d31792fb65d3}
+      \strng{authorfullhashraw}{aacc3b5e29756892ee31d31792fb65d3}
+      \field{extraname}{1}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprintclass}{hep-th}
+      \field{eprinttype}{arXiv}
+      \field{journaltitle}{Phys. Rev. X}
+      \field{number}{1}
+      \field{title}{{All Holographic Four-Point Functions in All Maximally Supersymmetric CFTs}}
+      \field{volume}{11}
+      \field{year}{2021}
+      \field{pages}{011056}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1103/PhysRevX.11.011056
+      \endverb
+      \verb{eprint}
+      \verb 2006.12505
+      \endverb
+    \endentry
+    \entry{Behan:2021pzk}{article}{}{}
+      \name{author}{3}{}{%
+        {{hash=d67c382241df41ded49a3a56aa0f7973}{%
+           family={Behan},
+           familyi={B\bibinitperiod},
+           given={Connor},
+           giveni={C\bibinitperiod}}}%
+        {{hash=e9181a9077ad12378519749f3dffa732}{%
+           family={Ferrero},
+           familyi={F\bibinitperiod},
+           given={Pietro},
+           giveni={P\bibinitperiod}}}%
+        {{hash=7639571dd82e027f8ccfd6a59a34be9a}{%
+           family={Zhou},
+           familyi={Z\bibinitperiod},
+           given={Xinan},
+           giveni={X\bibinitperiod}}}%
+      }
+      \strng{namehash}{9d254004654aa5e18661ddebe0e86d35}
+      \strng{fullhash}{9d254004654aa5e18661ddebe0e86d35}
+      \strng{fullhashraw}{9d254004654aa5e18661ddebe0e86d35}
+      \strng{bibnamehash}{9d254004654aa5e18661ddebe0e86d35}
+      \strng{authorbibnamehash}{9d254004654aa5e18661ddebe0e86d35}
+      \strng{authornamehash}{9d254004654aa5e18661ddebe0e86d35}
+      \strng{authorfullhash}{9d254004654aa5e18661ddebe0e86d35}
+      \strng{authorfullhashraw}{9d254004654aa5e18661ddebe0e86d35}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprintclass}{hep-th}
+      \field{eprinttype}{arXiv}
+      \field{journaltitle}{JHEP}
+      \field{title}{{More on holographic correlators: Twisted and dimensionally reduced structures}}
+      \field{volume}{04}
+      \field{year}{2021}
+      \field{pages}{008}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1007/JHEP04(2021)008
+      \endverb
+      \verb{eprint}
+      \verb 2101.04114
+      \endverb
+    \endentry
+    \entry{Nirschl:2004pa}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=0a449c1f75e4370574581ea70f775d19}{%
+           family={Nirschl},
+           familyi={N\bibinitperiod},
+           given={M.},
+           giveni={M\bibinitperiod}}}%
+        {{hash=fad061ec90822a96a4b3e1a0d57c1621}{%
+           family={Osborn},
+           familyi={O\bibinitperiod},
+           given={H.},
+           giveni={H\bibinitperiod}}}%
+      }
+      \strng{namehash}{b4ab95b0f8859cab2595ec2a28a4692f}
+      \strng{fullhash}{b4ab95b0f8859cab2595ec2a28a4692f}
+      \strng{fullhashraw}{b4ab95b0f8859cab2595ec2a28a4692f}
+      \strng{bibnamehash}{b4ab95b0f8859cab2595ec2a28a4692f}
+      \strng{authorbibnamehash}{b4ab95b0f8859cab2595ec2a28a4692f}
+      \strng{authornamehash}{b4ab95b0f8859cab2595ec2a28a4692f}
+      \strng{authorfullhash}{b4ab95b0f8859cab2595ec2a28a4692f}
+      \strng{authorfullhashraw}{b4ab95b0f8859cab2595ec2a28a4692f}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprinttype}{arXiv}
+      \field{journaltitle}{Nucl. Phys. B}
+      \field{title}{{Superconformal Ward identities and their solution}}
+      \field{volume}{711}
+      \field{year}{2005}
+      \field{pages}{409\bibrangedash 479}
+      \range{pages}{71}
+      \verb{doi}
+      \verb 10.1016/j.nuclphysb.2005.01.013
+      \endverb
+      \verb{eprint}
+      \verb hep-th/0407060
+      \endverb
+    \endentry
+    \entry{Dolan:2004mu}{article}{}{}
+      \name{author}{3}{}{%
+        {{hash=c080dd82a0cf21efbc4d90587ea7bb61}{%
+           family={Dolan},
+           familyi={D\bibinitperiod},
+           given={Francis\bibnamedelima A.},
+           giveni={F\bibinitperiod\bibinitdelim A\bibinitperiod}}}%
+        {{hash=6e6fe53bcee5049c3ddf24f7b4ddea66}{%
+           family={Gallot},
+           familyi={G\bibinitperiod},
+           given={Laurent},
+           giveni={L\bibinitperiod}}}%
+        {{hash=75a2596c2afbbb2a3b29174940ece3ed}{%
+           family={Sokatchev},
+           familyi={S\bibinitperiod},
+           given={Emery},
+           giveni={E\bibinitperiod}}}%
+      }
+      \strng{namehash}{7b71852bea2fdb698c2aaebd9a052970}
+      \strng{fullhash}{7b71852bea2fdb698c2aaebd9a052970}
+      \strng{fullhashraw}{7b71852bea2fdb698c2aaebd9a052970}
+      \strng{bibnamehash}{7b71852bea2fdb698c2aaebd9a052970}
+      \strng{authorbibnamehash}{7b71852bea2fdb698c2aaebd9a052970}
+      \strng{authornamehash}{7b71852bea2fdb698c2aaebd9a052970}
+      \strng{authorfullhash}{7b71852bea2fdb698c2aaebd9a052970}
+      \strng{authorfullhashraw}{7b71852bea2fdb698c2aaebd9a052970}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprinttype}{arXiv}
+      \field{journaltitle}{JHEP}
+      \field{title}{{On four-point functions of 1/2-BPS operators in general dimensions}}
+      \field{volume}{09}
+      \field{year}{2004}
+      \field{pages}{056}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1088/1126-6708/2004/09/056
+      \endverb
+      \verb{eprint}
+      \verb hep-th/0405180
+      \endverb
+    \endentry
+    \entry{Chester:2014fya}{article}{}{}
+      \name{author}{4}{}{%
+        {{hash=906626cb604173f1eced48267f65282d}{%
+           family={Chester},
+           familyi={C\bibinitperiod},
+           given={Shai\bibnamedelima M.},
+           giveni={S\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+        {{hash=1e0fa9713f9b203d0b34967a5570c302}{%
+           family={Lee},
+           familyi={L\bibinitperiod},
+           given={Jaehoon},
+           giveni={J\bibinitperiod}}}%
+        {{hash=46a51798c7f62ae8f91f90d5f7913ed2}{%
+           family={Pufu},
+           familyi={P\bibinitperiod},
+           given={Silviu\bibnamedelima S.},
+           giveni={S\bibinitperiod\bibinitdelim S\bibinitperiod}}}%
+        {{hash=1c790a9e6c6a5063a10eea3864651382}{%
+           family={Yacoby},
+           familyi={Y\bibinitperiod},
+           given={Ran},
+           giveni={R\bibinitperiod}}}%
+      }
+      \strng{namehash}{898cb3fca8dcf6b516401f6d70a119be}
+      \strng{fullhash}{c94e3d7c0d8f4306e0a694c3b38489cc}
+      \strng{fullhashraw}{c94e3d7c0d8f4306e0a694c3b38489cc}
+      \strng{bibnamehash}{898cb3fca8dcf6b516401f6d70a119be}
+      \strng{authorbibnamehash}{898cb3fca8dcf6b516401f6d70a119be}
+      \strng{authornamehash}{898cb3fca8dcf6b516401f6d70a119be}
+      \strng{authorfullhash}{c94e3d7c0d8f4306e0a694c3b38489cc}
+      \strng{authorfullhashraw}{c94e3d7c0d8f4306e0a694c3b38489cc}
+      \field{extraname}{1}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprintclass}{hep-th}
+      \field{eprinttype}{arXiv}
+      \field{journaltitle}{JHEP}
+      \field{title}{{The $ \mathcal{N}=8 $ superconformal bootstrap in three dimensions}}
+      \field{volume}{09}
+      \field{year}{2014}
+      \field{pages}{143}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1007/JHEP09(2014)143
+      \endverb
+      \verb{eprint}
+      \verb 1406.4814
+      \endverb
+    \endentry
+    \entry{Agmon:2017xes}{article}{}{}
+      \name{author}{3}{}{%
+        {{hash=f25d3d6694865952b1b8b061b7e6b0ba}{%
+           family={Agmon},
+           familyi={A\bibinitperiod},
+           given={Nathan\bibnamedelima B.},
+           giveni={N\bibinitperiod\bibinitdelim B\bibinitperiod}}}%
+        {{hash=906626cb604173f1eced48267f65282d}{%
+           family={Chester},
+           familyi={C\bibinitperiod},
+           given={Shai\bibnamedelima M.},
+           giveni={S\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+        {{hash=46a51798c7f62ae8f91f90d5f7913ed2}{%
+           family={Pufu},
+           familyi={P\bibinitperiod},
+           given={Silviu\bibnamedelima S.},
+           giveni={S\bibinitperiod\bibinitdelim S\bibinitperiod}}}%
+      }
+      \strng{namehash}{b453e27e6336d25d7db40a4e5d9863d3}
+      \strng{fullhash}{b453e27e6336d25d7db40a4e5d9863d3}
+      \strng{fullhashraw}{b453e27e6336d25d7db40a4e5d9863d3}
+      \strng{bibnamehash}{b453e27e6336d25d7db40a4e5d9863d3}
+      \strng{authorbibnamehash}{b453e27e6336d25d7db40a4e5d9863d3}
+      \strng{authornamehash}{b453e27e6336d25d7db40a4e5d9863d3}
+      \strng{authorfullhash}{b453e27e6336d25d7db40a4e5d9863d3}
+      \strng{authorfullhashraw}{b453e27e6336d25d7db40a4e5d9863d3}
+      \field{extraname}{2}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprintclass}{hep-th}
+      \field{eprinttype}{arXiv}
+      \field{journaltitle}{JHEP}
+      \field{title}{{Solving M-theory with the Conformal Bootstrap}}
+      \field{volume}{06}
+      \field{year}{2018}
+      \field{pages}{159}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1007/JHEP06(2018)159
+      \endverb
+      \verb{eprint}
+      \verb 1711.07343
+      \endverb
+    \endentry
+    \entry{Alday:2020tgi}{article}{}{}
+      \name{author}{3}{}{%
+        {{hash=2fb1c63534938fed546b13d9b6392fed}{%
+           family={Alday},
+           familyi={A\bibinitperiod},
+           given={Luis\bibnamedelima F.},
+           giveni={L\bibinitperiod\bibinitdelim F\bibinitperiod}}}%
+        {{hash=906626cb604173f1eced48267f65282d}{%
+           family={Chester},
+           familyi={C\bibinitperiod},
+           given={Shai\bibnamedelima M.},
+           giveni={S\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+        {{hash=521766181aa65859b9668f3c7b75fbfc}{%
+           family={Raj},
+           familyi={R\bibinitperiod},
+           given={Himanshu},
+           giveni={H\bibinitperiod}}}%
+      }
+      \strng{namehash}{441189aa5405c4d9d90c67f215e4cd4a}
+      \strng{fullhash}{441189aa5405c4d9d90c67f215e4cd4a}
+      \strng{fullhashraw}{441189aa5405c4d9d90c67f215e4cd4a}
+      \strng{bibnamehash}{441189aa5405c4d9d90c67f215e4cd4a}
+      \strng{authorbibnamehash}{441189aa5405c4d9d90c67f215e4cd4a}
+      \strng{authornamehash}{441189aa5405c4d9d90c67f215e4cd4a}
+      \strng{authorfullhash}{441189aa5405c4d9d90c67f215e4cd4a}
+      \strng{authorfullhashraw}{441189aa5405c4d9d90c67f215e4cd4a}
+      \field{extraname}{1}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprintclass}{hep-th}
+      \field{eprinttype}{arXiv}
+      \field{journaltitle}{JHEP}
+      \field{title}{{6d (2,0) and M-theory at 1-loop}}
+      \field{volume}{01}
+      \field{year}{2021}
+      \field{pages}{133}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1007/JHEP01(2021)133
+      \endverb
+      \verb{eprint}
+      \verb 2005.07175
+      \endverb
+    \endentry
+    \entry{Hayling:2020mbp}{thesis}{}{}
+      \name{author}{1}{}{%
+        {{hash=d12d5d8c0773467d994750aaed5eb27f}{%
+           family={Hayling},
+           familyi={H\bibinitperiod},
+           given={Joseph},
+           giveni={J\bibinitperiod}}}%
+      }
+      \list{institution}{1}{%
+        {Queen Mary, U. of London}%
+      }
+      \strng{namehash}{d12d5d8c0773467d994750aaed5eb27f}
+      \strng{fullhash}{d12d5d8c0773467d994750aaed5eb27f}
+      \strng{fullhashraw}{d12d5d8c0773467d994750aaed5eb27f}
+      \strng{bibnamehash}{d12d5d8c0773467d994750aaed5eb27f}
+      \strng{authorbibnamehash}{d12d5d8c0773467d994750aaed5eb27f}
+      \strng{authornamehash}{d12d5d8c0773467d994750aaed5eb27f}
+      \strng{authorfullhash}{d12d5d8c0773467d994750aaed5eb27f}
+      \strng{authorfullhashraw}{d12d5d8c0773467d994750aaed5eb27f}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Available at \url{https://qmro.qmul.ac.uk/xmlui/handle/123456789/63548}}
+      \field{title}{{Non-perturbative Techniques in Quantum Field Theory}}
+      \field{type}{phdthesis}
+      \field{year}{2020}
+    \endentry
+    \entry{Cordova:2016emh}{article}{}{}
+      \name{author}{3}{}{%
+        {{hash=b28bd87b2b310c7ee444703ec678e8b1}{%
+           family={Cordova},
+           familyi={C\bibinitperiod},
+           given={Clay},
+           giveni={C\bibinitperiod}}}%
+        {{hash=bb7aabfb52093df31df049c1d1c36016}{%
+           family={Dumitrescu},
+           familyi={D\bibinitperiod},
+           given={Thomas\bibnamedelima T.},
+           giveni={T\bibinitperiod\bibinitdelim T\bibinitperiod}}}%
+        {{hash=42097ddfa9862224b3992cd47129a305}{%
+           family={Intriligator},
+           familyi={I\bibinitperiod},
+           given={Kenneth},
+           giveni={K\bibinitperiod}}}%
+      }
+      \strng{namehash}{ade9f4241d123bf73c1cf0f5eaf2776d}
+      \strng{fullhash}{ade9f4241d123bf73c1cf0f5eaf2776d}
+      \strng{fullhashraw}{ade9f4241d123bf73c1cf0f5eaf2776d}
+      \strng{bibnamehash}{ade9f4241d123bf73c1cf0f5eaf2776d}
+      \strng{authorbibnamehash}{ade9f4241d123bf73c1cf0f5eaf2776d}
+      \strng{authornamehash}{ade9f4241d123bf73c1cf0f5eaf2776d}
+      \strng{authorfullhash}{ade9f4241d123bf73c1cf0f5eaf2776d}
+      \strng{authorfullhashraw}{ade9f4241d123bf73c1cf0f5eaf2776d}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprintclass}{hep-th}
+      \field{eprinttype}{arXiv}
+      \field{journaltitle}{JHEP}
+      \field{title}{{Multiplets of Superconformal Symmetry in Diverse Dimensions}}
+      \field{volume}{03}
+      \field{year}{2019}
+      \field{pages}{163}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1007/JHEP03(2019)163
+      \endverb
+      \verb{eprint}
+      \verb 1612.00809
+      \endverb
+    \endentry
+    \entry{Buican:2016hpb}{article}{}{}
+      \name{author}{3}{}{%
+        {{hash=2365fdc7d9a45ccb53d834946ba56bd2}{%
+           family={Buican},
+           familyi={B\bibinitperiod},
+           given={Matthew},
+           giveni={M\bibinitperiod}}}%
+        {{hash=d12d5d8c0773467d994750aaed5eb27f}{%
+           family={Hayling},
+           familyi={H\bibinitperiod},
+           given={Joseph},
+           giveni={J\bibinitperiod}}}%
+        {{hash=053bd45dbff6b6bd9aea7b6f97f832f5}{%
+           family={Papageorgakis},
+           familyi={P\bibinitperiod},
+           given={Constantinos},
+           giveni={C\bibinitperiod}}}%
+      }
+      \strng{namehash}{52e1d8a4bdf2301b7e9c83a54040f30b}
+      \strng{fullhash}{52e1d8a4bdf2301b7e9c83a54040f30b}
+      \strng{fullhashraw}{52e1d8a4bdf2301b7e9c83a54040f30b}
+      \strng{bibnamehash}{52e1d8a4bdf2301b7e9c83a54040f30b}
+      \strng{authorbibnamehash}{52e1d8a4bdf2301b7e9c83a54040f30b}
+      \strng{authornamehash}{52e1d8a4bdf2301b7e9c83a54040f30b}
+      \strng{authorfullhash}{52e1d8a4bdf2301b7e9c83a54040f30b}
+      \strng{authorfullhashraw}{52e1d8a4bdf2301b7e9c83a54040f30b}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprintclass}{hep-th}
+      \field{eprinttype}{arXiv}
+      \field{journaltitle}{JHEP}
+      \field{title}{{Aspects of Superconformal Multiplets in D\ensuremath{>}4}}
+      \field{volume}{11}
+      \field{year}{2016}
+      \field{pages}{091}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1007/JHEP11(2016)091
+      \endverb
+      \verb{eprint}
+      \verb 1606.00810
+      \endverb
+    \endentry
+    \entry{Heslop:2004du}{article}{}{}
+      \name{author}{1}{}{%
+        {{hash=5f266de48592320755cd9c3b72766b1e}{%
+           family={Heslop},
+           familyi={H\bibinitperiod},
+           given={P.\bibnamedelimi J.},
+           giveni={P\bibinitperiod\bibinitdelim J\bibinitperiod}}}%
+      }
+      \strng{namehash}{5f266de48592320755cd9c3b72766b1e}
+      \strng{fullhash}{5f266de48592320755cd9c3b72766b1e}
+      \strng{fullhashraw}{5f266de48592320755cd9c3b72766b1e}
+      \strng{bibnamehash}{5f266de48592320755cd9c3b72766b1e}
+      \strng{authorbibnamehash}{5f266de48592320755cd9c3b72766b1e}
+      \strng{authornamehash}{5f266de48592320755cd9c3b72766b1e}
+      \strng{authorfullhash}{5f266de48592320755cd9c3b72766b1e}
+      \strng{authorfullhashraw}{5f266de48592320755cd9c3b72766b1e}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprinttype}{arXiv}
+      \field{journaltitle}{JHEP}
+      \field{title}{{Aspects of superconformal field theories in six dimensions}}
+      \field{volume}{07}
+      \field{year}{2004}
+      \field{pages}{056}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1088/1126-6708/2004/07/056
+      \endverb
+      \verb{eprint}
+      \verb hep-th/0405245
+      \endverb
+    \endentry
+    \entry{Ferrara:2001uj}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=3f3389ea4148f2766aaf07671e91575a}{%
+           family={Ferrara},
+           familyi={F\bibinitperiod},
+           given={Sergio},
+           giveni={S\bibinitperiod}}}%
+        {{hash=75a2596c2afbbb2a3b29174940ece3ed}{%
+           family={Sokatchev},
+           familyi={S\bibinitperiod},
+           given={Emery},
+           giveni={E\bibinitperiod}}}%
+      }
+      \strng{namehash}{6e1a361e2ec61b460d880cf598943e5a}
+      \strng{fullhash}{6e1a361e2ec61b460d880cf598943e5a}
+      \strng{fullhashraw}{6e1a361e2ec61b460d880cf598943e5a}
+      \strng{bibnamehash}{6e1a361e2ec61b460d880cf598943e5a}
+      \strng{authorbibnamehash}{6e1a361e2ec61b460d880cf598943e5a}
+      \strng{authornamehash}{6e1a361e2ec61b460d880cf598943e5a}
+      \strng{authorfullhash}{6e1a361e2ec61b460d880cf598943e5a}
+      \strng{authorfullhashraw}{6e1a361e2ec61b460d880cf598943e5a}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprinttype}{arXiv}
+      \field{journaltitle}{New J. Phys.}
+      \field{title}{{Universal properties of superconformal OPEs for 1/2 BPS operators in 3 \ensuremath{<}= D \ensuremath{<}= 6}}
+      \field{volume}{4}
+      \field{year}{2002}
+      \field{pages}{2}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1088/1367-2630/4/1/302
+      \endverb
+      \verb{eprint}
+      \verb hep-th/0110174
+      \endverb
+    \endentry
+    \entry{Maldacena:2011jn}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=d611177a3d8f74b52d7eb08ae1e6e54e}{%
+           family={Maldacena},
+           familyi={M\bibinitperiod},
+           given={Juan},
+           giveni={J\bibinitperiod}}}%
+        {{hash=74b598f4e6d9b6032f710b962595b943}{%
+           family={Zhiboedov},
+           familyi={Z\bibinitperiod},
+           given={Alexander},
+           giveni={A\bibinitperiod}}}%
+      }
+      \strng{namehash}{9c5de1dff30777630fc58d34c164b58b}
+      \strng{fullhash}{9c5de1dff30777630fc58d34c164b58b}
+      \strng{fullhashraw}{9c5de1dff30777630fc58d34c164b58b}
+      \strng{bibnamehash}{9c5de1dff30777630fc58d34c164b58b}
+      \strng{authorbibnamehash}{9c5de1dff30777630fc58d34c164b58b}
+      \strng{authornamehash}{9c5de1dff30777630fc58d34c164b58b}
+      \strng{authorfullhash}{9c5de1dff30777630fc58d34c164b58b}
+      \strng{authorfullhashraw}{9c5de1dff30777630fc58d34c164b58b}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprintclass}{hep-th}
+      \field{eprinttype}{arXiv}
+      \field{journaltitle}{J. Phys. A}
+      \field{title}{{Constraining Conformal Field Theories with A Higher Spin Symmetry}}
+      \field{volume}{46}
+      \field{year}{2013}
+      \field{pages}{214011}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1088/1751-8113/46/21/214011
+      \endverb
+      \verb{eprint}
+      \verb 1112.1016
+      \endverb
+    \endentry
+    \entry{Rastelli:2017udc}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=438546fbeae5e139a4b78ee590f1ea56}{%
+           family={Rastelli},
+           familyi={R\bibinitperiod},
+           given={Leonardo},
+           giveni={L\bibinitperiod}}}%
+        {{hash=7639571dd82e027f8ccfd6a59a34be9a}{%
+           family={Zhou},
+           familyi={Z\bibinitperiod},
+           given={Xinan},
+           giveni={X\bibinitperiod}}}%
+      }
+      \strng{namehash}{e3aa26108711df3fda18ec08d7794841}
+      \strng{fullhash}{e3aa26108711df3fda18ec08d7794841}
+      \strng{fullhashraw}{e3aa26108711df3fda18ec08d7794841}
+      \strng{bibnamehash}{e3aa26108711df3fda18ec08d7794841}
+      \strng{authorbibnamehash}{e3aa26108711df3fda18ec08d7794841}
+      \strng{authornamehash}{e3aa26108711df3fda18ec08d7794841}
+      \strng{authorfullhash}{e3aa26108711df3fda18ec08d7794841}
+      \strng{authorfullhashraw}{e3aa26108711df3fda18ec08d7794841}
+      \field{extraname}{1}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprintclass}{hep-th}
+      \field{eprinttype}{arXiv}
+      \field{journaltitle}{JHEP}
+      \field{title}{{How to Succeed at Holographic Correlators Without Really Trying}}
+      \field{volume}{04}
+      \field{year}{2018}
+      \field{pages}{014}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1007/JHEP04(2018)014
+      \endverb
+      \verb{eprint}
+      \verb 1710.05923
+      \endverb
+    \endentry
+    \entry{Rastelli:2017ymc}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=438546fbeae5e139a4b78ee590f1ea56}{%
+           family={Rastelli},
+           familyi={R\bibinitperiod},
+           given={Leonardo},
+           giveni={L\bibinitperiod}}}%
+        {{hash=7639571dd82e027f8ccfd6a59a34be9a}{%
+           family={Zhou},
+           familyi={Z\bibinitperiod},
+           given={Xinan},
+           giveni={X\bibinitperiod}}}%
+      }
+      \strng{namehash}{e3aa26108711df3fda18ec08d7794841}
+      \strng{fullhash}{e3aa26108711df3fda18ec08d7794841}
+      \strng{fullhashraw}{e3aa26108711df3fda18ec08d7794841}
+      \strng{bibnamehash}{e3aa26108711df3fda18ec08d7794841}
+      \strng{authorbibnamehash}{e3aa26108711df3fda18ec08d7794841}
+      \strng{authornamehash}{e3aa26108711df3fda18ec08d7794841}
+      \strng{authorfullhash}{e3aa26108711df3fda18ec08d7794841}
+      \strng{authorfullhashraw}{e3aa26108711df3fda18ec08d7794841}
+      \field{extraname}{2}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprintclass}{hep-th}
+      \field{eprinttype}{arXiv}
+      \field{journaltitle}{JHEP}
+      \field{title}{{Holographic Four-Point Functions in the (2, 0) Theory}}
+      \field{volume}{06}
+      \field{year}{2018}
+      \field{pages}{087}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1007/JHEP06(2018)087
+      \endverb
+      \verb{eprint}
+      \verb 1712.02788
+      \endverb
+    \endentry
+    \entry{Chester:2025wti}{article}{}{}
+      \name{author}{3}{}{%
+        {{hash=906626cb604173f1eced48267f65282d}{%
+           family={Chester},
+           familyi={C\bibinitperiod},
+           given={Shai\bibnamedelima M.},
+           giveni={S\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+        {{hash=df5778bb4e68536a846a73a9126bcb68}{%
+           family={Mouland},
+           familyi={M\bibinitperiod},
+           given={Rishi},
+           giveni={R\bibinitperiod}}}%
+        {{hash=4f3302e36054d059112e44dd4a6ec12f}{%
+           family={Muiden},
+           familyi={M\bibinitperiod},
+           given={Jesse},
+           giveni={J\bibinitperiod},
+           prefix={van},
+           prefixi={v\bibinitperiod}}}%
+      }
+      \strng{namehash}{4bd19462012f38b5fc161a2daad84243}
+      \strng{fullhash}{4bd19462012f38b5fc161a2daad84243}
+      \strng{fullhashraw}{4bd19462012f38b5fc161a2daad84243}
+      \strng{bibnamehash}{4bd19462012f38b5fc161a2daad84243}
+      \strng{authorbibnamehash}{4bd19462012f38b5fc161a2daad84243}
+      \strng{authornamehash}{4bd19462012f38b5fc161a2daad84243}
+      \strng{authorfullhash}{4bd19462012f38b5fc161a2daad84243}
+      \strng{authorfullhashraw}{4bd19462012f38b5fc161a2daad84243}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprintclass}{hep-th}
+      \field{eprinttype}{arXiv}
+      \field{month}{5}
+      \field{title}{{Extremal couplings, graviton exchange, and gluon scattering in AdS}}
+      \field{year}{2025}
+      \verb{eprint}
+      \verb 2505.23948
+      \endverb
+    \endentry
+    \entry{Dolan:2000ut}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=bb8b63dbcf067e516effbcbf9ade3205}{%
+           family={Dolan},
+           familyi={D\bibinitperiod},
+           given={F.\bibnamedelimi A.},
+           giveni={F\bibinitperiod\bibinitdelim A\bibinitperiod}}}%
+        {{hash=fad061ec90822a96a4b3e1a0d57c1621}{%
+           family={Osborn},
+           familyi={O\bibinitperiod},
+           given={H.},
+           giveni={H\bibinitperiod}}}%
+      }
+      \strng{namehash}{a7af37df10ab6986ea948ca3a0d361ff}
+      \strng{fullhash}{a7af37df10ab6986ea948ca3a0d361ff}
+      \strng{fullhashraw}{a7af37df10ab6986ea948ca3a0d361ff}
+      \strng{bibnamehash}{a7af37df10ab6986ea948ca3a0d361ff}
+      \strng{authorbibnamehash}{a7af37df10ab6986ea948ca3a0d361ff}
+      \strng{authornamehash}{a7af37df10ab6986ea948ca3a0d361ff}
+      \strng{authorfullhash}{a7af37df10ab6986ea948ca3a0d361ff}
+      \strng{authorfullhashraw}{a7af37df10ab6986ea948ca3a0d361ff}
+      \field{extraname}{1}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprinttype}{arXiv}
+      \field{journaltitle}{Nucl. Phys. B}
+      \field{title}{{Conformal four point functions and the operator product expansion}}
+      \field{volume}{599}
+      \field{year}{2001}
+      \field{pages}{459\bibrangedash 496}
+      \range{pages}{38}
+      \verb{doi}
+      \verb 10.1016/S0550-3213(01)00013-X
+      \endverb
+      \verb{eprint}
+      \verb hep-th/0011040
+      \endverb
+    \endentry
+    \entry{Dolan:2011dv}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=bb8b63dbcf067e516effbcbf9ade3205}{%
+           family={Dolan},
+           familyi={D\bibinitperiod},
+           given={F.\bibnamedelimi A.},
+           giveni={F\bibinitperiod\bibinitdelim A\bibinitperiod}}}%
+        {{hash=fad061ec90822a96a4b3e1a0d57c1621}{%
+           family={Osborn},
+           familyi={O\bibinitperiod},
+           given={H.},
+           giveni={H\bibinitperiod}}}%
+      }
+      \strng{namehash}{a7af37df10ab6986ea948ca3a0d361ff}
+      \strng{fullhash}{a7af37df10ab6986ea948ca3a0d361ff}
+      \strng{fullhashraw}{a7af37df10ab6986ea948ca3a0d361ff}
+      \strng{bibnamehash}{a7af37df10ab6986ea948ca3a0d361ff}
+      \strng{authorbibnamehash}{a7af37df10ab6986ea948ca3a0d361ff}
+      \strng{authornamehash}{a7af37df10ab6986ea948ca3a0d361ff}
+      \strng{authorfullhash}{a7af37df10ab6986ea948ca3a0d361ff}
+      \strng{authorfullhashraw}{a7af37df10ab6986ea948ca3a0d361ff}
+      \field{extraname}{2}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprintclass}{hep-th}
+      \field{eprinttype}{arXiv}
+      \field{month}{8}
+      \field{title}{{Conformal Partial Waves: Further Mathematical Results}}
+      \field{year}{2011}
+      \verb{eprint}
+      \verb 1108.6194
+      \endverb
+    \endentry
+    \entry{Beem:2013sza}{article}{}{}
+      \name{author}{6}{}{%
+        {{hash=477e5d46ce8ad12368383fdd6fa44d4c}{%
+           family={Beem},
+           familyi={B\bibinitperiod},
+           given={Christopher},
+           giveni={C\bibinitperiod}}}%
+        {{hash=e3873560e208a38b4dbbcc7fad594cb8}{%
+           family={Lemos},
+           familyi={L\bibinitperiod},
+           given={Madalena},
+           giveni={M\bibinitperiod}}}%
+        {{hash=2da39c9597515305eb3d81af5c0d9248}{%
+           family={Liendo},
+           familyi={L\bibinitperiod},
+           given={Pedro},
+           giveni={P\bibinitperiod}}}%
+        {{hash=99ecd447e7f6189d55b13a6a00f85142}{%
+           family={Peelaers},
+           familyi={P\bibinitperiod},
+           given={Wolfger},
+           giveni={W\bibinitperiod}}}%
+        {{hash=438546fbeae5e139a4b78ee590f1ea56}{%
+           family={Rastelli},
+           familyi={R\bibinitperiod},
+           given={Leonardo},
+           giveni={L\bibinitperiod}}}%
+        {{hash=6d277eb0d20f0e47723953f62bf481aa}{%
+           family={Rees},
+           familyi={R\bibinitperiod},
+           given={Balt\bibnamedelima C.},
+           giveni={B\bibinitperiod\bibinitdelim C\bibinitperiod},
+           prefix={van},
+           prefixi={v\bibinitperiod}}}%
+      }
+      \strng{namehash}{7d7fae3eec696fe224289c52d2f33823}
+      \strng{fullhash}{3218d470a6b248eb53a558926a962795}
+      \strng{fullhashraw}{3218d470a6b248eb53a558926a962795}
+      \strng{bibnamehash}{7d7fae3eec696fe224289c52d2f33823}
+      \strng{authorbibnamehash}{7d7fae3eec696fe224289c52d2f33823}
+      \strng{authornamehash}{7d7fae3eec696fe224289c52d2f33823}
+      \strng{authorfullhash}{3218d470a6b248eb53a558926a962795}
+      \strng{authorfullhashraw}{3218d470a6b248eb53a558926a962795}
+      \field{extraname}{2}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprintclass}{hep-th}
+      \field{eprinttype}{arXiv}
+      \field{journaltitle}{Commun. Math. Phys.}
+      \field{number}{3}
+      \field{title}{{Infinite Chiral Symmetry in Four Dimensions}}
+      \field{volume}{336}
+      \field{year}{2015}
+      \field{pages}{1359\bibrangedash 1433}
+      \range{pages}{75}
+      \verb{doi}
+      \verb 10.1007/s00220-014-2272-x
+      \endverb
+      \verb{eprint}
+      \verb 1312.5344
+      \endverb
+    \endentry
+    \entry{Chester:2018dga}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=906626cb604173f1eced48267f65282d}{%
+           family={Chester},
+           familyi={C\bibinitperiod},
+           given={Shai\bibnamedelima M.},
+           giveni={S\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+        {{hash=c5d51b06c82931754eed6d0465a803c7}{%
+           family={Perlmutter},
+           familyi={P\bibinitperiod},
+           given={Eric},
+           giveni={E\bibinitperiod}}}%
+      }
+      \strng{namehash}{262ab7bb6d48e3ccd8072fbcebe5410c}
+      \strng{fullhash}{262ab7bb6d48e3ccd8072fbcebe5410c}
+      \strng{fullhashraw}{262ab7bb6d48e3ccd8072fbcebe5410c}
+      \strng{bibnamehash}{262ab7bb6d48e3ccd8072fbcebe5410c}
+      \strng{authorbibnamehash}{262ab7bb6d48e3ccd8072fbcebe5410c}
+      \strng{authornamehash}{262ab7bb6d48e3ccd8072fbcebe5410c}
+      \strng{authorfullhash}{262ab7bb6d48e3ccd8072fbcebe5410c}
+      \strng{authorfullhashraw}{262ab7bb6d48e3ccd8072fbcebe5410c}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprintclass}{hep-th}
+      \field{eprinttype}{arXiv}
+      \field{journaltitle}{JHEP}
+      \field{title}{{M-Theory Reconstruction from (2,0) CFT and the Chiral Algebra Conjecture}}
+      \field{volume}{08}
+      \field{year}{2018}
+      \field{pages}{116}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1007/JHEP08(2018)116
+      \endverb
+      \verb{eprint}
+      \verb 1805.00892
+      \endverb
+    \endentry
+    \entry{Watts:1996iz}{inproceedings}{}{}
+      \name{author}{1}{}{%
+        {{hash=6a8d9bf17134437ae6868a0497cd8115}{%
+           family={Watts},
+           familyi={W\bibinitperiod},
+           given={G.\bibnamedelimi M.\bibnamedelimi T.},
+           giveni={G\bibinitperiod\bibinitdelim M\bibinitperiod\bibinitdelim T\bibinitperiod}}}%
+      }
+      \strng{namehash}{6a8d9bf17134437ae6868a0497cd8115}
+      \strng{fullhash}{6a8d9bf17134437ae6868a0497cd8115}
+      \strng{fullhashraw}{6a8d9bf17134437ae6868a0497cd8115}
+      \strng{bibnamehash}{6a8d9bf17134437ae6868a0497cd8115}
+      \strng{authorbibnamehash}{6a8d9bf17134437ae6868a0497cd8115}
+      \strng{authornamehash}{6a8d9bf17134437ae6868a0497cd8115}
+      \strng{authorfullhash}{6a8d9bf17134437ae6868a0497cd8115}
+      \strng{authorfullhashraw}{6a8d9bf17134437ae6868a0497cd8115}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{{Eotvos Summer School in Physics: Conformal Field Theories and Integrable Models}}
+      \field{month}{8}
+      \field{title}{{W-algebras and their representations}}
+      \field{year}{1996}
+      \field{pages}{55\bibrangedash 84}
+      \range{pages}{30}
+    \endentry
+    \entry{Campoleoni:2024ced}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=597c732b51e7d8d1de59c41f1dd89204}{%
+           family={Campoleoni},
+           familyi={C\bibinitperiod},
+           given={Andrea},
+           giveni={A\bibinitperiod}}}%
+        {{hash=561a45e150d0cd247a01cd2b9f86eda4}{%
+           family={Fredenhagen},
+           familyi={F\bibinitperiod},
+           given={Stefan},
+           giveni={S\bibinitperiod}}}%
+      }
+      \strng{namehash}{d6cd517ce30c732491c8e2ccaaedff89}
+      \strng{fullhash}{d6cd517ce30c732491c8e2ccaaedff89}
+      \strng{fullhashraw}{d6cd517ce30c732491c8e2ccaaedff89}
+      \strng{bibnamehash}{d6cd517ce30c732491c8e2ccaaedff89}
+      \strng{authorbibnamehash}{d6cd517ce30c732491c8e2ccaaedff89}
+      \strng{authornamehash}{d6cd517ce30c732491c8e2ccaaedff89}
+      \strng{authorfullhash}{d6cd517ce30c732491c8e2ccaaedff89}
+      \strng{authorfullhashraw}{d6cd517ce30c732491c8e2ccaaedff89}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprintclass}{hep-th}
+      \field{eprinttype}{arXiv}
+      \field{journaltitle}{Lect. Notes Phys.}
+      \field{title}{{Higher-Spin Gauge Theories in Three Spacetime Dimensions}}
+      \field{volume}{1028}
+      \field{year}{2024}
+      \field{pages}{121\bibrangedash 267}
+      \range{pages}{147}
+      \verb{doi}
+      \verb 10.1007/978-3-031-59656-8_2
+      \endverb
+      \verb{eprint}
+      \verb 2403.16567
+      \endverb
+    \endentry
+    \entry{Prochazka:2014gqa}{article}{}{}
+      \name{author}{1}{}{%
+        {{hash=bfdcb596162976151fbb6c8acc475486}{%
+           family={Procházka},
+           familyi={P\bibinitperiod},
+           given={Tomáš},
+           giveni={T\bibinitperiod}}}%
+      }
+      \strng{namehash}{bfdcb596162976151fbb6c8acc475486}
+      \strng{fullhash}{bfdcb596162976151fbb6c8acc475486}
+      \strng{fullhashraw}{bfdcb596162976151fbb6c8acc475486}
+      \strng{bibnamehash}{bfdcb596162976151fbb6c8acc475486}
+      \strng{authorbibnamehash}{bfdcb596162976151fbb6c8acc475486}
+      \strng{authornamehash}{bfdcb596162976151fbb6c8acc475486}
+      \strng{authorfullhash}{bfdcb596162976151fbb6c8acc475486}
+      \strng{authorfullhashraw}{bfdcb596162976151fbb6c8acc475486}
+      \field{extraname}{1}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprintclass}{hep-th}
+      \field{eprinttype}{arXiv}
+      \field{journaltitle}{JHEP}
+      \field{title}{{Exploring $ {\mathcal{W}}_{\infty } $ in the quadratic basis}}
+      \field{volume}{09}
+      \field{year}{2015}
+      \field{pages}{116}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1007/JHEP09(2015)116
+      \endverb
+      \verb{eprint}
+      \verb 1411.7697
+      \endverb
+    \endentry
+    \entry{Prochazka:2019yrm}{article}{}{}
+      \name{author}{1}{}{%
+        {{hash=bfdcb596162976151fbb6c8acc475486}{%
+           family={Procházka},
+           familyi={P\bibinitperiod},
+           given={Tomáš},
+           giveni={T\bibinitperiod}}}%
+      }
+      \strng{namehash}{bfdcb596162976151fbb6c8acc475486}
+      \strng{fullhash}{bfdcb596162976151fbb6c8acc475486}
+      \strng{fullhashraw}{bfdcb596162976151fbb6c8acc475486}
+      \strng{bibnamehash}{bfdcb596162976151fbb6c8acc475486}
+      \strng{authorbibnamehash}{bfdcb596162976151fbb6c8acc475486}
+      \strng{authornamehash}{bfdcb596162976151fbb6c8acc475486}
+      \strng{authorfullhash}{bfdcb596162976151fbb6c8acc475486}
+      \strng{authorfullhashraw}{bfdcb596162976151fbb6c8acc475486}
+      \field{extraname}{2}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprintclass}{hep-th}
+      \field{eprinttype}{arXiv}
+      \field{journaltitle}{JHEP}
+      \field{title}{{On even spin $ {\mathcal{W}}_{\infty } $}}
+      \field{volume}{06}
+      \field{year}{2020}
+      \field{pages}{057}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1007/JHEP06(2020)057
+      \endverb
+      \verb{eprint}
+      \verb 1910.07997
+      \endverb
+    \endentry
+    \entry{Bonetti:2018fqz}{article}{}{}
+      \name{author}{3}{}{%
+        {{hash=9e466b9e190eeece30751be11a77fccc}{%
+           family={Bonetti},
+           familyi={B\bibinitperiod},
+           given={Federico},
+           giveni={F\bibinitperiod}}}%
+        {{hash=e68db1c0ca8df060dbe9b19d4426af8c}{%
+           family={Meneghelli},
+           familyi={M\bibinitperiod},
+           given={Carlo},
+           giveni={C\bibinitperiod}}}%
+        {{hash=438546fbeae5e139a4b78ee590f1ea56}{%
+           family={Rastelli},
+           familyi={R\bibinitperiod},
+           given={Leonardo},
+           giveni={L\bibinitperiod}}}%
+      }
+      \strng{namehash}{329a513853907de52cd33077c9f4fd70}
+      \strng{fullhash}{329a513853907de52cd33077c9f4fd70}
+      \strng{fullhashraw}{329a513853907de52cd33077c9f4fd70}
+      \strng{bibnamehash}{329a513853907de52cd33077c9f4fd70}
+      \strng{authorbibnamehash}{329a513853907de52cd33077c9f4fd70}
+      \strng{authornamehash}{329a513853907de52cd33077c9f4fd70}
+      \strng{authorfullhash}{329a513853907de52cd33077c9f4fd70}
+      \strng{authorfullhashraw}{329a513853907de52cd33077c9f4fd70}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprintclass}{hep-th}
+      \field{eprinttype}{arXiv}
+      \field{journaltitle}{JHEP}
+      \field{title}{{VOAs labelled by complex reflection groups and 4d SCFTs}}
+      \field{volume}{05}
+      \field{year}{2019}
+      \field{pages}{155}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1007/JHEP05(2019)155
+      \endverb
+      \verb{eprint}
+      \verb 1810.03612
+      \endverb
+    \endentry
+    \entry{Thielemans:1991uw}{article}{}{}
+      \name{author}{1}{}{%
+        {{hash=607409908a0db084f6b97d9c767a768d}{%
+           family={Thielemans},
+           familyi={T\bibinitperiod},
+           given={K.},
+           giveni={K\bibinitperiod}}}%
+      }
+      \strng{namehash}{607409908a0db084f6b97d9c767a768d}
+      \strng{fullhash}{607409908a0db084f6b97d9c767a768d}
+      \strng{fullhashraw}{607409908a0db084f6b97d9c767a768d}
+      \strng{bibnamehash}{607409908a0db084f6b97d9c767a768d}
+      \strng{authorbibnamehash}{607409908a0db084f6b97d9c767a768d}
+      \strng{authornamehash}{607409908a0db084f6b97d9c767a768d}
+      \strng{authorfullhash}{607409908a0db084f6b97d9c767a768d}
+      \strng{authorfullhashraw}{607409908a0db084f6b97d9c767a768d}
+      \field{extraname}{1}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Int. J. Mod. Phys. C}
+      \field{title}{{A Mathematica package for computing operator product expansions}}
+      \field{volume}{2}
+      \field{year}{1991}
+      \field{pages}{787\bibrangedash 798}
+      \range{pages}{12}
+      \verb{doi}
+      \verb 10.1142/S0129183191001001
+      \endverb
+    \endentry
+    \entry{Thielemans:1994er}{thesis}{}{}
+      \name{author}{1}{}{%
+        {{hash=52dfe0bf461c4a6c06b65a22e5bfade0}{%
+           family={Thielemans},
+           familyi={T\bibinitperiod},
+           given={Kris},
+           giveni={K\bibinitperiod}}}%
+      }
+      \list{institution}{1}{%
+        {Leuven U.}%
+      }
+      \strng{namehash}{52dfe0bf461c4a6c06b65a22e5bfade0}
+      \strng{fullhash}{52dfe0bf461c4a6c06b65a22e5bfade0}
+      \strng{fullhashraw}{52dfe0bf461c4a6c06b65a22e5bfade0}
+      \strng{bibnamehash}{52dfe0bf461c4a6c06b65a22e5bfade0}
+      \strng{authorbibnamehash}{52dfe0bf461c4a6c06b65a22e5bfade0}
+      \strng{authornamehash}{52dfe0bf461c4a6c06b65a22e5bfade0}
+      \strng{authorfullhash}{52dfe0bf461c4a6c06b65a22e5bfade0}
+      \strng{authorfullhashraw}{52dfe0bf461c4a6c06b65a22e5bfade0}
+      \field{extraname}{2}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprinttype}{arXiv}
+      \field{title}{{An Algorithmic approach to operator product expansions, W algebras and W strings}}
+      \field{type}{phdthesis}
+      \field{year}{1994}
+      \verb{eprint}
+      \verb hep-th/9506159
+      \endverb
+    \endentry
+    \entry{Linshaw:2017tvv}{article}{}{}
+      \name{author}{1}{}{%
+        {{hash=0f1a0595f10e0d0844a212b776147f89}{%
+           family={Linshaw},
+           familyi={L\bibinitperiod},
+           given={Andrew\bibnamedelima R.},
+           giveni={A\bibinitperiod\bibinitdelim R\bibinitperiod}}}%
+      }
+      \strng{namehash}{0f1a0595f10e0d0844a212b776147f89}
+      \strng{fullhash}{0f1a0595f10e0d0844a212b776147f89}
+      \strng{fullhashraw}{0f1a0595f10e0d0844a212b776147f89}
+      \strng{bibnamehash}{0f1a0595f10e0d0844a212b776147f89}
+      \strng{authorbibnamehash}{0f1a0595f10e0d0844a212b776147f89}
+      \strng{authornamehash}{0f1a0595f10e0d0844a212b776147f89}
+      \strng{authorfullhash}{0f1a0595f10e0d0844a212b776147f89}
+      \strng{authorfullhashraw}{0f1a0595f10e0d0844a212b776147f89}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprintclass}{math.RT}
+      \field{eprinttype}{arXiv}
+      \field{journaltitle}{Compos. Math.}
+      \field{number}{1}
+      \field{title}{{Universal two-parameter $\mathcal{W}_{\infty}$-algebra and vertex algebras of type $\mathcal{W}(2,3,\dots, N)$}}
+      \field{volume}{157}
+      \field{year}{2021}
+      \field{pages}{12\bibrangedash 82}
+      \range{pages}{71}
+      \verb{doi}
+      \verb 10.1112/S0010437X20007514
+      \endverb
+      \verb{eprint}
+      \verb 1710.02275
+      \endverb
+    \endentry
+    \entry{Gaberdiel:2012ku}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=900e2c55d8e38355a955b3d5b170ea33}{%
+           family={Gaberdiel},
+           familyi={G\bibinitperiod},
+           given={Matthias\bibnamedelima R.},
+           giveni={M\bibinitperiod\bibinitdelim R\bibinitperiod}}}%
+        {{hash=500210bcc8bd4a2c179f5a7de502d25c}{%
+           family={Gopakumar},
+           familyi={G\bibinitperiod},
+           given={Rajesh},
+           giveni={R\bibinitperiod}}}%
+      }
+      \strng{namehash}{27396988431d3d73a07f3fe7d3cfef23}
+      \strng{fullhash}{27396988431d3d73a07f3fe7d3cfef23}
+      \strng{fullhashraw}{27396988431d3d73a07f3fe7d3cfef23}
+      \strng{bibnamehash}{27396988431d3d73a07f3fe7d3cfef23}
+      \strng{authorbibnamehash}{27396988431d3d73a07f3fe7d3cfef23}
+      \strng{authornamehash}{27396988431d3d73a07f3fe7d3cfef23}
+      \strng{authorfullhash}{27396988431d3d73a07f3fe7d3cfef23}
+      \strng{authorfullhashraw}{27396988431d3d73a07f3fe7d3cfef23}
+      \field{extraname}{1}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprintclass}{hep-th}
+      \field{eprinttype}{arXiv}
+      \field{journaltitle}{JHEP}
+      \field{title}{{Triality in Minimal Model Holography}}
+      \field{volume}{07}
+      \field{year}{2012}
+      \field{pages}{127}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1007/JHEP07(2012)127
+      \endverb
+      \verb{eprint}
+      \verb 1205.2472
+      \endverb
+    \endentry
+    \entry{Candu:2012ne}{article}{}{}
+      \name{author}{4}{}{%
+        {{hash=359a215fec29369808b6473e64a2ff80}{%
+           family={Candu},
+           familyi={C\bibinitperiod},
+           given={Constantin},
+           giveni={C\bibinitperiod}}}%
+        {{hash=900e2c55d8e38355a955b3d5b170ea33}{%
+           family={Gaberdiel},
+           familyi={G\bibinitperiod},
+           given={Matthias\bibnamedelima R.},
+           giveni={M\bibinitperiod\bibinitdelim R\bibinitperiod}}}%
+        {{hash=2a71e7142754f9e5e140344e262a78ca}{%
+           family={Kelm},
+           familyi={K\bibinitperiod},
+           given={Maximilian},
+           giveni={M\bibinitperiod}}}%
+        {{hash=963faafbaee424790c84a974365255f8}{%
+           family={Vollenweider},
+           familyi={V\bibinitperiod},
+           given={Carl},
+           giveni={C\bibinitperiod}}}%
+      }
+      \strng{namehash}{b2ba3840f6f7253f5bd6df385b45c8b7}
+      \strng{fullhash}{42b9254ae858620599145392707b620f}
+      \strng{fullhashraw}{42b9254ae858620599145392707b620f}
+      \strng{bibnamehash}{b2ba3840f6f7253f5bd6df385b45c8b7}
+      \strng{authorbibnamehash}{b2ba3840f6f7253f5bd6df385b45c8b7}
+      \strng{authornamehash}{b2ba3840f6f7253f5bd6df385b45c8b7}
+      \strng{authorfullhash}{42b9254ae858620599145392707b620f}
+      \strng{authorfullhashraw}{42b9254ae858620599145392707b620f}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprintclass}{hep-th}
+      \field{eprinttype}{arXiv}
+      \field{journaltitle}{JHEP}
+      \field{title}{{Even spin minimal model holography}}
+      \field{volume}{01}
+      \field{year}{2013}
+      \field{pages}{185}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1007/JHEP01(2013)185
+      \endverb
+      \verb{eprint}
+      \verb 1211.3113
+      \endverb
+    \endentry
+    \entry{Kanade:2018qut}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=ed71c04bab9a1ae6ea1d00c3932e260f}{%
+           family={Kanade},
+           familyi={K\bibinitperiod},
+           given={Shashank},
+           giveni={S\bibinitperiod}}}%
+        {{hash=0f1a0595f10e0d0844a212b776147f89}{%
+           family={Linshaw},
+           familyi={L\bibinitperiod},
+           given={Andrew\bibnamedelima R.},
+           giveni={A\bibinitperiod\bibinitdelim R\bibinitperiod}}}%
+      }
+      \strng{namehash}{b9e60bea1d5b7757725f1dbbdf9097ad}
+      \strng{fullhash}{b9e60bea1d5b7757725f1dbbdf9097ad}
+      \strng{fullhashraw}{b9e60bea1d5b7757725f1dbbdf9097ad}
+      \strng{bibnamehash}{b9e60bea1d5b7757725f1dbbdf9097ad}
+      \strng{authorbibnamehash}{b9e60bea1d5b7757725f1dbbdf9097ad}
+      \strng{authornamehash}{b9e60bea1d5b7757725f1dbbdf9097ad}
+      \strng{authorfullhash}{b9e60bea1d5b7757725f1dbbdf9097ad}
+      \strng{authorfullhashraw}{b9e60bea1d5b7757725f1dbbdf9097ad}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprintclass}{math.RT}
+      \field{eprinttype}{arXiv}
+      \field{journaltitle}{Adv. Math.}
+      \field{title}{{Universal two-parameter even spin $\mathcal{W}_{\infty}$-algebra}}
+      \field{volume}{355}
+      \field{year}{2019}
+      \field{pages}{106774}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1016/j.aim.2019.106774
+      \endverb
+      \verb{eprint}
+      \verb 1805.11031
+      \endverb
+    \endentry
+    \entry{Caron-Huot:2017vep}{article}{}{}
+      \name{author}{1}{}{%
+        {{hash=87ee327453bcc66aa1ab11bb4ac97f57}{%
+           family={Caron-Huot},
+           familyi={C\bibinithyphendelim H\bibinitperiod},
+           given={Simon},
+           giveni={S\bibinitperiod}}}%
+      }
+      \strng{namehash}{87ee327453bcc66aa1ab11bb4ac97f57}
+      \strng{fullhash}{87ee327453bcc66aa1ab11bb4ac97f57}
+      \strng{fullhashraw}{87ee327453bcc66aa1ab11bb4ac97f57}
+      \strng{bibnamehash}{87ee327453bcc66aa1ab11bb4ac97f57}
+      \strng{authorbibnamehash}{87ee327453bcc66aa1ab11bb4ac97f57}
+      \strng{authornamehash}{87ee327453bcc66aa1ab11bb4ac97f57}
+      \strng{authorfullhash}{87ee327453bcc66aa1ab11bb4ac97f57}
+      \strng{authorfullhashraw}{87ee327453bcc66aa1ab11bb4ac97f57}
+      \field{sortinit}{7}
+      \field{sortinithash}{108d0be1b1bee9773a1173443802c0a3}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprintclass}{hep-th}
+      \field{eprinttype}{arXiv}
+      \field{journaltitle}{JHEP}
+      \field{title}{{Analyticity in Spin in Conformal Theories}}
+      \field{volume}{09}
+      \field{year}{2017}
+      \field{pages}{078}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1007/JHEP09(2017)078
+      \endverb
+      \verb{eprint}
+      \verb 1703.00278
+      \endverb
+    \endentry
+    \entry{Heckman:2024erd}{article}{}{}
+      \name{author}{3}{}{%
+        {{hash=2d0bd7156bd877e5a360ac082c7e0507}{%
+           family={Heckman},
+           familyi={H\bibinitperiod},
+           given={Jonathan\bibnamedelima J.},
+           giveni={J\bibinitperiod\bibinitdelim J\bibinitperiod}}}%
+        {{hash=d57474452327fab90efa63168a989c88}{%
+           family={Sharon},
+           familyi={S\bibinitperiod},
+           given={Adar},
+           giveni={A\bibinitperiod}}}%
+        {{hash=f583131575b225e534e32c29bc75fb9c}{%
+           family={Watanabe},
+           familyi={W\bibinitperiod},
+           given={Masataka},
+           giveni={M\bibinitperiod}}}%
+      }
+      \strng{namehash}{1a7f6fc6db27ec37cbd557be9db3bd49}
+      \strng{fullhash}{1a7f6fc6db27ec37cbd557be9db3bd49}
+      \strng{fullhashraw}{1a7f6fc6db27ec37cbd557be9db3bd49}
+      \strng{bibnamehash}{1a7f6fc6db27ec37cbd557be9db3bd49}
+      \strng{authorbibnamehash}{1a7f6fc6db27ec37cbd557be9db3bd49}
+      \strng{authornamehash}{1a7f6fc6db27ec37cbd557be9db3bd49}
+      \strng{authorfullhash}{1a7f6fc6db27ec37cbd557be9db3bd49}
+      \strng{authorfullhashraw}{1a7f6fc6db27ec37cbd557be9db3bd49}
+      \field{sortinit}{7}
+      \field{sortinithash}{108d0be1b1bee9773a1173443802c0a3}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprintclass}{hep-th}
+      \field{eprinttype}{arXiv}
+      \field{journaltitle}{Phys. Rev. D}
+      \field{number}{4}
+      \field{title}{{6D large charge and 2D Virasoro blocks}}
+      \field{volume}{111}
+      \field{year}{2025}
+      \field{pages}{045002}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1103/PhysRevD.111.045002
+      \endverb
+      \verb{eprint}
+      \verb 2409.05944
+      \endverb
+    \endentry
+    \entry{Polchinski:1999ry}{article}{}{}
+      \name{author}{1}{}{%
+        {{hash=aede54e67e8b497c7bac1a17908bef51}{%
+           family={Polchinski},
+           familyi={P\bibinitperiod},
+           given={Joseph},
+           giveni={J\bibinitperiod}}}%
+      }
+      \strng{namehash}{aede54e67e8b497c7bac1a17908bef51}
+      \strng{fullhash}{aede54e67e8b497c7bac1a17908bef51}
+      \strng{fullhashraw}{aede54e67e8b497c7bac1a17908bef51}
+      \strng{bibnamehash}{aede54e67e8b497c7bac1a17908bef51}
+      \strng{authorbibnamehash}{aede54e67e8b497c7bac1a17908bef51}
+      \strng{authornamehash}{aede54e67e8b497c7bac1a17908bef51}
+      \strng{authorfullhash}{aede54e67e8b497c7bac1a17908bef51}
+      \strng{authorfullhashraw}{aede54e67e8b497c7bac1a17908bef51}
+      \field{sortinit}{9}
+      \field{sortinithash}{0a5ebc79d83c96b6579069544c73c7d4}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprinttype}{arXiv}
+      \field{month}{1}
+      \field{title}{{S matrices from AdS space-time}}
+      \field{year}{1999}
+      \verb{eprint}
+      \verb hep-th/9901076
+      \endverb
+    \endentry
+    \entry{Susskind:1998vk}{article}{}{}
+      \name{author}{1}{}{%
+        {{hash=57d5460feef651e0511cad25207f396b}{%
+           family={Susskind},
+           familyi={S\bibinitperiod},
+           given={Leonard},
+           giveni={L\bibinitperiod}}}%
+      }
+      \name{editor}{2}{}{%
+        {{hash=f2b12a7bbb4155b6d4de7d8bc3dd4008}{%
+           family={Burgess},
+           familyi={B\bibinitperiod},
+           given={C.\bibnamedelimi P.},
+           giveni={C\bibinitperiod\bibinitdelim P\bibinitperiod}}}%
+        {{hash=e9b5a686901f974e970aa5603429ac99}{%
+           family={Myers},
+           familyi={M\bibinitperiod},
+           given={Robert\bibnamedelima C.},
+           giveni={R\bibinitperiod\bibinitdelim C\bibinitperiod}}}%
+      }
+      \strng{namehash}{57d5460feef651e0511cad25207f396b}
+      \strng{fullhash}{57d5460feef651e0511cad25207f396b}
+      \strng{fullhashraw}{57d5460feef651e0511cad25207f396b}
+      \strng{bibnamehash}{57d5460feef651e0511cad25207f396b}
+      \strng{authorbibnamehash}{57d5460feef651e0511cad25207f396b}
+      \strng{authornamehash}{57d5460feef651e0511cad25207f396b}
+      \strng{authorfullhash}{57d5460feef651e0511cad25207f396b}
+      \strng{authorfullhashraw}{57d5460feef651e0511cad25207f396b}
+      \strng{editorbibnamehash}{d5fec882231181c147769b6fe6c5b875}
+      \strng{editornamehash}{d5fec882231181c147769b6fe6c5b875}
+      \strng{editorfullhash}{d5fec882231181c147769b6fe6c5b875}
+      \strng{editorfullhashraw}{d5fec882231181c147769b6fe6c5b875}
+      \field{sortinit}{9}
+      \field{sortinithash}{0a5ebc79d83c96b6579069544c73c7d4}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprinttype}{arXiv}
+      \field{journaltitle}{AIP Conf. Proc.}
+      \field{number}{1}
+      \field{title}{{Holography in the flat space limit}}
+      \field{volume}{493}
+      \field{year}{1999}
+      \field{pages}{98\bibrangedash 112}
+      \range{pages}{15}
+      \verb{doi}
+      \verb 10.1063/1.1301570
+      \endverb
+      \verb{eprint}
+      \verb hep-th/9901079
+      \endverb
+    \endentry
+    \entry{Giddings:1999jq}{article}{}{}
+      \name{author}{1}{}{%
+        {{hash=7156b6069c395955b6d5504d6786e282}{%
+           family={Giddings},
+           familyi={G\bibinitperiod},
+           given={Steven\bibnamedelima B.},
+           giveni={S\bibinitperiod\bibinitdelim B\bibinitperiod}}}%
+      }
+      \strng{namehash}{7156b6069c395955b6d5504d6786e282}
+      \strng{fullhash}{7156b6069c395955b6d5504d6786e282}
+      \strng{fullhashraw}{7156b6069c395955b6d5504d6786e282}
+      \strng{bibnamehash}{7156b6069c395955b6d5504d6786e282}
+      \strng{authorbibnamehash}{7156b6069c395955b6d5504d6786e282}
+      \strng{authornamehash}{7156b6069c395955b6d5504d6786e282}
+      \strng{authorfullhash}{7156b6069c395955b6d5504d6786e282}
+      \strng{authorfullhashraw}{7156b6069c395955b6d5504d6786e282}
+      \field{sortinit}{9}
+      \field{sortinithash}{0a5ebc79d83c96b6579069544c73c7d4}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprinttype}{arXiv}
+      \field{journaltitle}{Phys. Rev. D}
+      \field{title}{{Flat space scattering and bulk locality in the AdS / CFT correspondence}}
+      \field{volume}{61}
+      \field{year}{2000}
+      \field{pages}{106008}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1103/PhysRevD.61.106008
+      \endverb
+      \verb{eprint}
+      \verb hep-th/9907129
+      \endverb
+    \endentry
+    \entry{Penedones:2010ue}{article}{}{}
+      \name{author}{1}{}{%
+        {{hash=f774e9ff3984f1e7a593dfa41bca5e67}{%
+           family={Penedones},
+           familyi={P\bibinitperiod},
+           given={Joao},
+           giveni={J\bibinitperiod}}}%
+      }
+      \strng{namehash}{f774e9ff3984f1e7a593dfa41bca5e67}
+      \strng{fullhash}{f774e9ff3984f1e7a593dfa41bca5e67}
+      \strng{fullhashraw}{f774e9ff3984f1e7a593dfa41bca5e67}
+      \strng{bibnamehash}{f774e9ff3984f1e7a593dfa41bca5e67}
+      \strng{authorbibnamehash}{f774e9ff3984f1e7a593dfa41bca5e67}
+      \strng{authornamehash}{f774e9ff3984f1e7a593dfa41bca5e67}
+      \strng{authorfullhash}{f774e9ff3984f1e7a593dfa41bca5e67}
+      \strng{authorfullhashraw}{f774e9ff3984f1e7a593dfa41bca5e67}
+      \field{sortinit}{9}
+      \field{sortinithash}{0a5ebc79d83c96b6579069544c73c7d4}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprintclass}{hep-th}
+      \field{eprinttype}{arXiv}
+      \field{journaltitle}{JHEP}
+      \field{title}{{Writing CFT correlation functions as AdS scattering amplitudes}}
+      \field{volume}{03}
+      \field{year}{2011}
+      \field{pages}{025}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1007/JHEP03(2011)025
+      \endverb
+      \verb{eprint}
+      \verb 1011.1485
+      \endverb
+    \endentry
+    \entry{Fitzpatrick:2011jn}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=95f9949bdf62d90693ca0167351d2305}{%
+           family={Fitzpatrick},
+           familyi={F\bibinitperiod},
+           given={A.\bibnamedelimi Liam},
+           giveni={A\bibinitperiod\bibinitdelim L\bibinitperiod}}}%
+        {{hash=9e85370e215d552f72c95a2b63a37802}{%
+           family={Kaplan},
+           familyi={K\bibinitperiod},
+           given={Jared},
+           giveni={J\bibinitperiod}}}%
+      }
+      \strng{namehash}{9bf6178d6e7d754e90f0efaeafc22b2f}
+      \strng{fullhash}{9bf6178d6e7d754e90f0efaeafc22b2f}
+      \strng{fullhashraw}{9bf6178d6e7d754e90f0efaeafc22b2f}
+      \strng{bibnamehash}{9bf6178d6e7d754e90f0efaeafc22b2f}
+      \strng{authorbibnamehash}{9bf6178d6e7d754e90f0efaeafc22b2f}
+      \strng{authornamehash}{9bf6178d6e7d754e90f0efaeafc22b2f}
+      \strng{authorfullhash}{9bf6178d6e7d754e90f0efaeafc22b2f}
+      \strng{authorfullhashraw}{9bf6178d6e7d754e90f0efaeafc22b2f}
+      \field{extraname}{1}
+      \field{sortinit}{9}
+      \field{sortinithash}{0a5ebc79d83c96b6579069544c73c7d4}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprintclass}{hep-th}
+      \field{eprinttype}{arXiv}
+      \field{month}{4}
+      \field{title}{{Scattering States in AdS/CFT}}
+      \field{year}{2011}
+      \verb{eprint}
+      \verb 1104.2597
+      \endverb
+    \endentry
+    \entry{Fitzpatrick:2011hu}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=95f9949bdf62d90693ca0167351d2305}{%
+           family={Fitzpatrick},
+           familyi={F\bibinitperiod},
+           given={A.\bibnamedelimi Liam},
+           giveni={A\bibinitperiod\bibinitdelim L\bibinitperiod}}}%
+        {{hash=9e85370e215d552f72c95a2b63a37802}{%
+           family={Kaplan},
+           familyi={K\bibinitperiod},
+           given={Jared},
+           giveni={J\bibinitperiod}}}%
+      }
+      \strng{namehash}{9bf6178d6e7d754e90f0efaeafc22b2f}
+      \strng{fullhash}{9bf6178d6e7d754e90f0efaeafc22b2f}
+      \strng{fullhashraw}{9bf6178d6e7d754e90f0efaeafc22b2f}
+      \strng{bibnamehash}{9bf6178d6e7d754e90f0efaeafc22b2f}
+      \strng{authorbibnamehash}{9bf6178d6e7d754e90f0efaeafc22b2f}
+      \strng{authornamehash}{9bf6178d6e7d754e90f0efaeafc22b2f}
+      \strng{authorfullhash}{9bf6178d6e7d754e90f0efaeafc22b2f}
+      \strng{authorfullhashraw}{9bf6178d6e7d754e90f0efaeafc22b2f}
+      \field{extraname}{2}
+      \field{sortinit}{9}
+      \field{sortinithash}{0a5ebc79d83c96b6579069544c73c7d4}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprintclass}{hep-th}
+      \field{eprinttype}{arXiv}
+      \field{journaltitle}{JHEP}
+      \field{title}{{Analyticity and the Holographic S-Matrix}}
+      \field{volume}{10}
+      \field{year}{2012}
+      \field{pages}{127}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1007/JHEP10(2012)127
+      \endverb
+      \verb{eprint}
+      \verb 1111.6972
+      \endverb
+    \endentry
+    \entry{Chester:2018aca}{article}{}{}
+      \name{author}{3}{}{%
+        {{hash=906626cb604173f1eced48267f65282d}{%
+           family={Chester},
+           familyi={C\bibinitperiod},
+           given={Shai\bibnamedelima M.},
+           giveni={S\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+        {{hash=46a51798c7f62ae8f91f90d5f7913ed2}{%
+           family={Pufu},
+           familyi={P\bibinitperiod},
+           given={Silviu\bibnamedelima S.},
+           giveni={S\bibinitperiod\bibinitdelim S\bibinitperiod}}}%
+        {{hash=af5100e70bae33651be44cc2fd0e83b8}{%
+           family={Yin},
+           familyi={Y\bibinitperiod},
+           given={Xi},
+           giveni={X\bibinitperiod}}}%
+      }
+      \strng{namehash}{ec7eeb2b14c5591b77900bf44f471df0}
+      \strng{fullhash}{ec7eeb2b14c5591b77900bf44f471df0}
+      \strng{fullhashraw}{ec7eeb2b14c5591b77900bf44f471df0}
+      \strng{bibnamehash}{ec7eeb2b14c5591b77900bf44f471df0}
+      \strng{authorbibnamehash}{ec7eeb2b14c5591b77900bf44f471df0}
+      \strng{authornamehash}{ec7eeb2b14c5591b77900bf44f471df0}
+      \strng{authorfullhash}{ec7eeb2b14c5591b77900bf44f471df0}
+      \strng{authorfullhashraw}{ec7eeb2b14c5591b77900bf44f471df0}
+      \field{sortinit}{9}
+      \field{sortinithash}{0a5ebc79d83c96b6579069544c73c7d4}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprintclass}{hep-th}
+      \field{eprinttype}{arXiv}
+      \field{journaltitle}{JHEP}
+      \field{title}{{The M-Theory S-Matrix From ABJM: Beyond 11D Supergravity}}
+      \field{volume}{08}
+      \field{year}{2018}
+      \field{pages}{115}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1007/JHEP08(2018)115
+      \endverb
+      \verb{eprint}
+      \verb 1804.00949
+      \endverb
+    \endentry
+    \entry{Binder:2018yvd}{article}{}{}
+      \name{author}{3}{}{%
+        {{hash=94932568be47d73a0038381279e854f3}{%
+           family={Binder},
+           familyi={B\bibinitperiod},
+           given={Damon\bibnamedelima J.},
+           giveni={D\bibinitperiod\bibinitdelim J\bibinitperiod}}}%
+        {{hash=906626cb604173f1eced48267f65282d}{%
+           family={Chester},
+           familyi={C\bibinitperiod},
+           given={Shai\bibnamedelima M.},
+           giveni={S\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+        {{hash=46a51798c7f62ae8f91f90d5f7913ed2}{%
+           family={Pufu},
+           familyi={P\bibinitperiod},
+           given={Silviu\bibnamedelima S.},
+           giveni={S\bibinitperiod\bibinitdelim S\bibinitperiod}}}%
+      }
+      \strng{namehash}{823574bc3e987b07fde0f61e9f9131ba}
+      \strng{fullhash}{823574bc3e987b07fde0f61e9f9131ba}
+      \strng{fullhashraw}{823574bc3e987b07fde0f61e9f9131ba}
+      \strng{bibnamehash}{823574bc3e987b07fde0f61e9f9131ba}
+      \strng{authorbibnamehash}{823574bc3e987b07fde0f61e9f9131ba}
+      \strng{authornamehash}{823574bc3e987b07fde0f61e9f9131ba}
+      \strng{authorfullhash}{823574bc3e987b07fde0f61e9f9131ba}
+      \strng{authorfullhashraw}{823574bc3e987b07fde0f61e9f9131ba}
+      \field{extraname}{1}
+      \field{sortinit}{9}
+      \field{sortinithash}{0a5ebc79d83c96b6579069544c73c7d4}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprintclass}{hep-th}
+      \field{eprinttype}{arXiv}
+      \field{journaltitle}{JHEP}
+      \field{title}{{Absence of $D^4 R^4$ in M-Theory From ABJM}}
+      \field{volume}{04}
+      \field{year}{2020}
+      \field{pages}{052}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1007/JHEP04(2020)052
+      \endverb
+      \verb{eprint}
+      \verb 1808.10554
+      \endverb
+    \endentry
+    \entry{Binder:2019mpb}{article}{}{}
+      \name{author}{3}{}{%
+        {{hash=94932568be47d73a0038381279e854f3}{%
+           family={Binder},
+           familyi={B\bibinitperiod},
+           given={Damon\bibnamedelima J.},
+           giveni={D\bibinitperiod\bibinitdelim J\bibinitperiod}}}%
+        {{hash=906626cb604173f1eced48267f65282d}{%
+           family={Chester},
+           familyi={C\bibinitperiod},
+           given={Shai\bibnamedelima M.},
+           giveni={S\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+        {{hash=46a51798c7f62ae8f91f90d5f7913ed2}{%
+           family={Pufu},
+           familyi={P\bibinitperiod},
+           given={Silviu\bibnamedelima S.},
+           giveni={S\bibinitperiod\bibinitdelim S\bibinitperiod}}}%
+      }
+      \strng{namehash}{823574bc3e987b07fde0f61e9f9131ba}
+      \strng{fullhash}{823574bc3e987b07fde0f61e9f9131ba}
+      \strng{fullhashraw}{823574bc3e987b07fde0f61e9f9131ba}
+      \strng{bibnamehash}{823574bc3e987b07fde0f61e9f9131ba}
+      \strng{authorbibnamehash}{823574bc3e987b07fde0f61e9f9131ba}
+      \strng{authornamehash}{823574bc3e987b07fde0f61e9f9131ba}
+      \strng{authorfullhash}{823574bc3e987b07fde0f61e9f9131ba}
+      \strng{authorfullhashraw}{823574bc3e987b07fde0f61e9f9131ba}
+      \field{extraname}{2}
+      \field{sortinit}{9}
+      \field{sortinithash}{0a5ebc79d83c96b6579069544c73c7d4}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprintclass}{hep-th}
+      \field{eprinttype}{arXiv}
+      \field{journaltitle}{JHEP}
+      \field{title}{{AdS$_{4}$/CFT$_{3}$ from weak to strong string coupling}}
+      \field{volume}{01}
+      \field{year}{2020}
+      \field{pages}{034}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1007/JHEP01(2020)034
+      \endverb
+      \verb{eprint}
+      \verb 1906.07195
+      \endverb
+    \endentry
+    \entry{Alday:2021ymb}{article}{}{}
+      \name{author}{3}{}{%
+        {{hash=2fb1c63534938fed546b13d9b6392fed}{%
+           family={Alday},
+           familyi={A\bibinitperiod},
+           given={Luis\bibnamedelima F.},
+           giveni={L\bibinitperiod\bibinitdelim F\bibinitperiod}}}%
+        {{hash=906626cb604173f1eced48267f65282d}{%
+           family={Chester},
+           familyi={C\bibinitperiod},
+           given={Shai\bibnamedelima M.},
+           giveni={S\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+        {{hash=521766181aa65859b9668f3c7b75fbfc}{%
+           family={Raj},
+           familyi={R\bibinitperiod},
+           given={Himanshu},
+           giveni={H\bibinitperiod}}}%
+      }
+      \strng{namehash}{441189aa5405c4d9d90c67f215e4cd4a}
+      \strng{fullhash}{441189aa5405c4d9d90c67f215e4cd4a}
+      \strng{fullhashraw}{441189aa5405c4d9d90c67f215e4cd4a}
+      \strng{bibnamehash}{441189aa5405c4d9d90c67f215e4cd4a}
+      \strng{authorbibnamehash}{441189aa5405c4d9d90c67f215e4cd4a}
+      \strng{authornamehash}{441189aa5405c4d9d90c67f215e4cd4a}
+      \strng{authorfullhash}{441189aa5405c4d9d90c67f215e4cd4a}
+      \strng{authorfullhashraw}{441189aa5405c4d9d90c67f215e4cd4a}
+      \field{extraname}{2}
+      \field{sortinit}{9}
+      \field{sortinithash}{0a5ebc79d83c96b6579069544c73c7d4}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprintclass}{hep-th}
+      \field{eprinttype}{arXiv}
+      \field{journaltitle}{JHEP}
+      \field{title}{{ABJM at strong coupling from M-theory, localization, and Lorentzian inversion}}
+      \field{volume}{02}
+      \field{year}{2022}
+      \field{pages}{005}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1007/JHEP02(2022)005
+      \endverb
+      \verb{eprint}
+      \verb 2107.10274
+      \endverb
+    \endentry
+    \entry{Alday:2022rly}{article}{}{}
+      \name{author}{3}{}{%
+        {{hash=2fb1c63534938fed546b13d9b6392fed}{%
+           family={Alday},
+           familyi={A\bibinitperiod},
+           given={Luis\bibnamedelima F.},
+           giveni={L\bibinitperiod\bibinitdelim F\bibinitperiod}}}%
+        {{hash=906626cb604173f1eced48267f65282d}{%
+           family={Chester},
+           familyi={C\bibinitperiod},
+           given={Shai\bibnamedelima M.},
+           giveni={S\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+        {{hash=521766181aa65859b9668f3c7b75fbfc}{%
+           family={Raj},
+           familyi={R\bibinitperiod},
+           given={Himanshu},
+           giveni={H\bibinitperiod}}}%
+      }
+      \strng{namehash}{441189aa5405c4d9d90c67f215e4cd4a}
+      \strng{fullhash}{441189aa5405c4d9d90c67f215e4cd4a}
+      \strng{fullhashraw}{441189aa5405c4d9d90c67f215e4cd4a}
+      \strng{bibnamehash}{441189aa5405c4d9d90c67f215e4cd4a}
+      \strng{authorbibnamehash}{441189aa5405c4d9d90c67f215e4cd4a}
+      \strng{authornamehash}{441189aa5405c4d9d90c67f215e4cd4a}
+      \strng{authorfullhash}{441189aa5405c4d9d90c67f215e4cd4a}
+      \strng{authorfullhashraw}{441189aa5405c4d9d90c67f215e4cd4a}
+      \field{extraname}{3}
+      \field{sortinit}{9}
+      \field{sortinithash}{0a5ebc79d83c96b6579069544c73c7d4}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprintclass}{hep-th}
+      \field{eprinttype}{arXiv}
+      \field{journaltitle}{JHEP}
+      \field{title}{{M-theory on AdS$_{4}$\texttimes{} S$^{7}$ at 1-loop and beyond}}
+      \field{volume}{11}
+      \field{year}{2022}
+      \field{pages}{091}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1007/JHEP11(2022)091
+      \endverb
+      \verb{eprint}
+      \verb 2207.11138
+      \endverb
+    \endentry
+    \entry{Chester:2023qwo}{article}{}{}
+      \name{author}{4}{}{%
+        {{hash=906626cb604173f1eced48267f65282d}{%
+           family={Chester},
+           familyi={C\bibinitperiod},
+           given={Shai\bibnamedelima M.},
+           giveni={S\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+        {{hash=46a51798c7f62ae8f91f90d5f7913ed2}{%
+           family={Pufu},
+           familyi={P\bibinitperiod},
+           given={Silviu\bibnamedelima S.},
+           giveni={S\bibinitperiod\bibinitdelim S\bibinitperiod}}}%
+        {{hash=386704fd3e20412d4cf404892e55a1e1}{%
+           family={Wang},
+           familyi={W\bibinitperiod},
+           given={Yifan},
+           giveni={Y\bibinitperiod}}}%
+        {{hash=af5100e70bae33651be44cc2fd0e83b8}{%
+           family={Yin},
+           familyi={Y\bibinitperiod},
+           given={Xi},
+           giveni={X\bibinitperiod}}}%
+      }
+      \strng{namehash}{898cb3fca8dcf6b516401f6d70a119be}
+      \strng{fullhash}{a5ba35e2c76ce4fbf504138ef9a34536}
+      \strng{fullhashraw}{a5ba35e2c76ce4fbf504138ef9a34536}
+      \strng{bibnamehash}{898cb3fca8dcf6b516401f6d70a119be}
+      \strng{authorbibnamehash}{898cb3fca8dcf6b516401f6d70a119be}
+      \strng{authornamehash}{898cb3fca8dcf6b516401f6d70a119be}
+      \strng{authorfullhash}{a5ba35e2c76ce4fbf504138ef9a34536}
+      \strng{authorfullhashraw}{a5ba35e2c76ce4fbf504138ef9a34536}
+      \field{extraname}{2}
+      \field{sortinit}{9}
+      \field{sortinithash}{0a5ebc79d83c96b6579069544c73c7d4}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprintclass}{hep-th}
+      \field{eprinttype}{arXiv}
+      \field{journaltitle}{JHEP}
+      \field{title}{{Bootstrapping M-theory orbifolds}}
+      \field{volume}{06}
+      \field{year}{2024}
+      \field{pages}{001}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1007/JHEP06(2024)001
+      \endverb
+      \verb{eprint}
+      \verb 2312.13112
+      \endverb
+    \endentry
+    \entry{Chester:2024bij}{article}{}{}
+      \name{author}{3}{}{%
+        {{hash=906626cb604173f1eced48267f65282d}{%
+           family={Chester},
+           familyi={C\bibinitperiod},
+           given={Shai\bibnamedelima M.},
+           giveni={S\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+        {{hash=842d5bd743e584bf567e840cd414a089}{%
+           family={Dempsey},
+           familyi={D\bibinitperiod},
+           given={Ross},
+           giveni={R\bibinitperiod}}}%
+        {{hash=46a51798c7f62ae8f91f90d5f7913ed2}{%
+           family={Pufu},
+           familyi={P\bibinitperiod},
+           given={Silviu\bibnamedelima S.},
+           giveni={S\bibinitperiod\bibinitdelim S\bibinitperiod}}}%
+      }
+      \strng{namehash}{6012ac069f00e911374c468a9a0b2d4f}
+      \strng{fullhash}{6012ac069f00e911374c468a9a0b2d4f}
+      \strng{fullhashraw}{6012ac069f00e911374c468a9a0b2d4f}
+      \strng{bibnamehash}{6012ac069f00e911374c468a9a0b2d4f}
+      \strng{authorbibnamehash}{6012ac069f00e911374c468a9a0b2d4f}
+      \strng{authornamehash}{6012ac069f00e911374c468a9a0b2d4f}
+      \strng{authorfullhash}{6012ac069f00e911374c468a9a0b2d4f}
+      \strng{authorfullhashraw}{6012ac069f00e911374c468a9a0b2d4f}
+      \field{sortinit}{9}
+      \field{sortinithash}{0a5ebc79d83c96b6579069544c73c7d4}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprintclass}{hep-th}
+      \field{eprinttype}{arXiv}
+      \field{month}{12}
+      \field{title}{{Higher-derivative corrections in M-theory from precision numerical bootstrap}}
+      \field{year}{2024}
+      \verb{eprint}
+      \verb 2412.14094
+      \endverb
+    \endentry
+    \entry{Alday:2020lbp}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=2fb1c63534938fed546b13d9b6392fed}{%
+           family={Alday},
+           familyi={A\bibinitperiod},
+           given={Luis\bibnamedelima F.},
+           giveni={L\bibinitperiod\bibinitdelim F\bibinitperiod}}}%
+        {{hash=7639571dd82e027f8ccfd6a59a34be9a}{%
+           family={Zhou},
+           familyi={Z\bibinitperiod},
+           given={Xinan},
+           giveni={X\bibinitperiod}}}%
+      }
+      \strng{namehash}{aacc3b5e29756892ee31d31792fb65d3}
+      \strng{fullhash}{aacc3b5e29756892ee31d31792fb65d3}
+      \strng{fullhashraw}{aacc3b5e29756892ee31d31792fb65d3}
+      \strng{bibnamehash}{aacc3b5e29756892ee31d31792fb65d3}
+      \strng{authorbibnamehash}{aacc3b5e29756892ee31d31792fb65d3}
+      \strng{authornamehash}{aacc3b5e29756892ee31d31792fb65d3}
+      \strng{authorfullhash}{aacc3b5e29756892ee31d31792fb65d3}
+      \strng{authorfullhashraw}{aacc3b5e29756892ee31d31792fb65d3}
+      \field{extraname}{2}
+      \field{sortinit}{9}
+      \field{sortinithash}{0a5ebc79d83c96b6579069544c73c7d4}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprintclass}{hep-th}
+      \field{eprinttype}{arXiv}
+      \field{journaltitle}{Phys. Rev. Lett.}
+      \field{number}{13}
+      \field{title}{{All Tree-Level Correlators for M-theory on $AdS_7 \times S^4$}}
+      \field{volume}{125}
+      \field{year}{2020}
+      \field{pages}{131604}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1103/PhysRevLett.125.131604
+      \endverb
+      \verb{eprint}
+      \verb 2006.06653
+      \endverb
+    \endentry
+    \entry{Aharony:2008ug}{article}{}{}
+      \name{author}{4}{}{%
+        {{hash=3a1047cebfc75be3b1b0e7598accac07}{%
+           family={Aharony},
+           familyi={A\bibinitperiod},
+           given={Ofer},
+           giveni={O\bibinitperiod}}}%
+        {{hash=80c48c1a16af44ac8bdc19a7fe40456d}{%
+           family={Bergman},
+           familyi={B\bibinitperiod},
+           given={Oren},
+           giveni={O\bibinitperiod}}}%
+        {{hash=e2d775444ea7d52c7d097207aae01102}{%
+           family={Jafferis},
+           familyi={J\bibinitperiod},
+           given={Daniel\bibnamedelima Louis},
+           giveni={D\bibinitperiod\bibinitdelim L\bibinitperiod}}}%
+        {{hash=d611177a3d8f74b52d7eb08ae1e6e54e}{%
+           family={Maldacena},
+           familyi={M\bibinitperiod},
+           given={Juan},
+           giveni={J\bibinitperiod}}}%
+      }
+      \strng{namehash}{b2fce1935f5598e3f9336827ed2512cc}
+      \strng{fullhash}{ca2276cc341e089e32db060282dd2ed2}
+      \strng{fullhashraw}{ca2276cc341e089e32db060282dd2ed2}
+      \strng{bibnamehash}{b2fce1935f5598e3f9336827ed2512cc}
+      \strng{authorbibnamehash}{b2fce1935f5598e3f9336827ed2512cc}
+      \strng{authornamehash}{b2fce1935f5598e3f9336827ed2512cc}
+      \strng{authorfullhash}{ca2276cc341e089e32db060282dd2ed2}
+      \strng{authorfullhashraw}{ca2276cc341e089e32db060282dd2ed2}
+      \field{sortinit}{9}
+      \field{sortinithash}{0a5ebc79d83c96b6579069544c73c7d4}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprintclass}{hep-th}
+      \field{eprinttype}{arXiv}
+      \field{journaltitle}{JHEP}
+      \field{title}{{N=6 superconformal Chern-Simons-matter theories, M2-branes and their gravity duals}}
+      \field{volume}{10}
+      \field{year}{2008}
+      \field{pages}{091}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1088/1126-6708/2008/10/091
+      \endverb
+      \verb{eprint}
+      \verb 0806.1218
+      \endverb
+    \endentry
+    \entry{Intriligator:2000eq}{article}{}{}
+      \name{author}{1}{}{%
+        {{hash=e81388607c4df3ec85e9f8c50457a2df}{%
+           family={Intriligator},
+           familyi={I\bibinitperiod},
+           given={Kenneth\bibnamedelima A.},
+           giveni={K\bibinitperiod\bibinitdelim A\bibinitperiod}}}%
+      }
+      \strng{namehash}{e81388607c4df3ec85e9f8c50457a2df}
+      \strng{fullhash}{e81388607c4df3ec85e9f8c50457a2df}
+      \strng{fullhashraw}{e81388607c4df3ec85e9f8c50457a2df}
+      \strng{bibnamehash}{e81388607c4df3ec85e9f8c50457a2df}
+      \strng{authorbibnamehash}{e81388607c4df3ec85e9f8c50457a2df}
+      \strng{authornamehash}{e81388607c4df3ec85e9f8c50457a2df}
+      \strng{authorfullhash}{e81388607c4df3ec85e9f8c50457a2df}
+      \strng{authorfullhashraw}{e81388607c4df3ec85e9f8c50457a2df}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprinttype}{arXiv}
+      \field{journaltitle}{Nucl. Phys. B}
+      \field{title}{{Anomaly matching and a Hopf-Wess-Zumino term in 6d, N=(2,0) field theories}}
+      \field{volume}{581}
+      \field{year}{2000}
+      \field{pages}{257\bibrangedash 273}
+      \range{pages}{17}
+      \verb{doi}
+      \verb 10.1016/S0550-3213(00)00148-6
+      \endverb
+      \verb{eprint}
+      \verb hep-th/0001205
+      \endverb
+    \endentry
+    \entry{Tseytlin:2000sf}{article}{}{}
+      \name{author}{1}{}{%
+        {{hash=fe340771cd1b957ad87cc1346387c3c0}{%
+           family={Tseytlin},
+           familyi={T\bibinitperiod},
+           given={Arkady\bibnamedelima A.},
+           giveni={A\bibinitperiod\bibinitdelim A\bibinitperiod}}}%
+      }
+      \strng{namehash}{fe340771cd1b957ad87cc1346387c3c0}
+      \strng{fullhash}{fe340771cd1b957ad87cc1346387c3c0}
+      \strng{fullhashraw}{fe340771cd1b957ad87cc1346387c3c0}
+      \strng{bibnamehash}{fe340771cd1b957ad87cc1346387c3c0}
+      \strng{authorbibnamehash}{fe340771cd1b957ad87cc1346387c3c0}
+      \strng{authornamehash}{fe340771cd1b957ad87cc1346387c3c0}
+      \strng{authorfullhash}{fe340771cd1b957ad87cc1346387c3c0}
+      \strng{authorfullhashraw}{fe340771cd1b957ad87cc1346387c3c0}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprinttype}{arXiv}
+      \field{journaltitle}{Nucl. Phys. B}
+      \field{title}{{R**4 terms in 11 dimensions and conformal anomaly of (2,0) theory}}
+      \field{volume}{584}
+      \field{year}{2000}
+      \field{pages}{233\bibrangedash 250}
+      \range{pages}{18}
+      \verb{doi}
+      \verb 10.1016/S0550-3213(00)00380-1
+      \endverb
+      \verb{eprint}
+      \verb hep-th/0005072
+      \endverb
+    \endentry
+    \entry{Beccaria:2014qea}{article}{}{}
+      \name{author}{3}{}{%
+        {{hash=268c13c6480328f6c7ea1b368bbca063}{%
+           family={Beccaria},
+           familyi={B\bibinitperiod},
+           given={Matteo},
+           giveni={M\bibinitperiod}}}%
+        {{hash=a55e23b68a3a978856745d0ef44e8639}{%
+           family={Macorini},
+           familyi={M\bibinitperiod},
+           given={Guido},
+           giveni={G\bibinitperiod}}}%
+        {{hash=fe340771cd1b957ad87cc1346387c3c0}{%
+           family={Tseytlin},
+           familyi={T\bibinitperiod},
+           given={Arkady\bibnamedelima A.},
+           giveni={A\bibinitperiod\bibinitdelim A\bibinitperiod}}}%
+      }
+      \strng{namehash}{10ef87bc16459eee952d034d8390eb52}
+      \strng{fullhash}{10ef87bc16459eee952d034d8390eb52}
+      \strng{fullhashraw}{10ef87bc16459eee952d034d8390eb52}
+      \strng{bibnamehash}{10ef87bc16459eee952d034d8390eb52}
+      \strng{authorbibnamehash}{10ef87bc16459eee952d034d8390eb52}
+      \strng{authornamehash}{10ef87bc16459eee952d034d8390eb52}
+      \strng{authorfullhash}{10ef87bc16459eee952d034d8390eb52}
+      \strng{authorfullhashraw}{10ef87bc16459eee952d034d8390eb52}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprintclass}{hep-th}
+      \field{eprinttype}{arXiv}
+      \field{journaltitle}{Nucl. Phys. B}
+      \field{title}{{Supergravity one-loop corrections on AdS$_7$ and AdS$_3$, higher spins and AdS/CFT}}
+      \field{volume}{892}
+      \field{year}{2015}
+      \field{pages}{211\bibrangedash 238}
+      \range{pages}{28}
+      \verb{doi}
+      \verb 10.1016/j.nuclphysb.2015.01.014
+      \endverb
+      \verb{eprint}
+      \verb 1412.0489
+      \endverb
+    \endentry
+    \entry{Mansfield:2003bg}{article}{}{}
+      \name{author}{3}{}{%
+        {{hash=73f3ecb6cf9cc42bf26e9fafa44b520b}{%
+           family={Mansfield},
+           familyi={M\bibinitperiod},
+           given={Paul},
+           giveni={P\bibinitperiod}}}%
+        {{hash=b3272269c1fd94d8cb803e81bd91396c}{%
+           family={Nolland},
+           familyi={N\bibinitperiod},
+           given={David},
+           giveni={D\bibinitperiod}}}%
+        {{hash=5d77575916f9cde56f252615a3fe059b}{%
+           family={Ueno},
+           familyi={U\bibinitperiod},
+           given={Tatsuya},
+           giveni={T\bibinitperiod}}}%
+      }
+      \strng{namehash}{fde8d1cbccadbd249057c3cc7f826538}
+      \strng{fullhash}{fde8d1cbccadbd249057c3cc7f826538}
+      \strng{fullhashraw}{fde8d1cbccadbd249057c3cc7f826538}
+      \strng{bibnamehash}{fde8d1cbccadbd249057c3cc7f826538}
+      \strng{authorbibnamehash}{fde8d1cbccadbd249057c3cc7f826538}
+      \strng{authornamehash}{fde8d1cbccadbd249057c3cc7f826538}
+      \strng{authorfullhash}{fde8d1cbccadbd249057c3cc7f826538}
+      \strng{authorfullhashraw}{fde8d1cbccadbd249057c3cc7f826538}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprinttype}{arXiv}
+      \field{journaltitle}{Phys. Lett. B}
+      \field{title}{{Order 1 / N**3 corrections to the conformal anomaly of the (2,0) theory in six-dimensions}}
+      \field{volume}{566}
+      \field{year}{2003}
+      \field{pages}{157\bibrangedash 163}
+      \range{pages}{7}
+      \verb{doi}
+      \verb 10.1016/S0370-2693(03)00777-9
+      \endverb
+      \verb{eprint}
+      \verb hep-th/0305015
+      \endverb
+    \endentry
+    \entry{Bastianelli:1999en}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=2f083c04e2804f8c7c7fe74cdb6e8b5c}{%
+           family={Bastianelli},
+           familyi={B\bibinitperiod},
+           given={Fiorenzo},
+           giveni={F\bibinitperiod}}}%
+        {{hash=01aa2753aeab533a9ccd4fd1222aa82e}{%
+           family={Zucchini},
+           familyi={Z\bibinitperiod},
+           given={Roberto},
+           giveni={R\bibinitperiod}}}%
+      }
+      \strng{namehash}{f534295af1479682ddf69e2a81848928}
+      \strng{fullhash}{f534295af1479682ddf69e2a81848928}
+      \strng{fullhashraw}{f534295af1479682ddf69e2a81848928}
+      \strng{bibnamehash}{f534295af1479682ddf69e2a81848928}
+      \strng{authorbibnamehash}{f534295af1479682ddf69e2a81848928}
+      \strng{authornamehash}{f534295af1479682ddf69e2a81848928}
+      \strng{authorfullhash}{f534295af1479682ddf69e2a81848928}
+      \strng{authorfullhashraw}{f534295af1479682ddf69e2a81848928}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprinttype}{arXiv}
+      \field{journaltitle}{Phys. Lett. B}
+      \field{title}{{Three point functions of chiral primary operators in d = 3, N=8 and d = 6, N=(2,0) SCFT at large N}}
+      \field{volume}{467}
+      \field{year}{1999}
+      \field{pages}{61\bibrangedash 66}
+      \range{pages}{6}
+      \verb{doi}
+      \verb 10.1016/S0370-2693(99)01179-X
+      \endverb
+      \verb{eprint}
+      \verb hep-th/9907047
+      \endverb
+    \endentry
+    \entry{Corrado:1999pi}{article}{}{}
+      \name{author}{3}{}{%
+        {{hash=13eb95956e9f9d487c746fad7bb944dd}{%
+           family={Corrado},
+           familyi={C\bibinitperiod},
+           given={Richard},
+           giveni={R\bibinitperiod}}}%
+        {{hash=0f1f9b291291fd29ae74663e9b9fe1ef}{%
+           family={Florea},
+           familyi={F\bibinitperiod},
+           given={Bogdan},
+           giveni={B\bibinitperiod}}}%
+        {{hash=81911b2f6ad64bd806fc69fcd7dc9d06}{%
+           family={McNees},
+           familyi={M\bibinitperiod},
+           given={Robert},
+           giveni={R\bibinitperiod}}}%
+      }
+      \strng{namehash}{1c240930c77dd37b8427eac5d534342a}
+      \strng{fullhash}{1c240930c77dd37b8427eac5d534342a}
+      \strng{fullhashraw}{1c240930c77dd37b8427eac5d534342a}
+      \strng{bibnamehash}{1c240930c77dd37b8427eac5d534342a}
+      \strng{authorbibnamehash}{1c240930c77dd37b8427eac5d534342a}
+      \strng{authornamehash}{1c240930c77dd37b8427eac5d534342a}
+      \strng{authorfullhash}{1c240930c77dd37b8427eac5d534342a}
+      \strng{authorfullhashraw}{1c240930c77dd37b8427eac5d534342a}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprinttype}{arXiv}
+      \field{journaltitle}{Phys. Rev. D}
+      \field{title}{{Correlation functions of operators and Wilson surfaces in the d = 6, (0,2) theory in the large N limit}}
+      \field{volume}{60}
+      \field{year}{1999}
+      \field{pages}{085011}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1103/PhysRevD.60.085011
+      \endverb
+      \verb{eprint}
+      \verb hep-th/9902153
+      \endverb
+    \endentry
+    \entry{Campoleoni:2011hg}{article}{}{}
+      \name{author}{3}{}{%
+        {{hash=597c732b51e7d8d1de59c41f1dd89204}{%
+           family={Campoleoni},
+           familyi={C\bibinitperiod},
+           given={Andrea},
+           giveni={A\bibinitperiod}}}%
+        {{hash=561a45e150d0cd247a01cd2b9f86eda4}{%
+           family={Fredenhagen},
+           familyi={F\bibinitperiod},
+           given={Stefan},
+           giveni={S\bibinitperiod}}}%
+        {{hash=8359589e9631ed503fc038c4c896c11c}{%
+           family={Pfenninger},
+           familyi={P\bibinitperiod},
+           given={Stefan},
+           giveni={S\bibinitperiod}}}%
+      }
+      \strng{namehash}{5a2979b4d1469f8f6b04d507e11ea8ab}
+      \strng{fullhash}{5a2979b4d1469f8f6b04d507e11ea8ab}
+      \strng{fullhashraw}{5a2979b4d1469f8f6b04d507e11ea8ab}
+      \strng{bibnamehash}{5a2979b4d1469f8f6b04d507e11ea8ab}
+      \strng{authorbibnamehash}{5a2979b4d1469f8f6b04d507e11ea8ab}
+      \strng{authornamehash}{5a2979b4d1469f8f6b04d507e11ea8ab}
+      \strng{authorfullhash}{5a2979b4d1469f8f6b04d507e11ea8ab}
+      \strng{authorfullhashraw}{5a2979b4d1469f8f6b04d507e11ea8ab}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprintclass}{hep-th}
+      \field{eprinttype}{arXiv}
+      \field{journaltitle}{JHEP}
+      \field{title}{{Asymptotic W-symmetries in three-dimensional higher-spin gauge theories}}
+      \field{volume}{09}
+      \field{year}{2011}
+      \field{pages}{113}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1007/JHEP09(2011)113
+      \endverb
+      \verb{eprint}
+      \verb 1107.0290
+      \endverb
+    \endentry
+    \entry{Heslop:2017sco}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=98d65183fbb0f88680d3ecd1c88f3566}{%
+           family={Heslop},
+           familyi={H\bibinitperiod},
+           given={Paul},
+           giveni={P\bibinitperiod}}}%
+        {{hash=e87ed4c4a41b031d6e1b0c797270fe4c}{%
+           family={Lipstein},
+           familyi={L\bibinitperiod},
+           given={Arthur\bibnamedelima E.},
+           giveni={A\bibinitperiod\bibinitdelim E\bibinitperiod}}}%
+      }
+      \strng{namehash}{274991b7fdda3016480e7a7a8cd8edd4}
+      \strng{fullhash}{274991b7fdda3016480e7a7a8cd8edd4}
+      \strng{fullhashraw}{274991b7fdda3016480e7a7a8cd8edd4}
+      \strng{bibnamehash}{274991b7fdda3016480e7a7a8cd8edd4}
+      \strng{authorbibnamehash}{274991b7fdda3016480e7a7a8cd8edd4}
+      \strng{authornamehash}{274991b7fdda3016480e7a7a8cd8edd4}
+      \strng{authorfullhash}{274991b7fdda3016480e7a7a8cd8edd4}
+      \strng{authorfullhashraw}{274991b7fdda3016480e7a7a8cd8edd4}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprintclass}{hep-th}
+      \field{eprinttype}{arXiv}
+      \field{journaltitle}{JHEP}
+      \field{title}{{M-theory Beyond The Supergravity Approximation}}
+      \field{volume}{02}
+      \field{year}{2018}
+      \field{pages}{004}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1007/JHEP02(2018)004
+      \endverb
+      \verb{eprint}
+      \verb 1712.08570
+      \endverb
+    \endentry
+    \entry{Abl:2019jhh}{article}{}{}
+      \name{author}{3}{}{%
+        {{hash=960542752d03b1d645cf7c21bd4ed5ee}{%
+           family={Abl},
+           familyi={A\bibinitperiod},
+           given={Theresa},
+           giveni={T\bibinitperiod}}}%
+        {{hash=98d65183fbb0f88680d3ecd1c88f3566}{%
+           family={Heslop},
+           familyi={H\bibinitperiod},
+           given={Paul},
+           giveni={P\bibinitperiod}}}%
+        {{hash=e87ed4c4a41b031d6e1b0c797270fe4c}{%
+           family={Lipstein},
+           familyi={L\bibinitperiod},
+           given={Arthur\bibnamedelima E.},
+           giveni={A\bibinitperiod\bibinitdelim E\bibinitperiod}}}%
+      }
+      \strng{namehash}{fbc120bd3e4332745e2e43653b9d5eaa}
+      \strng{fullhash}{fbc120bd3e4332745e2e43653b9d5eaa}
+      \strng{fullhashraw}{fbc120bd3e4332745e2e43653b9d5eaa}
+      \strng{bibnamehash}{fbc120bd3e4332745e2e43653b9d5eaa}
+      \strng{authorbibnamehash}{fbc120bd3e4332745e2e43653b9d5eaa}
+      \strng{authornamehash}{fbc120bd3e4332745e2e43653b9d5eaa}
+      \strng{authorfullhash}{fbc120bd3e4332745e2e43653b9d5eaa}
+      \strng{authorfullhashraw}{fbc120bd3e4332745e2e43653b9d5eaa}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprintclass}{hep-th}
+      \field{eprinttype}{arXiv}
+      \field{journaltitle}{JHEP}
+      \field{title}{{Recursion relations for anomalous dimensions in the 6d $(2, 0)$ theory}}
+      \field{volume}{04}
+      \field{year}{2019}
+      \field{pages}{038}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1007/JHEP04(2019)038
+      \endverb
+      \verb{eprint}
+      \verb 1902.00463
+      \endverb
+    \endentry
+    \entry{Heemskerk:2009pn}{article}{}{}
+      \name{author}{4}{}{%
+        {{hash=2d39958f7e2a9f99869361089fb52795}{%
+           family={Heemskerk},
+           familyi={H\bibinitperiod},
+           given={Idse},
+           giveni={I\bibinitperiod}}}%
+        {{hash=f774e9ff3984f1e7a593dfa41bca5e67}{%
+           family={Penedones},
+           familyi={P\bibinitperiod},
+           given={Joao},
+           giveni={J\bibinitperiod}}}%
+        {{hash=aede54e67e8b497c7bac1a17908bef51}{%
+           family={Polchinski},
+           familyi={P\bibinitperiod},
+           given={Joseph},
+           giveni={J\bibinitperiod}}}%
+        {{hash=42d8c10aeeec66018a828c8fc27d460e}{%
+           family={Sully},
+           familyi={S\bibinitperiod},
+           given={James},
+           giveni={J\bibinitperiod}}}%
+      }
+      \strng{namehash}{868878508cb1dffcce246571927e0285}
+      \strng{fullhash}{a0cb53b0e2a8c0f43cacf405e70fbc7e}
+      \strng{fullhashraw}{a0cb53b0e2a8c0f43cacf405e70fbc7e}
+      \strng{bibnamehash}{868878508cb1dffcce246571927e0285}
+      \strng{authorbibnamehash}{868878508cb1dffcce246571927e0285}
+      \strng{authornamehash}{868878508cb1dffcce246571927e0285}
+      \strng{authorfullhash}{a0cb53b0e2a8c0f43cacf405e70fbc7e}
+      \strng{authorfullhashraw}{a0cb53b0e2a8c0f43cacf405e70fbc7e}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprintclass}{hep-th}
+      \field{eprinttype}{arXiv}
+      \field{journaltitle}{JHEP}
+      \field{title}{{Holography from Conformal Field Theory}}
+      \field{volume}{10}
+      \field{year}{2009}
+      \field{pages}{079}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1088/1126-6708/2009/10/079
+      \endverb
+      \verb{eprint}
+      \verb 0907.0151
+      \endverb
+    \endentry
+    \entry{El-Showk:2012vjm}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=d59c1d41ad4ed75d6d4a31323ecc849a}{%
+           family={El-Showk},
+           familyi={E\bibinithyphendelim S\bibinitperiod},
+           given={Sheer},
+           giveni={S\bibinitperiod}}}%
+        {{hash=9701e0e04ce541150565db88cb9ada55}{%
+           family={Paulos},
+           familyi={P\bibinitperiod},
+           given={Miguel\bibnamedelima F.},
+           giveni={M\bibinitperiod\bibinitdelim F\bibinitperiod}}}%
+      }
+      \strng{namehash}{55ed0098b624757826afc495efa229bc}
+      \strng{fullhash}{55ed0098b624757826afc495efa229bc}
+      \strng{fullhashraw}{55ed0098b624757826afc495efa229bc}
+      \strng{bibnamehash}{55ed0098b624757826afc495efa229bc}
+      \strng{authorbibnamehash}{55ed0098b624757826afc495efa229bc}
+      \strng{authornamehash}{55ed0098b624757826afc495efa229bc}
+      \strng{authorfullhash}{55ed0098b624757826afc495efa229bc}
+      \strng{authorfullhashraw}{55ed0098b624757826afc495efa229bc}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprintclass}{hep-th}
+      \field{eprinttype}{arXiv}
+      \field{journaltitle}{Phys. Rev. Lett.}
+      \field{number}{24}
+      \field{title}{{Bootstrapping Conformal Field Theories with the Extremal Functional Method}}
+      \field{volume}{111}
+      \field{year}{2013}
+      \field{pages}{241601}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1103/PhysRevLett.111.241601
+      \endverb
+      \verb{eprint}
+      \verb 1211.2810
+      \endverb
+    \endentry
+    \entry{Chang:2024whx}{article}{}{}
+      \name{author}{9}{}{%
+        {{hash=457a31356e1d27b2fab1658a6efbad37}{%
+           family={Chang},
+           familyi={C\bibinitperiod},
+           given={Cyuan-Han},
+           giveni={C\bibinithyphendelim H\bibinitperiod}}}%
+        {{hash=157e165d0e73157da499a1d11ce73e1a}{%
+           family={Dommes},
+           familyi={D\bibinitperiod},
+           given={Vasiliy},
+           giveni={V\bibinitperiod}}}%
+        {{hash=3ddc9a63182e6aef31d28ba4d19fe659}{%
+           family={Erramilli},
+           familyi={E\bibinitperiod},
+           given={Rajeev\bibnamedelima S.},
+           giveni={R\bibinitperiod\bibinitdelim S\bibinitperiod}}}%
+        {{hash=42ebd895896b69781438c0dd65f69db0}{%
+           family={Homrich},
+           familyi={H\bibinitperiod},
+           given={Alexandre},
+           giveni={A\bibinitperiod}}}%
+        {{hash=12005167acbfa30bd11f14e29bd51b7b}{%
+           family={Kravchuk},
+           familyi={K\bibinitperiod},
+           given={Petr},
+           giveni={P\bibinitperiod}}}%
+        {{hash=ee1c18fbb8e3f3554a3f68a7078db537}{%
+           family={Liu},
+           familyi={L\bibinitperiod},
+           given={Aike},
+           giveni={A\bibinitperiod}}}%
+        {{hash=f75eabf69cb4fb975ce31cc46e2f2196}{%
+           family={Mitchell},
+           familyi={M\bibinitperiod},
+           given={Matthew\bibnamedelima S.},
+           giveni={M\bibinitperiod\bibinitdelim S\bibinitperiod}}}%
+        {{hash=d87c1c04ec42e7a726f7db97d1180d25}{%
+           family={Poland},
+           familyi={P\bibinitperiod},
+           given={David},
+           giveni={D\bibinitperiod}}}%
+        {{hash=0a5ad5a8a6b643bcc451a17714572945}{%
+           family={Simmons-Duffin},
+           familyi={S\bibinithyphendelim D\bibinitperiod},
+           given={David},
+           giveni={D\bibinitperiod}}}%
+      }
+      \strng{namehash}{e703b201411dfa213a2b011b4e42367a}
+      \strng{fullhash}{bc3e0b2b8d91f2342154abb414a7a848}
+      \strng{fullhashraw}{bc3e0b2b8d91f2342154abb414a7a848}
+      \strng{bibnamehash}{e703b201411dfa213a2b011b4e42367a}
+      \strng{authorbibnamehash}{e703b201411dfa213a2b011b4e42367a}
+      \strng{authornamehash}{e703b201411dfa213a2b011b4e42367a}
+      \strng{authorfullhash}{bc3e0b2b8d91f2342154abb414a7a848}
+      \strng{authorfullhashraw}{bc3e0b2b8d91f2342154abb414a7a848}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprintclass}{hep-th}
+      \field{eprinttype}{arXiv}
+      \field{journaltitle}{JHEP}
+      \field{title}{{Bootstrapping the 3d Ising stress tensor}}
+      \field{volume}{03}
+      \field{year}{2025}
+      \field{pages}{136}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1007/JHEP03(2025)136
+      \endverb
+      \verb{eprint}
+      \verb 2411.15300
+      \endverb
+    \endentry
+    \entry{Carmi:2019cub}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=93014482b98aee005880b23ee46f6fbf}{%
+           family={Carmi},
+           familyi={C\bibinitperiod},
+           given={Dean},
+           giveni={D\bibinitperiod}}}%
+        {{hash=87ee327453bcc66aa1ab11bb4ac97f57}{%
+           family={Caron-Huot},
+           familyi={C\bibinithyphendelim H\bibinitperiod},
+           given={Simon},
+           giveni={S\bibinitperiod}}}%
+      }
+      \strng{namehash}{221d2dff3c7793b60e52dacf3408fe9a}
+      \strng{fullhash}{221d2dff3c7793b60e52dacf3408fe9a}
+      \strng{fullhashraw}{221d2dff3c7793b60e52dacf3408fe9a}
+      \strng{bibnamehash}{221d2dff3c7793b60e52dacf3408fe9a}
+      \strng{authorbibnamehash}{221d2dff3c7793b60e52dacf3408fe9a}
+      \strng{authornamehash}{221d2dff3c7793b60e52dacf3408fe9a}
+      \strng{authorfullhash}{221d2dff3c7793b60e52dacf3408fe9a}
+      \strng{authorfullhashraw}{221d2dff3c7793b60e52dacf3408fe9a}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprintclass}{hep-th}
+      \field{eprinttype}{arXiv}
+      \field{journaltitle}{JHEP}
+      \field{title}{{A Conformal Dispersion Relation: Correlations from Absorption}}
+      \field{volume}{09}
+      \field{year}{2020}
+      \field{pages}{009}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1007/JHEP09(2020)009
+      \endverb
+      \verb{eprint}
+      \verb 1910.12123
+      \endverb
+    \endentry
+    \entry{Carmi:2025mtx}{article}{}{}
+      \name{author}{3}{}{%
+        {{hash=93014482b98aee005880b23ee46f6fbf}{%
+           family={Carmi},
+           familyi={C\bibinitperiod},
+           given={Dean},
+           giveni={D\bibinitperiod}}}%
+        {{hash=2d8cb0ee5abb5ec8224f67d42898bf9a}{%
+           family={Moreno},
+           familyi={M\bibinitperiod},
+           given={Javier},
+           giveni={J\bibinitperiod}}}%
+        {{hash=38eb89bc066f427a3cdef90f7721d7c1}{%
+           family={Sukholuski},
+           familyi={S\bibinitperiod},
+           given={Shimon},
+           giveni={S\bibinitperiod}}}%
+      }
+      \strng{namehash}{4d47974954abfe36b5b435cb62c154b8}
+      \strng{fullhash}{4d47974954abfe36b5b435cb62c154b8}
+      \strng{fullhashraw}{4d47974954abfe36b5b435cb62c154b8}
+      \strng{bibnamehash}{4d47974954abfe36b5b435cb62c154b8}
+      \strng{authorbibnamehash}{4d47974954abfe36b5b435cb62c154b8}
+      \strng{authornamehash}{4d47974954abfe36b5b435cb62c154b8}
+      \strng{authorfullhash}{4d47974954abfe36b5b435cb62c154b8}
+      \strng{authorfullhashraw}{4d47974954abfe36b5b435cb62c154b8}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprintclass}{hep-th}
+      \field{eprinttype}{arXiv}
+      \field{month}{3}
+      \field{title}{{A conformal dispersion relation for mixed correlators}}
+      \field{year}{2025}
+      \verb{eprint}
+      \verb 2503.08774
+      \endverb
+    \endentry
+    \entry{Kantor:2021kbx}{article}{}{}
+      \name{author}{3}{}{%
+        {{hash=2694c484fab1f8b78f883801c16987e3}{%
+           family={Kántor},
+           familyi={K\bibinitperiod},
+           given={Gergely},
+           giveni={G\bibinitperiod}}}%
+        {{hash=b7a611cb7f8006f18ae92088ca688a9f}{%
+           family={Niarchos},
+           familyi={N\bibinitperiod},
+           given={Vasilis},
+           giveni={V\bibinitperiod}}}%
+        {{hash=053bd45dbff6b6bd9aea7b6f97f832f5}{%
+           family={Papageorgakis},
+           familyi={P\bibinitperiod},
+           given={Constantinos},
+           giveni={C\bibinitperiod}}}%
+      }
+      \strng{namehash}{6899d58b35ca787c8a3f9942d9ab5949}
+      \strng{fullhash}{6899d58b35ca787c8a3f9942d9ab5949}
+      \strng{fullhashraw}{6899d58b35ca787c8a3f9942d9ab5949}
+      \strng{bibnamehash}{6899d58b35ca787c8a3f9942d9ab5949}
+      \strng{authorbibnamehash}{6899d58b35ca787c8a3f9942d9ab5949}
+      \strng{authornamehash}{6899d58b35ca787c8a3f9942d9ab5949}
+      \strng{authorfullhash}{6899d58b35ca787c8a3f9942d9ab5949}
+      \strng{authorfullhashraw}{6899d58b35ca787c8a3f9942d9ab5949}
+      \field{extraname}{1}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprintclass}{hep-th}
+      \field{eprinttype}{arXiv}
+      \field{journaltitle}{Phys. Rev. Lett.}
+      \field{number}{4}
+      \field{title}{{Solving Conformal Field Theories with Artificial Intelligence}}
+      \field{volume}{128}
+      \field{year}{2022}
+      \field{pages}{041601}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1103/PhysRevLett.128.041601
+      \endverb
+      \verb{eprint}
+      \verb 2108.08859
+      \endverb
+    \endentry
+    \entry{Kantor:2021jpz}{article}{}{}
+      \name{author}{3}{}{%
+        {{hash=2694c484fab1f8b78f883801c16987e3}{%
+           family={Kántor},
+           familyi={K\bibinitperiod},
+           given={Gergely},
+           giveni={G\bibinitperiod}}}%
+        {{hash=b7a611cb7f8006f18ae92088ca688a9f}{%
+           family={Niarchos},
+           familyi={N\bibinitperiod},
+           given={Vasilis},
+           giveni={V\bibinitperiod}}}%
+        {{hash=053bd45dbff6b6bd9aea7b6f97f832f5}{%
+           family={Papageorgakis},
+           familyi={P\bibinitperiod},
+           given={Constantinos},
+           giveni={C\bibinitperiod}}}%
+      }
+      \strng{namehash}{6899d58b35ca787c8a3f9942d9ab5949}
+      \strng{fullhash}{6899d58b35ca787c8a3f9942d9ab5949}
+      \strng{fullhashraw}{6899d58b35ca787c8a3f9942d9ab5949}
+      \strng{bibnamehash}{6899d58b35ca787c8a3f9942d9ab5949}
+      \strng{authorbibnamehash}{6899d58b35ca787c8a3f9942d9ab5949}
+      \strng{authornamehash}{6899d58b35ca787c8a3f9942d9ab5949}
+      \strng{authorfullhash}{6899d58b35ca787c8a3f9942d9ab5949}
+      \strng{authorfullhashraw}{6899d58b35ca787c8a3f9942d9ab5949}
+      \field{extraname}{2}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprintclass}{hep-th}
+      \field{eprinttype}{arXiv}
+      \field{journaltitle}{Phys. Rev. D}
+      \field{number}{2}
+      \field{title}{{Conformal bootstrap with reinforcement learning}}
+      \field{volume}{105}
+      \field{year}{2022}
+      \field{pages}{025018}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1103/PhysRevD.105.025018
+      \endverb
+      \verb{eprint}
+      \verb 2108.09330
+      \endverb
+    \endentry
+    \entry{Niarchos_BootSTOP}{software}{}{}
+      \name{author}{5}{}{%
+        {{hash=d88f75bdb58b85f55b5bee8f64d19d85}{%
+           family={Niarchos},
+           familyi={N\bibinitperiod},
+           given={V.},
+           giveni={V\bibinitperiod}}}%
+        {{hash=ab8af80ac55242d7381f316b70cad6f6}{%
+           family={Papageorgakis},
+           familyi={P\bibinitperiod},
+           given={C.},
+           giveni={C\bibinitperiod}}}%
+        {{hash=c6c38587dfaf05c5ff4deedd202ca784}{%
+           family={Richmond},
+           familyi={R\bibinitperiod},
+           given={P.},
+           giveni={P\bibinitperiod}}}%
+        {{hash=e00fb33c994a3b2f2608ed3963d7fb15}{%
+           family={Stapleton},
+           familyi={S\bibinitperiod},
+           given={A.\bibnamedelimi G.},
+           giveni={A\bibinitperiod\bibinitdelim G\bibinitperiod}}}%
+        {{hash=71f892a2974816214fcbdf4f8f95dcca}{%
+           family={Woolley},
+           familyi={W\bibinitperiod},
+           given={M.},
+           giveni={M\bibinitperiod}}}%
+      }
+      \strng{namehash}{c4d8440ccec9f300b15b3e812a5adb9c}
+      \strng{fullhash}{92a137565c807adadeed236d711ec07e}
+      \strng{fullhashraw}{92a137565c807adadeed236d711ec07e}
+      \strng{bibnamehash}{c4d8440ccec9f300b15b3e812a5adb9c}
+      \strng{authorbibnamehash}{c4d8440ccec9f300b15b3e812a5adb9c}
+      \strng{authornamehash}{c4d8440ccec9f300b15b3e812a5adb9c}
+      \strng{authorfullhash}{92a137565c807adadeed236d711ec07e}
+      \strng{authorfullhashraw}{92a137565c807adadeed236d711ec07e}
+      \field{extraname}{1}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{{BootSTOP}}
+      \field{version}{7bde2fa}
+      \verb{urlraw}
+      \verb https://github.com/vniarchos/bootstop
+      \endverb
+      \verb{url}
+      \verb https://github.com/vniarchos/bootstop
+      \endverb
+    \endentry
+    \entry{Niarchos:2023lot}{article}{}{}
+      \name{author}{5}{}{%
+        {{hash=d88f75bdb58b85f55b5bee8f64d19d85}{%
+           family={Niarchos},
+           familyi={N\bibinitperiod},
+           given={V.},
+           giveni={V\bibinitperiod}}}%
+        {{hash=ab8af80ac55242d7381f316b70cad6f6}{%
+           family={Papageorgakis},
+           familyi={P\bibinitperiod},
+           given={C.},
+           giveni={C\bibinitperiod}}}%
+        {{hash=c6c38587dfaf05c5ff4deedd202ca784}{%
+           family={Richmond},
+           familyi={R\bibinitperiod},
+           given={P.},
+           giveni={P\bibinitperiod}}}%
+        {{hash=e00fb33c994a3b2f2608ed3963d7fb15}{%
+           family={Stapleton},
+           familyi={S\bibinitperiod},
+           given={A.\bibnamedelimi G.},
+           giveni={A\bibinitperiod\bibinitdelim G\bibinitperiod}}}%
+        {{hash=71f892a2974816214fcbdf4f8f95dcca}{%
+           family={Woolley},
+           familyi={W\bibinitperiod},
+           given={M.},
+           giveni={M\bibinitperiod}}}%
+      }
+      \strng{namehash}{c4d8440ccec9f300b15b3e812a5adb9c}
+      \strng{fullhash}{92a137565c807adadeed236d711ec07e}
+      \strng{fullhashraw}{92a137565c807adadeed236d711ec07e}
+      \strng{bibnamehash}{c4d8440ccec9f300b15b3e812a5adb9c}
+      \strng{authorbibnamehash}{c4d8440ccec9f300b15b3e812a5adb9c}
+      \strng{authornamehash}{c4d8440ccec9f300b15b3e812a5adb9c}
+      \strng{authorfullhash}{92a137565c807adadeed236d711ec07e}
+      \strng{authorfullhashraw}{92a137565c807adadeed236d711ec07e}
+      \field{extraname}{2}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprintclass}{hep-th}
+      \field{eprinttype}{arXiv}
+      \field{journaltitle}{Phys. Rev. D}
+      \field{number}{10}
+      \field{title}{{Bootstrability in line-defect CFTs with improved truncation methods}}
+      \field{volume}{108}
+      \field{year}{2023}
+      \field{pages}{105027}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1103/PhysRevD.108.105027
+      \endverb
+      \verb{eprint}
+      \verb 2306.15730
+      \endverb
+    \endentry
+    \entry{Cavaglia:2021bnz}{article}{}{}
+      \name{author}{4}{}{%
+        {{hash=53c9bf319444ff2905c81352e4fe7a0b}{%
+           family={Cavaglià},
+           familyi={C\bibinitperiod},
+           given={Andrea},
+           giveni={A\bibinitperiod}}}%
+        {{hash=c32e48526210c3ce39eb508623e4471a}{%
+           family={Gromov},
+           familyi={G\bibinitperiod},
+           given={Nikolay},
+           giveni={N\bibinitperiod}}}%
+        {{hash=ea12e82d6fd30ea8cb5fa48e4a066e2d}{%
+           family={Julius},
+           familyi={J\bibinitperiod},
+           given={Julius},
+           giveni={J\bibinitperiod}}}%
+        {{hash=02ca38d62f3de6c16ae201a14153d2e5}{%
+           family={Preti},
+           familyi={P\bibinitperiod},
+           given={Michelangelo},
+           giveni={M\bibinitperiod}}}%
+      }
+      \strng{namehash}{0b6f8c2532bc8a95bca9bd925d4fabe6}
+      \strng{fullhash}{0bc2732929cd57c0afa00911a5f8f6ad}
+      \strng{fullhashraw}{0bc2732929cd57c0afa00911a5f8f6ad}
+      \strng{bibnamehash}{0b6f8c2532bc8a95bca9bd925d4fabe6}
+      \strng{authorbibnamehash}{0b6f8c2532bc8a95bca9bd925d4fabe6}
+      \strng{authornamehash}{0b6f8c2532bc8a95bca9bd925d4fabe6}
+      \strng{authorfullhash}{0bc2732929cd57c0afa00911a5f8f6ad}
+      \strng{authorfullhashraw}{0bc2732929cd57c0afa00911a5f8f6ad}
+      \field{extraname}{1}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprintclass}{hep-th}
+      \field{eprinttype}{arXiv}
+      \field{journaltitle}{Phys. Rev. D}
+      \field{number}{2}
+      \field{title}{{Integrability and conformal bootstrap: One dimensional defect conformal field theory}}
+      \field{volume}{105}
+      \field{year}{2022}
+      \field{pages}{L021902}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1103/PhysRevD.105.L021902
+      \endverb
+      \verb{eprint}
+      \verb 2107.08510
+      \endverb
+    \endentry
+    \entry{Cavaglia:2022qpg}{article}{}{}
+      \name{author}{4}{}{%
+        {{hash=53c9bf319444ff2905c81352e4fe7a0b}{%
+           family={Cavaglià},
+           familyi={C\bibinitperiod},
+           given={Andrea},
+           giveni={A\bibinitperiod}}}%
+        {{hash=c32e48526210c3ce39eb508623e4471a}{%
+           family={Gromov},
+           familyi={G\bibinitperiod},
+           given={Nikolay},
+           giveni={N\bibinitperiod}}}%
+        {{hash=ea12e82d6fd30ea8cb5fa48e4a066e2d}{%
+           family={Julius},
+           familyi={J\bibinitperiod},
+           given={Julius},
+           giveni={J\bibinitperiod}}}%
+        {{hash=02ca38d62f3de6c16ae201a14153d2e5}{%
+           family={Preti},
+           familyi={P\bibinitperiod},
+           given={Michelangelo},
+           giveni={M\bibinitperiod}}}%
+      }
+      \strng{namehash}{0b6f8c2532bc8a95bca9bd925d4fabe6}
+      \strng{fullhash}{0bc2732929cd57c0afa00911a5f8f6ad}
+      \strng{fullhashraw}{0bc2732929cd57c0afa00911a5f8f6ad}
+      \strng{bibnamehash}{0b6f8c2532bc8a95bca9bd925d4fabe6}
+      \strng{authorbibnamehash}{0b6f8c2532bc8a95bca9bd925d4fabe6}
+      \strng{authornamehash}{0b6f8c2532bc8a95bca9bd925d4fabe6}
+      \strng{authorfullhash}{0bc2732929cd57c0afa00911a5f8f6ad}
+      \strng{authorfullhashraw}{0bc2732929cd57c0afa00911a5f8f6ad}
+      \field{extraname}{2}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprintclass}{hep-th}
+      \field{eprinttype}{arXiv}
+      \field{journaltitle}{JHEP}
+      \field{title}{{Bootstrability in defect CFT: integrated correlators and sharper bounds}}
+      \field{volume}{05}
+      \field{year}{2022}
+      \field{pages}{164}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1007/JHEP05(2022)164
+      \endverb
+      \verb{eprint}
+      \verb 2203.09556
+      \endverb
+    \endentry
+    \entry{Drukker:2020swu}{article}{}{}
+      \name{author}{4}{}{%
+        {{hash=f5400f86e9bb6ca4bab7cf22e82c3291}{%
+           family={Drukker},
+           familyi={D\bibinitperiod},
+           given={Nadav},
+           giveni={N\bibinitperiod}}}%
+        {{hash=1b588b66bb7f821fb199a838a43c2163}{%
+           family={Giombi},
+           familyi={G\bibinitperiod},
+           given={Simone},
+           giveni={S\bibinitperiod}}}%
+        {{hash=fe340771cd1b957ad87cc1346387c3c0}{%
+           family={Tseytlin},
+           familyi={T\bibinitperiod},
+           given={Arkady\bibnamedelima A.},
+           giveni={A\bibinitperiod\bibinitdelim A\bibinitperiod}}}%
+        {{hash=7639571dd82e027f8ccfd6a59a34be9a}{%
+           family={Zhou},
+           familyi={Z\bibinitperiod},
+           given={Xinan},
+           giveni={X\bibinitperiod}}}%
+      }
+      \strng{namehash}{3169ccf2120e28c8393e656ba37ac3c2}
+      \strng{fullhash}{12f40d106cf14ae1ff08e1fd5f051402}
+      \strng{fullhashraw}{12f40d106cf14ae1ff08e1fd5f051402}
+      \strng{bibnamehash}{3169ccf2120e28c8393e656ba37ac3c2}
+      \strng{authorbibnamehash}{3169ccf2120e28c8393e656ba37ac3c2}
+      \strng{authornamehash}{3169ccf2120e28c8393e656ba37ac3c2}
+      \strng{authorfullhash}{12f40d106cf14ae1ff08e1fd5f051402}
+      \strng{authorfullhashraw}{12f40d106cf14ae1ff08e1fd5f051402}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprintclass}{hep-th}
+      \field{eprinttype}{arXiv}
+      \field{journaltitle}{JHEP}
+      \field{title}{{Defect CFT in the 6d (2,0) theory from M2 brane dynamics in AdS$_7 \times$S$^4$}}
+      \field{volume}{07}
+      \field{year}{2020}
+      \field{pages}{101}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1007/JHEP07(2020)101
+      \endverb
+      \verb{eprint}
+      \verb 2004.04562
+      \endverb
+    \endentry
+    \entry{Drukker:2020atp}{article}{}{}
+      \name{author}{3}{}{%
+        {{hash=f5400f86e9bb6ca4bab7cf22e82c3291}{%
+           family={Drukker},
+           familyi={D\bibinitperiod},
+           given={Nadav},
+           giveni={N\bibinitperiod}}}%
+        {{hash=25b954bb09dc547e1dd8968bc38e3406}{%
+           family={Probst},
+           familyi={P\bibinitperiod},
+           given={Malte},
+           giveni={M\bibinitperiod}}}%
+        {{hash=3f1dd9c7a6c40ae776141b76cc5be0fe}{%
+           family={Trépanier},
+           familyi={T\bibinitperiod},
+           given={Maxime},
+           giveni={M\bibinitperiod}}}%
+      }
+      \strng{namehash}{c44e57fb8dea61cc899d92957ce38d94}
+      \strng{fullhash}{c44e57fb8dea61cc899d92957ce38d94}
+      \strng{fullhashraw}{c44e57fb8dea61cc899d92957ce38d94}
+      \strng{bibnamehash}{c44e57fb8dea61cc899d92957ce38d94}
+      \strng{authorbibnamehash}{c44e57fb8dea61cc899d92957ce38d94}
+      \strng{authornamehash}{c44e57fb8dea61cc899d92957ce38d94}
+      \strng{authorfullhash}{c44e57fb8dea61cc899d92957ce38d94}
+      \strng{authorfullhashraw}{c44e57fb8dea61cc899d92957ce38d94}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprintclass}{hep-th}
+      \field{eprinttype}{arXiv}
+      \field{journaltitle}{JHEP}
+      \field{title}{{Defect CFT techniques in the 6d $\mathcal{N} = (2,0)$ theory}}
+      \field{volume}{03}
+      \field{year}{2021}
+      \field{pages}{261}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1007/JHEP03(2021)261
+      \endverb
+      \verb{eprint}
+      \verb 2009.10732
+      \endverb
+    \endentry
+    \entry{Meneghelli:2022gps}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=e68db1c0ca8df060dbe9b19d4426af8c}{%
+           family={Meneghelli},
+           familyi={M\bibinitperiod},
+           given={Carlo},
+           giveni={C\bibinitperiod}}}%
+        {{hash=3f1dd9c7a6c40ae776141b76cc5be0fe}{%
+           family={Trépanier},
+           familyi={T\bibinitperiod},
+           given={Maxime},
+           giveni={M\bibinitperiod}}}%
+      }
+      \strng{namehash}{33e0002ed6bf3497333e61da03e38eda}
+      \strng{fullhash}{33e0002ed6bf3497333e61da03e38eda}
+      \strng{fullhashraw}{33e0002ed6bf3497333e61da03e38eda}
+      \strng{bibnamehash}{33e0002ed6bf3497333e61da03e38eda}
+      \strng{authorbibnamehash}{33e0002ed6bf3497333e61da03e38eda}
+      \strng{authornamehash}{33e0002ed6bf3497333e61da03e38eda}
+      \strng{authorfullhash}{33e0002ed6bf3497333e61da03e38eda}
+      \strng{authorfullhashraw}{33e0002ed6bf3497333e61da03e38eda}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprintclass}{hep-th}
+      \field{eprinttype}{arXiv}
+      \field{journaltitle}{JHEP}
+      \field{title}{{Bootstrapping string dynamics in the 6d {\ensuremath{\mathscr{N}}} = (2, 0) theories}}
+      \field{volume}{07}
+      \field{year}{2023}
+      \field{pages}{165}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1007/JHEP07(2023)165
+      \endverb
+      \verb{eprint}
+      \verb 2212.05020
+      \endverb
+    \endentry
+    \entry{Chen:2023yvw}{article}{}{}
+      \name{author}{3}{}{%
+        {{hash=d76088f52f15a97919444e5c7757e527}{%
+           family={Chen},
+           familyi={C\bibinitperiod},
+           given={Junding},
+           giveni={J\bibinitperiod}}}%
+        {{hash=581927ec84ef97acf2b0dd772735425f}{%
+           family={Gimenez-Grau},
+           familyi={G\bibinithyphendelim G\bibinitperiod},
+           given={Aleix},
+           giveni={A\bibinitperiod}}}%
+        {{hash=7639571dd82e027f8ccfd6a59a34be9a}{%
+           family={Zhou},
+           familyi={Z\bibinitperiod},
+           given={Xinan},
+           giveni={X\bibinitperiod}}}%
+      }
+      \strng{namehash}{74da8fcd347542b354b4432192e0680b}
+      \strng{fullhash}{74da8fcd347542b354b4432192e0680b}
+      \strng{fullhashraw}{74da8fcd347542b354b4432192e0680b}
+      \strng{bibnamehash}{74da8fcd347542b354b4432192e0680b}
+      \strng{authorbibnamehash}{74da8fcd347542b354b4432192e0680b}
+      \strng{authornamehash}{74da8fcd347542b354b4432192e0680b}
+      \strng{authorfullhash}{74da8fcd347542b354b4432192e0680b}
+      \strng{authorfullhashraw}{74da8fcd347542b354b4432192e0680b}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprintclass}{hep-th}
+      \field{eprinttype}{arXiv}
+      \field{journaltitle}{Phys. Rev. D}
+      \field{number}{6}
+      \field{title}{{Defect two-point functions in 6D (2,0) theories}}
+      \field{volume}{109}
+      \field{year}{2024}
+      \field{pages}{L061903}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1103/PhysRevD.109.L061903
+      \endverb
+      \verb{eprint}
+      \verb 2310.19230
+      \endverb
+    \endentry
+    \entry{Rigatos:2025sar}{article}{}{}
+      \name{author}{1}{}{%
+        {{hash=8ef4667664daff222b5dce050ffba37f}{%
+           family={Rigatos},
+           familyi={R\bibinitperiod},
+           given={Konstantinos\bibnamedelima C.},
+           giveni={K\bibinitperiod\bibinitdelim C\bibinitperiod}}}%
+      }
+      \strng{namehash}{8ef4667664daff222b5dce050ffba37f}
+      \strng{fullhash}{8ef4667664daff222b5dce050ffba37f}
+      \strng{fullhashraw}{8ef4667664daff222b5dce050ffba37f}
+      \strng{bibnamehash}{8ef4667664daff222b5dce050ffba37f}
+      \strng{authorbibnamehash}{8ef4667664daff222b5dce050ffba37f}
+      \strng{authornamehash}{8ef4667664daff222b5dce050ffba37f}
+      \strng{authorfullhash}{8ef4667664daff222b5dce050ffba37f}
+      \strng{authorfullhashraw}{8ef4667664daff222b5dce050ffba37f}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprintclass}{hep-th}
+      \field{eprinttype}{arXiv}
+      \field{month}{6}
+      \field{title}{{Chiral algebra correlators of the $6$d, $\mathcal{N}=(2,0)$ theory with a defect}}
+      \field{year}{2025}
+      \verb{eprint}
+      \verb 2506.09132
+      \endverb
+    \endentry
+    \entry{Argyres:2022npi}{article}{}{}
+      \name{author}{3}{}{%
+        {{hash=54622db0e197bf87cec65814a48df2da}{%
+           family={Argyres},
+           familyi={A\bibinitperiod},
+           given={Philip\bibnamedelima C.},
+           giveni={P\bibinitperiod\bibinitdelim C\bibinitperiod}}}%
+        {{hash=b46a6f48baa3c54d9addbdcf5bbc5a08}{%
+           family={Lotito},
+           familyi={L\bibinitperiod},
+           given={Matteo},
+           giveni={M\bibinitperiod}}}%
+        {{hash=799aa8a6bb46969b0be451dfebb55314}{%
+           family={Weaver},
+           familyi={W\bibinitperiod},
+           given={Mitch},
+           giveni={M\bibinitperiod}}}%
+      }
+      \strng{namehash}{7c3eb7b3ff253d5e62f3b83f480c7c6f}
+      \strng{fullhash}{7c3eb7b3ff253d5e62f3b83f480c7c6f}
+      \strng{fullhashraw}{7c3eb7b3ff253d5e62f3b83f480c7c6f}
+      \strng{bibnamehash}{7c3eb7b3ff253d5e62f3b83f480c7c6f}
+      \strng{authorbibnamehash}{7c3eb7b3ff253d5e62f3b83f480c7c6f}
+      \strng{authornamehash}{7c3eb7b3ff253d5e62f3b83f480c7c6f}
+      \strng{authorfullhash}{7c3eb7b3ff253d5e62f3b83f480c7c6f}
+      \strng{authorfullhashraw}{7c3eb7b3ff253d5e62f3b83f480c7c6f}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprintclass}{hep-th}
+      \field{eprinttype}{arXiv}
+      \field{journaltitle}{JHEP}
+      \field{title}{{Vertex algebra of extended operators in 4d N=2 superconformal field theories. Part I}}
+      \field{volume}{10}
+      \field{year}{2023}
+      \field{pages}{175}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1007/JHEP10(2023)175
+      \endverb
+      \verb{eprint}
+      \verb 2211.04410
+      \endverb
+    \endentry
+    \entry{Ahn:2011pv}{article}{}{}
+      \name{author}{1}{}{%
+        {{hash=6f2ad833a573abb83605171bd78e182b}{%
+           family={Ahn},
+           familyi={A\bibinitperiod},
+           given={Changhyun},
+           giveni={C\bibinitperiod}}}%
+      }
+      \strng{namehash}{6f2ad833a573abb83605171bd78e182b}
+      \strng{fullhash}{6f2ad833a573abb83605171bd78e182b}
+      \strng{fullhashraw}{6f2ad833a573abb83605171bd78e182b}
+      \strng{bibnamehash}{6f2ad833a573abb83605171bd78e182b}
+      \strng{authorbibnamehash}{6f2ad833a573abb83605171bd78e182b}
+      \strng{authornamehash}{6f2ad833a573abb83605171bd78e182b}
+      \strng{authorfullhash}{6f2ad833a573abb83605171bd78e182b}
+      \strng{authorfullhashraw}{6f2ad833a573abb83605171bd78e182b}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprintclass}{hep-th}
+      \field{eprinttype}{arXiv}
+      \field{journaltitle}{JHEP}
+      \field{title}{{The Large N 't Hooft Limit of Coset Minimal Models}}
+      \field{volume}{10}
+      \field{year}{2011}
+      \field{pages}{125}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1007/JHEP10(2011)125
+      \endverb
+      \verb{eprint}
+      \verb 1106.0351
+      \endverb
+    \endentry
+    \entry{Gaberdiel:2012uj}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=900e2c55d8e38355a955b3d5b170ea33}{%
+           family={Gaberdiel},
+           familyi={G\bibinitperiod},
+           given={Matthias\bibnamedelima R.},
+           giveni={M\bibinitperiod\bibinitdelim R\bibinitperiod}}}%
+        {{hash=500210bcc8bd4a2c179f5a7de502d25c}{%
+           family={Gopakumar},
+           familyi={G\bibinitperiod},
+           given={Rajesh},
+           giveni={R\bibinitperiod}}}%
+      }
+      \strng{namehash}{27396988431d3d73a07f3fe7d3cfef23}
+      \strng{fullhash}{27396988431d3d73a07f3fe7d3cfef23}
+      \strng{fullhashraw}{27396988431d3d73a07f3fe7d3cfef23}
+      \strng{bibnamehash}{27396988431d3d73a07f3fe7d3cfef23}
+      \strng{authorbibnamehash}{27396988431d3d73a07f3fe7d3cfef23}
+      \strng{authornamehash}{27396988431d3d73a07f3fe7d3cfef23}
+      \strng{authorfullhash}{27396988431d3d73a07f3fe7d3cfef23}
+      \strng{authorfullhashraw}{27396988431d3d73a07f3fe7d3cfef23}
+      \field{extraname}{2}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprintclass}{hep-th}
+      \field{eprinttype}{arXiv}
+      \field{journaltitle}{J. Phys. A}
+      \field{title}{{Minimal Model Holography}}
+      \field{volume}{46}
+      \field{year}{2013}
+      \field{pages}{214002}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1088/1751-8113/46/21/214002
+      \endverb
+      \verb{eprint}
+      \verb 1207.6697
+      \endverb
+    \endentry
+    \entry{Bonetti:2016nma}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=9e466b9e190eeece30751be11a77fccc}{%
+           family={Bonetti},
+           familyi={B\bibinitperiod},
+           given={Federico},
+           giveni={F\bibinitperiod}}}%
+        {{hash=438546fbeae5e139a4b78ee590f1ea56}{%
+           family={Rastelli},
+           familyi={R\bibinitperiod},
+           given={Leonardo},
+           giveni={L\bibinitperiod}}}%
+      }
+      \strng{namehash}{2b2b635450dcf51eb55cb22ca44f965e}
+      \strng{fullhash}{2b2b635450dcf51eb55cb22ca44f965e}
+      \strng{fullhashraw}{2b2b635450dcf51eb55cb22ca44f965e}
+      \strng{bibnamehash}{2b2b635450dcf51eb55cb22ca44f965e}
+      \strng{authorbibnamehash}{2b2b635450dcf51eb55cb22ca44f965e}
+      \strng{authornamehash}{2b2b635450dcf51eb55cb22ca44f965e}
+      \strng{authorfullhash}{2b2b635450dcf51eb55cb22ca44f965e}
+      \strng{authorfullhashraw}{2b2b635450dcf51eb55cb22ca44f965e}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprintclass}{hep-th}
+      \field{eprinttype}{arXiv}
+      \field{journaltitle}{JHEP}
+      \field{title}{{Supersymmetric localization in AdS$_{5}$ and the protected chiral algebra}}
+      \field{volume}{08}
+      \field{year}{2018}
+      \field{pages}{098}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1007/JHEP08(2018)098
+      \endverb
+      \verb{eprint}
+      \verb 1612.06514
+      \endverb
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+

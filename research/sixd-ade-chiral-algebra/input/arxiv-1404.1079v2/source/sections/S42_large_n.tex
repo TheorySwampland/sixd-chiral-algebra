@@ -1,0 +1,109 @@
+%!TEX root = ../6d_chiral.tex
+
+\subsection{Three-point couplings at large \texorpdfstring{$n$}{n}}
+\label{subsec:large_N}
+
+As a more refined check of our claim, we can compute the three-point functions of half-BPS operators for the $A_{n-1}$ series in the large $n$ limit. While there is no way aside from our chiral algebraic approach to compute half-BPS three-point functions for general $\gf$, the result at large $n$ is accessible holographically using eleven-dimensional supergravity in $AdS_7\times S^4$.\footnote{The $D_n$ case can presumably be treated similarly.} In particular, the three-point functions of ``single-trace'' half-BPS operators can be computed. The notion of a single-trace operator that is applicable here is that of generalized free field theory, since in the $(2,0)$ theories there is no obvious sense in which gauge-invariant operators are constructed from elementary matrix-valued fields. The single trace half-BPS operators are therefore the generators of the half-BPS chiral ring, which at large $n$ comprise a single scalar operator $\OO^{(k)}$ for each $k=2,3,\ldots,\infty$ with scaling dimension $\Delta=2k$. Such an operator transforms in the $k$-fold symmetric traceless tensor representation of $\sof(5)_R$. The three-point functions of these operators are required by symmetry to take the general form
+%%%%%%
+\begin{equation}\label{eq:sugra_3pt_schematic}
+\langle\OO^{(k_1)}_{I_1}(x_1)\OO^{(k_2)}_{I_2}(x_2)\OO^{(k_3)}_{I_3}(x_3)\rangle=\frac{C(k_1,k_2,k_3)}{x_{12}^{\Delta_{123}}x_{23}^{\Delta_{231}}x_{31}^{\Delta_{312}}}\langle\CC_{I_1}\CC_{I_2}\CC_{I_3}\rangle~,
+\end{equation}
+%%%%%%
+where $x_{ij}\colonequals x_i-x_j$ and $\Delta_{ijk}$\colonequals $\Delta_i+\Delta_j-\Delta_k$. The $\CC_{I_i}$ form an orthonormal basis of traceless symmetric tensors of $\sof(5)$ and $\langle\CC_{I_1}\CC_{I_2}\CC_{I_3}\rangle$ denotes the unique scalar contraction of the three tensors. For large values of $n$ these three-point couplings scale as $n^{-3/2}$, and the leading order terms have been computed in \cite{Corrado:1999pi,Bastianelli:1999en} using the supergravity description. They were found to take the form \cite{Bastianelli:1999en}
+%%%%%%
+\begin{equation}\label{eq:sugra_3pt_couplings}
+C(k_1,k_2,k_3)=\frac{2^{2\alpha-2}}{(\pi n)^\frac{3}{2}}\Gamma\left(\frac{k_1+k_2+k_3}{2}\right)\left(
+\frac{\Gamma\left(\frac{k_{123}+1}{2}\right)\Gamma\left(\frac{k_{231}+1}{2}\right)\Gamma\left(\frac{k_{312}+1}{2}\right)}
+{\sqrt{\Gamma(2k_1-1)\Gamma(2k_2-1)\Gamma(2k_3-1)}}\right)~,
+\end{equation}
+%%%%%%
+where $k_{ijk}\ceq k_i+k_j-k_k$ and $\alpha\ceq \frac12 (k_1+k_2+k_3)$. The operators for which this formula holds are canonically normalized, with two-point couplings given by
+%%%%%%
+\begin{equation}\label{eq:sugra_2pt}
+\langle\OO^{(k_i)}_{I}(x)\OO^{(k_j)}_{J}(y)\rangle=\frac{\delta^{ij}\delta_{IJ}}{|x-y|^{2k_i}}~.
+\end{equation}
+%%%%%%
+This is the result that should be compared to the $\WW_n$ three-point couplings in the appropriate large $n$ limit.
+
+First, recall how the chiral algebra correlation functions are obtained from (\ref{eq:sugra_3pt_couplings}, \ref{eq:sugra_2pt}). We should replace the operators $\OO^{(k)}_{I}(x)$ by their twisted counterparts (which we shall denote $\WW^{(k)}(z)$) as in \eqref{displaced}, whereupon the resulting correlation function will be meromorphic and interpretable as a chiral algebra correlator. This amounts to a simple transformation of \eqref{eq:sugra_3pt_schematic},
+%%%%%%
+\begin{equation}\label{eq:chiral_3pt}
+\langle\OO^{(k_1)}_{I_1}(x_1)\OO^{(k_2)}_{I_2}(x_2)\OO^{(k_3)}_{I_3}(x_3)\rangle\Longrightarrow
+\langle\WW^{(k_1)}(z_1)\WW^{(k_2)}(z_2)\WW^{(k_3)}(z_3)\rangle=\frac{C(k_1,k_2,k_3)}{z_{12}^{\hf k_{123}}z_{23}^{\hf k_{231}}z_{34}^{\hf k_{312}}}~.
+\end{equation}
+%%%%%%
+Making the same replacement leads to canonical normalizations for the chiral operators,
+%%%%%%
+\begin{equation}\label{eq:chiral_2pt}
+\langle\WW^{(k_i)}(z)\WW^{(k_j)}(w)\rangle = \frac{\delta^{k_ik_j}}{(z-w)^{2k_i}}~.
+\end{equation}
+%%%%%%
+Our claim is thus that the three-point couplings $C(k_1,k_2,k_3)$ will be exactly reproduced by the structure constants of the $\WW_n$ algebra (with appropriately normalization for the currents) in the double scaling limit,
+%%%%%%
+\begin{equation}\label{eq:double_scaling}
+n\to\infty~,\quad c_{2d}\to\infty~,\quad \frac{c_{2d}}{4n^3}\to1~.
+\end{equation}
+%%%%%%
+
+Note that because of the double scaling, the limiting $\WW$ algebra will not be the well-known $\WW_\infty$ algebra of Pope, Shen, and Romans \cite{Pope:1989ew,Pope:1989sr}. Instead to analyze this limit we will take advantage of the fact that in the limit of large central charge, the quantum chiral algebras $\WW_{\gf}$ have classical counterparts $\WW_{\gf}^{(Cl)}$. These are nonlinear Poisson algebras that can be described in terms of the Poisson brackets of a set of generators that are the classical limits of the generating currents of $\WW_{\gf}$. Moreover, the structure constants of the quantum and classical $\WW$ algebras agree at leading order in the $1/c_{2d}$ expansion.
+
+We further make use of the fact that the Poisson algebras $\WW_n^{(Cl)}$ are limits of a one-parameter family of universal classical $\WW$ algebras $\WW_{\infty}[\mu]$ \cite{FigueroaO'Farrill:1992cv,Khesin:1993ru,Khesin:1993ww,Gaberdiel:2011wb}. For generic values of $\mu$, this algebra has one generator each of spin $2,\ldots,\infty$, while at positive integer values of $\mu$ it truncates to the $\WW_n^{(Cl)}$ algebras,
+%%%%%%
+\begin{equation}\label{eq:specializing_W_mu}
+\WW_n^{(Cl)}=\WW_\infty[\mu=n]~.
+\end{equation}
+%%%%%%
+The structure constants of $\WW_\infty[\mu]$ in a primary basis are known in closed form \cite{Campoleoni:2011hg}. We can take the double scaling limit of these results explicitly in order to determine the large $n$ correlators. The calculation itself is tedious and we found the form of the structure constants to be not illuminating in general, so we display here the appropriate double-scaled limit of some of the functions that make an appearance.
+
+The relevant terms in the chiral algebra are the linear terms, which take the form,\footnote{Here we are using slightly different indexing conventions from those used in \cite{Campoleoni:2011hg}. For us, the indices $i,j$ are equal to the spin of the current, while in the reference the convention was that $i_{\rm there}=i_{\rm here}-1$.}
+%%%%%%
+\begin{equation}\label{eq:W_current_OPE}
+\WW^{(k_i)}(z)\WW^{(k_j)}(w)\sim \frac{\alpha_{k_i}(n;c_{2d})\delta^{ij}}{(z-w)^{2k_i}}+\frac{\beta_{k_ik_jk_k}(n)\WW^{(k_k)}}{(z-w)^{k_i+k_j-k_k}}+\ldots~,
+\end{equation}
+%%%%%%
+where in terms of the functions defined in the reference, the two-point functions are given by
+%%%%%%
+\begin{equation}\label{eq:2pt_def}
+\alpha_{k}(n;c_{2d})\colonequals -\frac{(2k-1)c_{2d}}{6N_{k}(n)}~,
+\end{equation}
+%%%%%%
+while the three-point functions take the form
+%%%%%%
+\begin{equation}\label{eq:3pt_def}
+\beta_{k_ik_jk_k}(n)=-\frac{(k_i+k_j-k_k-1)!C[k_i,k_j]_{\{k_k\},\{0\}}}{N_{k_i}(n)}~.
+\end{equation}
+%%%%%%
+In the scaling limit, the functions $N_{k_i}(n)$ are given by
+%%%%%%
+\begin{equation}\label{eq:var_to_OPE_normalization}
+\lim_{n\to\infty}N_{k_i}(n)=(-1)^{k_i+1}\frac{6(k_i-1)!^2}{(2k_i-1)!}n^{2k_i-4}+O(n^{2k_i-6})~.
+\end{equation}
+%%%%%%
+The coefficients $C[k_i,k_j]_{\{k_k\},\{0\}}$ are defined for general $n$ in \cite{Campoleoni:2011hg} and are quite complicated. In the scaling limit, the non-vanishing structure constants simplify dramatically relative to the generic case. With a significant amount of massaging they can be put into the form
+%%%%%%
+\begin{equation}\label{eq:scaling_of_classical_structure}
+\begin{split}
+C[k_i,k_j]_{\{k_k\},\{0\}}=&
+(-1)^{\frac{k_{k}+k_{i}-k_{j}-2}{2}}\times\frac{n^{k_k+k_i-k_j-2}}{2^{k_k+k_i-k_j-1}}\times
+(k_{ijk}-1)!!(k_{jki}-1)!!(k_{kij}-1)!!\qquad\\
+&\hspace{-.5in}\times\frac{(k_i+k_j+k_k-2)!}{(k_i+k_j+k_k-3)!!}\times
+\frac{(2k_j-1)!!}{(2k_i-3)!!(2k_k-3)!!}\times
+\frac{1}{(2k_k-1)(2k_j-2)!(k_{ijk}-1)!}~.
+\end{split}
+\end{equation}
+%%%%%%
+Note that the currents for which \eqref{eq:W_current_OPE} holds differ from the canonically normalized currents with which we should compare the supergravity results. They can be rescaled to implement the canonical self-OPE according to
+%%%%%%
+\begin{equation}\label{eq:rescale_currents}
+\WW^{(k_i)}\rightarrow\wt{\WW}^{(k_i)}=\frac{\WW^{(k_i)}}{\sqrt{\alpha_{k_i}(n;c_{2d})}}~,
+\end{equation}
+%%%%%%
+which leads to the following prediction for the three-point couplings that we should be computing,
+%%%%%%
+\begin{equation}\label{eq:equivalence_of_three_points}
+C(k_i,k_j,k_k)=\frac{\sqrt{\alpha_{k_k}(n;c_{2d})}}{\sqrt{\alpha_{k_i}(n;c_{2d})}\sqrt{\alpha_{k_j}(n;c_{2d})}}\times \beta_{k_ik_jk_k}(n)~.
+\end{equation}
+%%%%%%
+Remarkably, upon plugging in the above expressions and further massaging the result, one recovers precisely the supergravity three-point functions displayed in Eqn. \eqref{eq:sugra_3pt_couplings}!\footnote{In order to recover exact agreement with \eqref{eq:sugra_3pt_couplings} it is necessary to make careful choices of the signs for the square roots appearing in \eqref{eq:equivalence_of_three_points}. With some work, these choices can be made systematically.} This agreement between $\WW$ algebra structure constants and supergravity correlation functions is an important confirmation of our claim, and goes to demonstrate the power of having identified a chiral algebraic structure in the $(2,0)$ theories. In principle, this reduces the problem of finding arbitrarily many corrections to these three-point couplings to the much better defined problem of determining the quantization of the $\WW_\infty[\mu]$ in the double scaling limit order by order in the $1/c_{2d}$ expansion.
+
+Finally, we should remark that there is in principle some freedom in the choice of generators in terms of which one chooses to express a $\WW$ algebra, and by making a redefinition of the form $\WW^{(k_i)}\to \WW^{(k_i)}+\lambda_i\WW^{(k_j)}\WW^{(k_i-k_j)}$, for example, one may obtain an equally good set of generators. In the double scaling limit considered here, such a redefinition can be seen to only affect subleading terms as long as we are looking at \emph{non-extremal} three-point functions, \ie, $k_i+k_j < k_k$ and similarly for permutations of the indices. Strictly speaking, our check (and the results of \cite{Corrado:1999pi,Bastianelli:1999en} themselves) are only valid in the non-extremal case, due to subtleties of operator mixing in extremal correlators (\cf\ \cite{D'Hoker:1999ea}). Nevertheless, using the chiral algebra construction there is no obstruction to computing extremal three-point functions, and in fact \emph{any} extremal $n$-point function of half-BPS operators is completely determined by the corresponding chiral algebra correlation function.

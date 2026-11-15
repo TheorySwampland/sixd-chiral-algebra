@@ -1,0 +1,80 @@
+%!TEX root = ../6d_chiral.tex
+
+\section{The chiral algebras of codimension-two defects}
+\label{sec:defects}
+
+Finally, we come to the subject of chiral algebras associated to codimension-two defects. In the theory of type $\gf$, there is an important class of half-BPS codimension-two defects labelled by embeddings $\rho:\slf(2)\to\gf$ \cite{Gaiotto:2009we}. The defect labelled by $\rho$ carries a global symmetry $\hhf \subset \gf$ that is the centralizer of the image $\rho$ in $\gf$.
+  
+These defects play a fundamental role in bridging six- and four-dimensional physics. Upon twisted compactification on a Riemann surface $\CC$, a $(2,0)$ theory will flow to an $\NN=2$ superconformal field theory in four dimensions. These are four-dimensional SCFTs of class $\SS$. The codimension-two defects appear in two different roles in this context: 
+%%%%%%
+\begin{enumerate}
+\item[(i)]If a defect fills the non-compact $\Rb^4$, and is thus located at a point on $\CC$, then its presence changes the four-dimensional theory. The resulting SCFT inherits the global symmetries of the defect.
+\item[(ii)]If instead a defect wraps $\CC$ and occupies a subspace $\Rb^2\subset\Rb^4$, then it gives rise to a codimension-two defect of the four-dimensional theory.
+\end{enumerate}
+%%%%%%
+The four-dimensional worldvolume of such a defect enjoys $\suf(2,2|2)$ superconformal invariance, and consequently comes with a protected chiral algebra of exactly the sort discussed in \cite{Beem:2013sza}. Consider the maximal defect operator in the theory of type $\gf$ (corresponding to the trivial embedding $\rho = {\rm id}$), which carries $\gf$ global symmetry with flavor central charge given by \cite{Chacaltana:2012zy}
+%%%%%%
+\begin{equation}\label{eq:defect_flavor_cc}
+k_{4d}=2h^\vee~,
+\end{equation}
+%%%%%%
+where $h^\vee$ is the dual Coxeter number of $\gf$. Using the dictionary of \cite{Beem:2013sza}, one sees that the chiral algebra supported on this defect will necessarily include as a subalgebra an affine $\gf$ current algebra at level
+%%%%%%
+\begin{equation}\label{eq:defect_flavor_cc_2d}
+k_{2d}=-h^\vee~.
+\end{equation}
+%%%%%%
+This is the \emph{critical level}, for which the Sugawara construction becomes singular, and consequently the current algebra is without stress tensor. The most economical possibility is that the chiral algebra associated to the SCFT living on the maximal defect is \emph{just} the current algebra at the critical level. An immediate check comes from another entry in the dictionary of \cite{Beem:2013sza}: the stress tensor of the protected chiral algebra arises from the $\suf(2)_R$ symmetry current of the four-dimensional theory, which in turn belongs to the same superconformal multiplet as the four-dimensional stress tensor. The SCFT living on the defect, however, is not expected to have a local stress tensor (and hence, by supersymmetry, there should be no $R$-symmetry current). This dovetails nicely with the absence of a stress tensor in the current algebra at the critical level. Taking inspiration from the AGT correspondence and its generalization \cite{Alday:2010vg} (see also \cite{Tachikawa:2011dz,Chacaltana:2012zy}) to scenario (ii), we further conjecture that the chiral algebra associated to the defect labelled by $\rho$ is the quantum Drinfeld-Sokolov reduction of type $\rho$ of the current algebra at the critical level.
+
+A quantitative check of our conjecture comes from an analysis of the protected spectrum of four-dimensional SCFTs of class $\SS$. By leveraging generalized S-duality and the existence of special limits where some of these theories admit Lagrangian descriptions, the general form for the superconformal index of class $\SS$ theories has been completely determined \cite{Gadde:2009kb, Gadde:2011uv,  Gaiotto:2012xa}. We may then hope to use this detailed knowledge to infer some properties of the mother $(2,0)$ theory and of its various defect operators. A salient feature of of the general formulae for the class $\SS$ index\footnote{For our purposes we should focus on the Schur limit of the index, which depends on a single superconformal fugacity $q$. According to the dictionary of \cite{Beem:2013sza}, the Schur index of the SCFT corresponds to the graded character ${\rm Tr}(-1)^Fq^{L_0}$ of the associated chiral algebra.} is the presence of factors $\hat \KK_\rho(q,\ba)$ that are naturally associated to codimension-two defects localized at punctures on $\CC$. (This is the configuration (i) mentioned above). Indeed for each puncture of type $\rho$ there is a puncture factor, $\hat \KK_\rho(q,\ba)$, which is a function of the superconformal fugacity $q$ and of the flavor fugacities $\ba$ of the global symmetry algebra $\hhf\subset\gf$. What's more, there are no other building blocks appearing in the class $\SS$ index that depend purely on local properties of the punctures. This strongly suggests that $\hat \KK_\rho(q,\ba)$ should be an intrinsic property of the codimension-two defect of type $\rho$. We may therefore suspect that $\hat \KK_\rho(q,\ba)$, once suitably normalized (see below), is the Schur index of the SCFT living on the defect of type $\rho$, which in turn is equal to the character of associated the chiral algebra. Under this assumption, our defect chiral algebra conjecture leads to a sharp prediction: $\hat \KK_\rho(q,\ba)$ must be the character of the irreducible vacuum module of the quantum Drinfeld-Sokolov reduction of the current algebra of type $\gf$ at the critical level. 
+
+Below, we prove this statement for maximal defects in the $A_{n}$ theories. For the $D_{n}$ and $E_n$ theories a completely analogous proof is possible using the results of \cite{Lemos:2012ph,Mekareeya:2012tn}. For non-trivial embeddings, one needs to take into account the effects of the quantum Drinfeld-Sokolov reduction on the character of the chiral algebra. A proof that the resulting expressions again agree with the corresponding puncture factors can be found in \cite{forthcoming_classS}.
+
+\subsection{The critical character}
+\label{subsec:critical_character}
+
+The irreducible vacuum character of an affine Lie algebra at the critical level has been shown to take the form \cite{Arakawa:2007aa}
+%%%%%%
+\begin{equation}\label{eq:chararakawa}
+\text{ch} L_\lambda = \frac{\sum_{\bar w \in \bar W}\text{sign}(\bar w)e^{\bar w(\lambda + \rho) - \rho}}{\prod_{\bar \alpha \in \bar \Delta_+}(1-q^{-\langle \lambda + \rho, \bar \alpha^\vee \rangle}) \prod_{\alpha \in \Delta_+^{\text{re}}} (1 - e^{-\alpha})}~.
+\end{equation}
+%%%%%%
+The notation here is standard in the mathematical literature, see \cite{Arakawa:2007aa} for a detailed explanation. Here $\lambda$ is the highest weight of the module, which we will take to be trivial, but the formula is actually valid for all cases where all but the zeroth Dynkin labels of $\lambda$ are non-negative integers.
+
+A comparison Eqn. \eqref{eq:chararakawa} to a suitably normalized puncture factor requires some rewriting. For $\lambda = 0$ we can use the Weyl denominator formula to simplify the numerator, and we can also write out the product of the real positive roots in the denominator. Recognizing that $\chi_{\text{adj}} = \sum_{\bar \alpha \in \bar \Delta_+} (e^{\bar \alpha} + e^{-\bar \alpha}) + r$ leads to the final form,
+%%%%%%
+\begin{equation}\label{eq:chararakawarewr}
+\text{ch} L_0(q,{\bf a})=\PE\left(  \frac{q}{1-q} \chi_{\text{adj}}({\bf a}) - \frac{r q}{1-q} +  \sum_{\bar \alpha \in \bar \Delta_+} q^{\langle \rho, \bar \alpha^\vee \rangle} \right)~.
+\end{equation}
+%%%%%%
+This equation is valid for any $\gf$.
+
+Let us now turn to the consider the factors $\hat \KK_{\rho}(q,\ba)$. In the $A_{n-1}$ theories the embeddings $\rho:\slf(2)\to\slf(n)$ are labelled by Young tableaux with $n$ boxes. We will be concerned with the trivial embedding, in which case the flavor symmetry is maximal and equal to $\slf(n)$. The corresponding Young tableau is $\Lambda = \mbox{\tiny$\yng(2)$} \ldots \mbox{\tiny$\yng(2)$}$. From Eqn. (6.9) of \cite{Gadde:2011uv}, one finds that
+%%%%%%
+\begin{equation}\label{eq:hatKKunnorm}
+\hat \KK_{\Lambda}(q,\ba) = \prod_{j,k=1}^{n} \PE\left( \frac{a_j a_k^{-1} q}{1-q} \right) = \PE\left( \frac{q}{1-q}  \chi_{\text{adj}}(\ba) + \frac{q}{1-q} \right)~,
+\end{equation}
+%%%%%%
+where the $n$ flavor fugacities $a_i$ correspond to the orthonormal basis of $A_{n-1}$ and satisfy $\prod_{i=1}^n a_i=1$. To obtain the above expression we have used the fact that the adjoint character for $A_{n-1}$ takes the form $\chi_{\text{adj}}(\ba) = \sum_{j,k = 1}^n a_j a_k^{-1} - 1$.
+
+Before we can compare this expression to Eqn. \eqref{eq:chararakawarewr}, we should consider its normalization. Reasoning based on the superconformal index only defines $\hat \KK_{\rho}(q,\ba)$ up to an overall $q$-dependent multiplicative factor. Our interpretation suggests a natural normalization, because the index of the trivial defect (\ie, no defect whatsover) should be identically equal to $1$. The trivial defect corresponds to the principal embedding, whose associated Young tableau is the dual tableau $\Lambda^t$, so the precise version of our claim is
+%%%%%%
+\begin{equation}\label{eq:precise_character_claim}
+\text{ch} L_0 = \frac{\hat \KK_{\Lambda}(q,\ba)}{\hat \KK_{\Lambda^t}(q)}~.
+\end{equation}
+%%%%%%
+The factor for the trivial puncture, $\hat \KK_{\Lambda^t}(q)$, is again easily determined from the results of \cite{Gadde:2011uv}. We find that%
+%%%%%%
+\footnote{Eqn. \eqref{eq:hatKKnorm} makes it clear that the null states that are subtracted from the Verma module are precisely those of the $W_n$ algebra. This is in fact a well-known result, for example it is an essential ingredient in the construction of Hecke eigensheaves using conformal field theory \cite{Frenkel:2005pa}.}
+%%%%%%
+\begin{equation}\label{eq:hatKKnorm}
+\frac{\hat \KK_{\Lambda}(q,\ba)}{\hat \KK_{\Lambda^t}(q)} = \PE\left( \frac{q}{1-q}  \chi_{\text{adj}}(\ba) - \frac{\sum_{i=2}^n q^i}{1-q} \right)~.
+\end{equation}
+%%%%%%
+Upon comparing \eqref{eq:hatKKnorm} and \eqref{eq:chararakawarewr} we see that the flavor fugacity dependence matches perfectly. Matching the extra $q$-dependent terms requires the relation
+%%%%%%
+\begin{equation}\label{eq:simple_A_identity}
+\sum_{\bar \alpha \in \bar \Delta_+} q^{\langle \rho, \bar \alpha^\vee \rangle} = \frac{n\, q - \sum_{i=1}^{n} q^i}{1-q}~,
+\end{equation}
+%%%%%%
+which is indeed a simple fact of life for the $A_{n-1}$ Lie algebras.

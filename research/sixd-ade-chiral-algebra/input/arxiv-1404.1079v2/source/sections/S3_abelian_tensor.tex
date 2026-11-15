@@ -1,0 +1,93 @@
+%!TEX root = ../6d_chiral.tex
+
+\section{The free tensor multiplet}
+\label{sec:abelian_case}
+
+Having established this basic machinery, let us consider the chiral algebra of the abelian $(2,0)$ theory. This is the theory of a free tensor multiplet, and so the chiral algebra can be constructed explicitly. The tensor multiplet lies in an ultra-short representation of type $\DD[0,0,0;1,0]$ that comprises a scalar, two Weyl fermions, and a two-form with self-dual field strength. The quantum numbers of these fields are summarized in Table \ref{Tab:free_tensor_fields}. 
+%%%%%%
+\medskip
+\begin{table}[h]
+\centering
+\begin{tabular}{c|c|c|c|c}
+Operator & ~~$\Delta$~~ & ~~$\sof(6)$~~ & ~~$\uspf(4)_R$~~ & ~~$\Lh_0 (\psi_{h.w.})$~~ \\[.3ex] 
+\hline
+$\Phi_{\bf I}$ 			& $2$		& $\bf1$		& $\bf5$	& 	$0$		\\[.3ex]
+$\lambda_{a\bA}$ 		& $\frac52$	& $\bf4$		& $\bf4$	& 	$\hf$	\\[.3ex]
+$\omega^+_{(ab)}$ 		& $3$		& $\bf10$		& $\bf1$	& 	$1$		\\[.3ex]
+\end{tabular} 
+\caption{Field content of the abelian tensor multiplet.\label{Tab:free_tensor_fields}}
+\end{table}
+\medskip
+%%%%%%
+Of these basic fields, the only one satisfying \eqref{eq:chirality_condition} is the $\uspf(4)$ highest-weight component of the scalar multiplet. In our conventions, this is the field
+%%%%%%
+\begin{equation}\label{eq:free_scalar_hw}
+\Phi_{h.w.}=\frac{\Phi_{\bOn}+i\Phi_{\bTw}}{\sqrt{2}}~.
+\end{equation}
+%%%%%%
+Other fields and $\uspf(4)_R$ descendants of the scalar have strictly positive eigenvalues under $\Lh_0$. The meromorphic operator associated to $\Phi_{h.w.}$ can be constructed using twisted translation in the plane as was described in \S\ref{sec:chiral_derivation}, leading to the following cohomology class,
+%%%%%%
+\begin{equation}\label{eq:twisted_scalar}
+\Phi(z)\colonequals \left[\tfrac{1}{\sqrt2}\left(\Phi_{\bOn}(z,\zb)+i\Phi_{\bTw}(z,\zb)\right) + \zb\Phi_{\bTh}(z,\zb)+\tfrac{\zb^2}{\sqrt2}\left(\Phi_{\bOn}(z,\zb)-i\Phi_{\bTw}(z,\zb)\right)\right]_{\qq}~.
+\end{equation}
+%%%%%%
+The singular part of the meromorphic $\Phi\times\Phi$ OPE follows directly from the free field OPE of the scalar fields. Specifically, if we normalize the six-dimensional operators to have canonical OPEs,
+%%%%%%
+\begin{equation}\label{eq:6d_abelian_OPE}
+\Phi_{\bf I}(x)\Phi_{\bf J}(y)\sim\frac{\delta_{\bf IJ}}{|x-y|^4}~,
+\end{equation}
+%%%%%%
+then the resulting chiral algebra OPE takes a familiar form,
+%%%%%%
+\begin{equation}\label{eq:abelian_OPE}
+\Phi(z)\Phi(w)\sim\frac{1}{(z-w)^2}~.
+\end{equation}
+%%%%%%
+This is the OPE of a $\uf(1)$ affine current,
+%%%%%%
+\begin{equation}\label{eq:twisted_current}
+\Phi(z) \leadsto J_{\uf(1)}(z)~.
+\end{equation}
+%%%%%%
+
+The other operators in the free theory that obey \eqref{eq:chirality_condition} are just the normal ordered products of holomorphic derivatives in the chiral algebra plane of $\Phi_{h.w.}$. These map in the obvious way to composites of the $\uf(1)$ current in the chiral algebra, \eg,
+%%%%%%
+\begin{equation}\label{eq:twisted_abelian_operators}
+\NO{\,(\partial_{12}^{k_1}\Phi_{h.w.})(\partial_{12}^{k_2}\Phi_{h.w.})(\partial_{12}^{k_3}\Phi_{h.w.})\,}\leadsto (\partial^{k_1}J_{\uf(1)}(\partial^{k_2}J_{\uf(1)}(\partial^{k_3}J_{\uf(1)})))~.
+\end{equation}
+%%%%%%
+The chiral algebra of the abelian $(2,0)$ theory is therefore precisely a $\uf(1)$ affine current algebra.
+
+It is worthwhile to take a moment to understand the appearance of Virasoro symmetry. In four dimensions, Virasoro symmetry of the chiral algebra followed from the presence of a stress tensor in four dimensions. In six dimensions, we again find that Virasoro symmetry comes for free with the six-dimensional stress tensor multiplet. The six-dimensional stress tensor lies in a short representation of type $\DD[0,0,0;2,0]$, in which the stress tensor is a level-four descendant. The superconformal primary is a dimension four scalar transforming in the ${\bf 14}$ of $\uspf(4)$. In the case of the free theory, this primary is the symmetric traceless bilinear of scalar fields,
+%%%%%%
+\begin{equation}\label{eq:stress_tensor_primary}
+\OO^{(\bf14)}_{\bf IJ} \colonequals\NO{\Phi_{({\bf I}}\Phi_{{\bf J})}}~.
+\end{equation}
+%%%%%%
+As a half-BPS operator, the highest weight state of $\OO^{(\bf14)}_{\bf IJ}$ obeys \eqref{eq:chirality_condition}, and upon mapping to the chiral algebra this is identified with the un-normalized Sugawara operator in the $\uf(1)$ affine current algebra,
+%%%%%%
+\begin{equation}\label{eq:twisted_sugawara}
+[u^{\bf I}(\bar z) u^{\bf J}(\bar z)\OO^{(\bf14)}_{\bf IJ}(z,\bar z)]_\qq~\equalscolon~O^{(\bf14)}(z) \leadsto S(z)~\colonequals~(J_{\uf(1)}J_{\uf(1)})(z) ~.
+\end{equation}
+%%%%%%
+If we further canonically normalize this operator as $T(z) \colonequals \hf S(z)$, then direct computation leads to the standard OPE of a holomorphic stress tensor in two dimensions,
+%%%%%%
+\begin{equation}\label{eq:stress_tensor_OPE}
+T(z)T(0)\sim \frac{1/2}{z^4}+\frac{2T(0)}{z^2}+\frac{\partial T(0)}{z}~,
+\end{equation}
+%%%%%%
+where the Virasoro central charge is that of a $\uf(1)$ current algebra, namely $c_{2d}=1$. As was the case in four dimensions, we see that although the holomorphic stress tensor in the chiral algebra arises from the stress tensor multiplet in six dimensions, it corresponds to an operator in that multiplet which is \emph{not} the six-dimensional stress tensor itself.
+
+This evaluation of the chiral algebra central charge for the abelian theory is useful since it determines for us the constant of proportionality between the two-dimensional and six-dimensional central charges. Recall that the Weyl anomaly of a $(2,0)$ theory takes the form \cite{Deser:1993yx}
+%%%%%%
+\begin{equation}\label{eq:weyl_anomaly}
+\AA_{6d}=aE_6+c_1I_1+c_2I_2+c_3I_3+\text{scheme dependent}~,
+\end{equation}
+%%%%%%
+where $E_6$ is the Euler density and $I_{1,2,3}$ are certain Weyl invariants whose precise form is unimportant for our purposes. The ratios of the two- and three-point functions of stress tensor multiplets in the $(2,0)$ theories are fixed in terms of the coefficients $c_i$ of the Weyl invariants, and these constants in turn have their ratios fixed by supersymmetry \cite{Bastianelli:2000hi}. There will therefore exist a universal constant of proportionality between $c_{2d}$ and any one of the $c_i$ that follows from supersymmetry and therefore holds for any choice of $\gf$. Having determined this constant in the abelian theory, the same result will necessarily hold for any $(2,0)$ theory. We have the general result
+%%%%%%
+\begin{equation}\label{eq:central_charge_proportionality}
+\frac{c_{2d}(\gf)}{c_{i}(\gf)}=\frac{1}{c^{tens}_{i}}~.
+\end{equation}
+%%%%%%
+This relation will prove useful in the discussion of the non-abelian theories to come. Notice that, in contrast with the four-dimensional case, the central charge of the chiral algebra of the $(2,0)$ theories is always positive.
