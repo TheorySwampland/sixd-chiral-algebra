@@ -72,6 +72,8 @@ There is also a concrete conformal obstruction to identifying this map with the 
 
 The next substantive task along this route is to construct a supersymmetric deformation or filtration that preserves the relevant differential and makes the proposed symbol assignment well defined on null classes. Treating the tensor-branch effective theory as an automatic restriction of the ultraviolet chiral algebra would assume this missing step.
 
+The later [Poincaré tensor map](poincare-tensor-map.md) supplies a preserved Poincaré differential with the same harmonic space and an explicit mechanism for primitive-operator matching. It bypasses the special-conformal-charge obstruction above, while leaving the comparison of products and the map on completed local-observable complexes to be constructed.
+
 ## Failure of the naive invariant jet replacement
 
 Another tempting replacement is

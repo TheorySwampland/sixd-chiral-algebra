@@ -82,3 +82,5 @@ The physical existence of the map is not automatic. The fixed $\mathbb Q_\chi$ i
 ## Next step
 
 The most focused physical target is an exact operation on local operators that produces the differential-symbol map or an actual $\mathcal W$ embedding. A full derivation of protected half-BPS correlators could also construct the embedding, provided reconstruction controls the physical null space and the adjoint on the generated subalgebra. For exceptional type, an all-degree derivation of the special elliptic-genus identities remains an additional independent spectral target.
+
+The subsequent [Poincaré tensor map](poincare-tensor-map.md) bypasses the conformal-supercharge obstruction with a preserved Poincaré charge, and [the special-mass index argument](exceptional-index-identity.md) reduces the exceptional identity to a regulated supersymmetric pairing or pole cancellation. The low-rank conditional identification now extends to [A3](rank-three-closure.md), using only the indicated Casimir-product independence in addition to the exact character and mathematical W4 input.

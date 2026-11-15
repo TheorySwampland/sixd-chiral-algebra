@@ -42,11 +42,30 @@ def reflection_character(cutoff: int) -> list[int]:
     return [(positive + negative) // 2 for positive, negative in zip(ordinary, signed)]
 
 
+def filtered_character(degrees: list[int], cutoff: int) -> list[dict[int, int]]:
+    """Count candidate monomials by weight and maximal additive R degree."""
+    coefficients = [dict() for _ in range(cutoff + 1)]
+    coefficients[0][0] = 1
+    for degree in degrees:
+        for weight in range(degree, cutoff + 1):
+            for total in range(weight, cutoff + 1):
+                for r_degree, multiplicity in coefficients[total - weight].items():
+                    output_degree = r_degree + degree
+                    coefficients[total][output_degree] = (
+                        coefficients[total].get(output_degree, 0) + multiplicity
+                    )
+    return [dict(sorted(row.items())) for row in coefficients]
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("family", choices=["A", "D", "E"])
     parser.add_argument("rank", type=int)
     parser.add_argument("--cutoff", type=int, default=12)
+    parser.add_argument(
+        "--r-filtration", action="store_true",
+        help="also count candidate monomials by additive generator R degree",
+    )
     args = parser.parse_args()
     if args.cutoff < 0:
         parser.error("cutoff must be nonnegative")
@@ -63,6 +82,8 @@ def main() -> None:
     }
     if args.family == "A" and args.rank == 1:
         result["naive_invariant_jet_character"] = reflection_character(args.cutoff)
+    if args.r_filtration:
+        result["candidate_r_filtration"] = filtered_character(degrees, args.cutoff)
     print(json.dumps(result, indent=2))
 
 
