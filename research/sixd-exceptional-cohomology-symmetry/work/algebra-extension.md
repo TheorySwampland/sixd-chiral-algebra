@@ -1,0 +1,199 @@
+# Algebraic extension
+
+Status: exploratory result, 2026-11-15. The reduction and obstruction below have complete algebraic arguments. They do not decide whether the exact interacting ADE cohomology admits the required action. No independent review has been performed.
+
+## Source
+
+* The fixed embedding is specified in [Raghavendran–Williams, §3.2.1](../input/arxiv-2210.07910v1/source/index.tex).
+* [Kac–Rudakov II, arXiv:math-ph/0012050v1](https://arxiv.org/pdf/math-ph/0012050v1), §1 and Theorem 1.2, gives the grading, generators, induced modules, and four degeneracy loci.
+* [Kac–Rudakov III, arXiv:math-ph/0310045v1](https://arxiv.org/pdf/math-ph/0310045v1), §1–2 and its main classification, completes the singular-vector analysis used by that classification.
+* [Bhattacharya–Bhattacharyya–Minwalla–Raju, arXiv:0801.1435v2](https://arxiv.org/pdf/0801.1435v2), §3.5–3.6, identifies the residual representation associated with each six-dimensional short multiplet. The charge dictionary and its physical use are a separate route.
+
+## Grading
+
+Write \(E_{\mathrm{pol}}=\bigoplus_{j\geq-2}E_j\) for the polynomial subalgebra and \(\mathfrak s=\mathfrak{osp}(6|2)\) for the specified embedded subalgebra. With \(D_{\mathrm{geom}}=\sum_i z_i\partial_i\), the grading operator is \(2D_{\mathrm{geom}}\). The pieces shared by \(E\) and \(\mathfrak s\) are
+
+\[
+E_{-2}=\mathfrak s_{-2}=\langle\partial_1,\partial_2,\partial_3\rangle,
+\qquad
+E_{-1}=\mathfrak s_{-1}=\mathbb C^3\otimes\mathbb C^2,
+\]
+
+\[
+E_0=\mathfrak s_0=\mathfrak{sl}_3\oplus\mathfrak{sl}_2\oplus\mathbb C D_{\mathrm{geom}}.
+\]
+
+The first difference is
+
+\[
+E_1=\left(\Lambda^2\mathbb C^3\oplus\operatorname{Sym}^2\mathbb C^3\right)\otimes\mathbb C^2,
+\qquad
+\mathfrak s_1=\Lambda^2\mathbb C^3\otimes\mathbb C^2.
+\]
+
+Thus the extra generators can be taken to be the twelve symmetric linear odd forms. Together with \(\mathfrak s\), they generate \(E_{\mathrm{pol}}\).
+
+In Kac–Rudakov notation, \(Y=\frac23D_{\mathrm{geom}}\), and \(\operatorname{ad}(3Y)\) has eigenvalue \(j\) on \(E_j\). Their top representation is \(F(p,q;r;y)\), where \(p,q\) are \(\mathfrak{sl}_3\) Dynkin labels, \(r\) is the \(\mathfrak{sl}_2\) Dynkin label, and \(Y\) acts by \(y\).
+
+## Induction reduction
+
+Let \(F\) be a finite-dimensional \(E_0\)-module, and let every strictly positive degree act trivially on \(F\). Define
+
+\[
+M_E(F)=U(E_{\mathrm{pol}})\otimes_{U(E_{\geq0,\mathrm{pol}})}F,
+\qquad
+M_{\mathfrak s}(F)=U(\mathfrak s)\otimes_{U(\mathfrak s_{\geq0})}F.
+\]
+
+The natural \(\mathfrak s\)-map \(M_{\mathfrak s}(F)\to M_E(F)|_{\mathfrak s}\) is an isomorphism. Indeed, PBW identifies both underlying vector spaces with
+
+\[
+U(E_{-2}\oplus E_{-1})\otimes F.
+\]
+
+The map induced by the common top is the identity on these PBW monomials. Therefore every residual generalized Verma module has a canonical exceptional extension. In particular, irreducible residual modules that are already generalized Verma modules cause no extension obstruction.
+
+Now let \(V=M_{\mathfrak s}(F)/N\), where \(F\) occupies the maximal \(Y\)-eigenspace and all other eigenvalues are smaller. Any exceptional action on this same isolated module must annihilate \(F\) with \(E_{>0}\): a positive-degree element would otherwise produce a larger \(Y\)-eigenvalue. Its action is consequently forced by induction. Hence
+
+\[
+V\text{ admits an }E\text{ extension}
+\quad\Longleftrightarrow\quad
+N\text{ is stable under the canonical }E\text{ action on }M_E(F).
+\]
+
+When it exists, this extension is unique under the stated isolated-top assumption. Since \(N\) is already \(\mathfrak s\)-stable, it is enough to test the twelve symmetric odd generators. This is a statement about an entire null submodule, not just one numerical character.
+
+For a general direct sum, one must initially allow exceptional generators to mix distinct residual summands. Under complete reducibility and the discrete bounded-below grading present in the physical problem, the filtration argument below eliminates this possible escape.
+
+## Semisimple reduction
+
+Assume \(V\) is completely reducible under \(\mathfrak s\), each irreducible constituent has a finite-dimensional top and is generated from it by the common negative part, and the top values of \(D=-D_{\mathrm{geom}}\) form a bounded-below discrete set with finitely many levels below any fixed value. Then
+
+\[
+V\text{ admits an exceptional extension}
+\quad\Longleftrightarrow\quad
+\text{every occurring residual irreducible type admits one}.
+\]
+
+For necessity, choose a compact irreducible top \(F\) in the minimal occupied \(D\)-level. All positive-degree exceptional modes annihilate it, since they lower \(D\). PBW now shows that its exceptional cyclic module is exactly its residual cyclic module:
+
+\[
+U(E_{\mathrm{pol}})F=U(E_{<0})F=U(\mathfrak s)F.
+\]
+
+Residual complete reducibility implies that this cyclic module is an irreducible residual module: in a semisimple module generated by a single irreducible top, the top can generate only its corresponding diagonal copy of one irreducible type. Hence that copy is exceptional-stable and individually extends. Remove the sum of all residual summands whose top lies in this minimal level. The quotient remains residual-semisimple and bounded below. Repeating reaches any prescribed finite top level after finitely many steps. Each residual constituent therefore inherits an exceptional extension in the corresponding quotient layer, even if the original exceptional action mixed different levels.
+
+For sufficiency, choose one extension for each occurring residual irreducible type and act diagonally on its multiplicity space, with the physical parity. The algebraic direct sum is preserved. Smoothness follows componentwise, because each vector has only finitely many nonzero summands.
+
+This reduction is an original argument developed during the exploration. Its assumptions must be checked in the physical realization; finite-dimensional energy eigenspaces alone, without a discrete lower-bounded grading and residual complete reducibility, would not justify the induction. It shows that physical multiplicities matter only through whether an obstructed type occurs, once those assumptions hold.
+
+## Explicit quotient obstruction
+
+There is no automatic extension theorem for arbitrary residual highest-weight quotients. The following counterexample is purely algebraic and has not been identified with a physical ADE cohomology sector.
+
+Use the five-coordinate realization \(x_1,x_2,x_3,x_4,x_5\) and \(d_{ij}=dx_i\wedge dx_j\), and set
+
+\[
+d_1^+=d_{14},\qquad
+e_0=x_3d_{25}-x_2d_{35}+2x_5d_{23},\qquad
+e'_0=x_3d_{35}.
+\]
+
+The generator \(e_0\) belongs to \(\mathfrak s_1\); \(e'_0\) belongs to the additional symmetric odd component. The brackets are
+
+\[
+[e_0,d_1^+]=\frac23h_1+\frac13h_2-h_3-Y,
+\qquad
+[e'_0,d_1^+]=f_2,
+\]
+
+where \(f_2=x_3\partial_2\) is the second simple lowering operator of \(\mathfrak{sl}_3\).
+
+Take a compact highest vector \(v\in F(p,q;r;y)\) with \(q>0\) and
+
+\[
+y=\frac{2p+q}{3}-r.
+\]
+
+The vector \(s=d_1^+v\) is compact highest and is killed by \(e_0\). Because \(e_0\) generates \(\mathfrak s_1\) under compact raising operators, all of \(\mathfrak s_1\) kills \(s\); its odd brackets also imply \(\mathfrak s_2s=0\). Thus \(s\) is a residual singular vector. Its generated submodule \(N=U(\mathfrak s)s\) is proper, since it has strictly smaller \(Y\)-weights than the original top.
+
+In the nonzero quotient \(M_{\mathfrak s}(F)/N\), an exceptional extension would force \(e'_0v=0\). Applying \(e'_0\) to the null relation gives
+
+\[
+0=e'_0(d_1^+v)=f_2v.
+\]
+
+But \(f_2v\neq0\) because \(q>0\), and \(f_2v\) remains in the original top, which \(N\) does not meet. This is a contradiction. The argument does not assume unitarity and therefore establishes no physical counterexample by itself.
+
+## Scalar quotient obstruction
+
+There is also an explicit obstruction for a scalar compact top, at the middle of the three residual scalar shortening values. Let \(F=F(0,0;r;-r-1)\), with \(r\geq0\), and let \(v\) be its \(\mathfrak{sl}_2\)-highest vector. Then
+
+\[
+s=d_1^+d_2^+v
+\]
+
+is a compact highest vector with labels \((0,1;r+2)\). In addition to the brackets above, use
+
+\[
+[e_0,d_2^+]=f_1,\qquad
+[e'_0,d_2^+]=-f_{12},\qquad
+[h_0,d_2^+]=-d_2^+,
+\]
+
+where \(h_0=[e_0,d_1^+]\), \(f_1=x_2\partial_1\), and \(f_{12}=x_3\partial_1\). Since the compact top is \(\mathfrak{sl}_3\)-scalar,
+
+\[
+e_0s=h_0d_2^+v-d_1^+f_1v=(-r-y-1)d_2^+v=0.
+\]
+
+As before, compact raising and odd brackets show that \(\mathfrak s_{>0}s=0\). Thus \(s\) is a null vector in the irreducible residual quotient. But
+
+\[
+e'_0s=f_2d_2^+v+d_1^+f_{12}v=d_3^+v.
+\]
+
+The last vector survives the irreducible residual quotient. Otherwise compact raising would also kill \(d_1^+v\), whereas \(e_0d_1^+v=(-r-y)v=v\) would then kill the nonzero top. Therefore this scalar residual irreducible admits no exceptional extension.
+
+In the physical charge dictionary \(D=-3y/2\), this obstruction is at \(D=3(r+1)/2\). The scalar short six-dimensional multiplet with orthogonal \(\operatorname{Spin}(5)\) highest weights \((k,k_1)\) has residual \(D=3k\) and \(r=2k_1\). Thus the obstruction applies precisely when \(k-k_1=1/2\). The superconformal representation classification permits this weight, but its occurrence in an interacting ADE theory has not been established here. Possible exclusion by the global form of the Lorentz and R-symmetry group is a physical question, not a consequence of the complex Lie superalgebra alone.
+
+Subject to the semisimple-reduction assumptions, mixing with other residual modules cannot rescue this type if it occurs. This is a conditional obstruction to the question, not yet a counterexample.
+
+## Degeneracy filter
+
+The Kac–Rudakov exceptional induced module is reducible precisely on these four families:
+
+| Family | Top | Hypercharge |
+| --- | --- | --- |
+| A | \(F(p,0;r;y)\) | \(y=2p/3-r\) |
+| B | \(F(p,0;r;y)\) | \(y=2p/3+r+2\) |
+| C | \(F(0,q;r;y)\) | \(y=-2q/3-r-2\) |
+| D | \(F(0,q;r;y)\) | \(y=-2q/3+r\) |
+
+This gives a quick necessary condition for a proper irreducible residual quotient with an isolated top to extend: its top must lie on this list. Otherwise \(M_E(F)\) is simple, so its nonzero proper residual null submodule cannot be exceptional-stable. Being on the list is not sufficient without comparing the actual null submodule.
+
+## Formal topology
+
+Suppose \(V\) is an algebraic direct sum of eigenspaces of \(D=-D_{\mathrm{geom}}\), bounded below by \(d_0\), and carries a polynomial exceptional action extending the specified Cartan action. A homogeneous \(x\in E_j\) satisfies
+
+\[
+\rho(x)V_d\subseteq V_{d-j/2}.
+\]
+
+Consequently \(E_jV_d=0\) for \(j>2(d-d_0)\). A formal element \(\sum_{j\geq-2}x_j\) therefore acts on each vector by a finite sum. This defines the unique smooth extension to the formal algebra: continuity and the Lie identity follow by truncating the two formal inputs beyond the finitely many degrees that can affect the chosen vector and its finitely many intermediate images.
+
+The explicit Taylor bound follows from the three coefficient types. A vector field with coefficients of order \(m\) has degrees at least \(2m-2\); an \(\mathfrak{sl}_2\)-valued function has degrees at least \(2m\); an odd twisted one-form has degrees at least \(2m-1\). Thus
+
+\[
+m>d-d_0+1\quad\Longrightarrow\quad F^mE\cdot V_d=0.
+\]
+
+For a vector with finitely many \(D\)-components, use the largest occupied \(d\). The argument requires no completion of the state space and proves the exact smoothness convention in the question.
+
+If \(d_0=0\), the vacuum has \(D=0\), and \(\mathfrak s\) kills it, the extra positive-degree generators also kill it because they lower \(D\). Since these generators and \(\mathfrak s\) generate the algebra, the vacuum condition follows as well.
+
+The physical identification and lower bound for \(D\) must be supplied from the charge conventions. This route does not infer them merely from finite physical energy. With that input established, formal smoothness and vacuum invariance introduce no further obstruction beyond the polynomial extension problem.
+
+## Remaining task
+
+The subsequent [residual-shortening calculation](residual-shortening.md) classifies every physical residual type, and [the free tensor construction](free-tensor-construction.md) supplies every compatible shortened quotient. The physical semisimplicity assumptions are established in [topology reduction](topology-reduction.md#residual-complete-reducibility). The remaining problem is now physical: establish or refute transverse Schur neutrality for every D/E theory. See [the report](../output/report.md) for the resulting criterion and type-A argument.
