@@ -1,20 +1,67 @@
-# Exceptional extension and transverse Schur spin
+# Exceptional action on exact holomorphic cohomology
 
-Research date: 2026-11-15. Status: initial exploration; the all-ADE proposition is not yet settled. The algebraic arguments below are new results of this exploration and await independent review.
+Research date: 2026-11-15. Status: an affirmative argument for all simple interacting ADE theories has been obtained. The result and the new arguments below await independent review.
 
 ## Result
 
-The representation-only extension problem admits a much smaller spectral formulation:
+The proposition in [Physics Atlas #92](../input/92-sixd-exceptional-cohomology-symmetry.md) holds under the exact unitary SCFT and radial-quantization framework specified there. For every simple ADE theory, regular holomorphic modes of the physical stress multiplet give a parity-preserving action of the polynomial exceptional algebra on the exact \(Q_{\mathrm{hol}}\)-cohomology. It extends uniquely to a smooth action of the formal \(E(3|6)\), restricts to the specified residual action, and annihilates the vacuum.
+
+The argument uses published stress-multiplet OPE selection rules, the uniqueness of its superspace three-point structure, and the actual free exceptional current realization. Its new step is a grading bound that makes those inputs sufficient for the **binary regular-mode action** on every physical cohomology class. No all-ADE index formula, tensor-branch comparison, interacting holographic complex, or principal \(W\)-algebra identification is assumed.
+
+The earlier representation-theoretic route also establishes the criterion
 
 > Under the unitary radial-quantization assumptions of the question, the prescribed smooth \(E(3|6)\) action exists if and only if every Schur operator is a singlet of the transverse \(SU(2)\).
 
-The proof uses the established exceptional action on a free tensor multiplet as an auxiliary representation, the classification of six-dimensional short multiplets, and the exceptional induced-module degeneracy theorem. It does not identify an interacting theory with a free theory or a proposed holographic complex. It also does not assume the principal \(W\)-algebra identification.
+This criterion now gives transverse Schur neutrality as a consequence of the direct construction, rather than leaving it as an unresolved premise for types D and E. Its separate proof and the type-A index comparison remain useful independent descriptions of the result; neither is needed to close the direct all-ADE argument.
 
-For type \(A\), the fully refined Schur-index result of Beem–Rastelli–van Rees supplies the required singlet condition. Combined with the construction below, this gives an affirmative answer for the interacting \(A_n\) series, subject to the cited physical index input. The proof has not been independently reviewed.
+The conclusion concerns the representation-only statement. A full interacting quantum current or factorization-algebra map requires additional higher identities and is not proved here.
 
-For types \(D\) and \(E\), this exploration has not yet established the fully refined singlet condition. An unrefined Casimir-product index alone does not establish it. Thus the original universal quantifier over all simple ADE theories remains open in this record. No actual ADE counterexample has been found.
+## Direct construction
 
-## Proof structure
+### Physical mode
+
+The stress multiplet has holomorphic cohomology generators \(J,\Psi,T\) of grading \(D=3,7/2,4\), with respectively three even, six odd, and three even components. Use the original Poincaré supercharges to form their antiholomorphic descendants. For a holomorphic polynomial \(f\), the two-step descendant defines a mode on an arbitrary physical class:
+
+\[
+\mathsf M_f(A)[B]
+=\left[\oint_{S^5}d^3z\,f(z)A^{(0,2)}(z)B(0)\right].
+\]
+
+The residue normalization and component identification are fixed to the Ward-normalized free exceptional realization. This includes the standard half-density convention. A monomial mode has grading
+
+\[
+D\bigl(\mathsf M_{z^\alpha}(A)B\bigr)
+=D_A+D_B-3-|\alpha|.
+\tag{1}
+\]
+
+Descent makes the operation well-defined on exact \(Q\)-cohomology. Applying descent and Stokes to the nested linking cycles of three separated points gives the binary super-Jacobi identity with **any** third physical operator. Extracting its coefficients gives the ordinary mode commutator formula. Thus closure of the current brackets determines an action on the whole cohomology, without assuming that the stress subspace generates all operators. [The stress-mode derivation](../work/stress-mode-route.md) includes the mixed identity, its signs, and finite-energy control.
+
+### Closed binary bracket
+
+Equation (1) restricts a bracket of basic stress generators to \(D\leq5\). The exact stress self-OPE selection rule allows, beyond identity and stress, only multiplets whose lowest harmonic degree is at least six; long multiplets have no holomorphic cohomology. Its additional low-degree higher-spin tower is absent in an interacting theory. Hence the exact binary bracket closes on the stress multiplet and identity. The complete degree table and the use of the selection rule for all superdescendants are in [stress OPE closure](../work/stress-ope-closure.md).
+
+The superspace three-point function of three stress multiplets has one structure. Physical stress and R-current Ward normalization fixes its coefficient relative to the stress two-point function. Therefore the stress projection of every secondary bracket is universal and equals the corresponding free-tensor projection.
+
+The free quantum current map identifies this field-valued bracket with the exceptional bracket, modulo exact terms and the identity. This is stronger than an equality of selected charges on a free Fock space: preservation of the binary product by the current map excludes an independent higher-spin field contribution. The [current identification](../work/stress-current-identification.md) gives the actual \(J,\Psi,T\) images, shows that \(T\) is a supersymmetry descendant of \(J\), and treats possible quantum corrections. It supplies the precise bridge used in the free-to-interacting comparison.
+
+### Representation and formal completion
+
+Combine the universal exact bracket with the mixed Jacobi identity. Smearing its vector, current, and odd components defines
+
+\[
+\rho_{\mathfrak g,\mathrm{pol}}:
+E(3|6)_{\mathrm{pol}}\longrightarrow
+\operatorname{End}_{\mathbb C}(H_{\mathfrak g}).
+\]
+
+Identity-valued field-bracket terms give no projective correction: every regular secondary mode of the identity is zero. The constant translations, constant R currents, projective vector fields, and specified constant and antisymmetric linear odd modes are the physical residual Ward charges. Thus the restriction is the fixed \(\rho_{\mathrm{res}}\), with the required normalization and physical parity.
+
+Positivity gives \(D\geq3H/4\geq0\), and each fixed \(D\) sector is finite-dimensional. Formula (1) therefore maps each finite-energy vector into the same algebraic direct sum. Every Taylor tail of order \(m\) annihilates a vector of largest occupied degree \(d\) when \(m-1>d\). The polynomial action consequently extends uniquely to formal Taylor series, with no completion of the state space. Regular modes fix the vacuum. The full argument is in [topology reduction](../work/topology-reduction.md).
+
+The construction uses only stress data and exact original supersymmetry. It is uniform across simple ADE theories and requires no assumption on their unknown cohomology multiplicities.
+
+## Representation-theoretic criterion
 
 ### Grading and decomposition
 
@@ -60,16 +107,27 @@ The four incompatible families have nonzero transverse \(SU(2)\) highest weights
 
 At fixed transverse \(SU(2)\) type, spin statistics fixes the physical parity. Consequently opposite parities cannot cancel that type out of the refined Schur index. Independence of the transverse fugacity is sufficient to establish neutrality. This is why the fully refined index can be used here even though a general unrefined index does not determine the exact cohomology module. The [spectral route](../work/spectral-route.md) supplies the charge dictionary, source locators, and the correction of a source typo in the B-family character.
 
-## Physical scope
+## Source and alternative route
 
-Beem–Rastelli–van Rees, [*W Symmetry in six dimensions*, Section 4.1 and Appendix D](https://arxiv.org/abs/1404.1079v2), explicitly establish transverse Schur neutrality for the type-A index, including removal of the free center-of-mass tensor. This is the input used for the type-A conclusion above. Only the symmetry refinement and its absence of cancellation are used; the detailed \(W\)-algebra product is unnecessary.
+The direct proof uses Beem–Lemos–Rastelli–van Rees, [*The (2,0) superconformal bootstrap*, Sections 2.3–2.4](https://arxiv.org/abs/1507.05637v1), for superspace uniqueness and stress self-OPE selection. It uses Saberi–Williams, [*Exceptional symmetry in six-dimensional superconformal quantum field theory*, Section 4.4 and Proposition 5.5](https://brianrwilliams.github.io/papers-for-website/e36.pdf), for the actual abelian field-valued current map. Neither reference is claimed to state the all-ADE conclusion proved by combining them here.
 
-The same paper presents the D/E formulas as predictions. Later ADE index literature inspected in [the spectral route](../work/spectral-route.md) gives additional A/D calculations and exceptional checks, but the inspected unrefined expressions do not by themselves prove the required transverse neutrality. A separate [global-form route](../work/global-form-route.md) addresses the spinorial scalar obstruction and its limits; a center selection rule alone would not exclude every spinful B/C family.
+Beem–Rastelli–van Rees, [*W Symmetry in six dimensions*, Section 4.1 and Appendix D](https://arxiv.org/abs/1404.1079v2), independently establishes transverse Schur neutrality for the type-A index, including removal of the free center-of-mass tensor. The earlier type-A argument used only that refinement and absence of cancellation, without needing the detailed \(W\)-algebra product.
 
-The [action route](../work/action-route.md) remains a second possible route to the original goal: exact interacting Ward identities for regular exceptional modes would construct the representation directly. The available local-background algebra calculation and free quantum action do not alone supply those interacting identities.
+The same paper presents the D/E formulas as predictions. The [type-D calculation](../work/type-d-index.md) retains the transverse refinement through the sphere integral and isolates the additional instanton premise of that index route. The [tensor-branch route](../work/tensor-branch-route.md) proves useful conditional comparison lemmas but does not produce a faithful comparison for the exact theory. The [locality route](../work/locality-route.md) gives an explicit VOA countermodel to a weaker absence-of-currents argument, and [the spin-charge route](../work/spin-charge-route.md) explains why a center condition alone removes only part of the obstruction. These are preserved as alternative or unsuccessful routes, not as missing premises of the direct proof.
 
-## Continuation
+The original [action-route note](../work/action-route.md) correctly identifies the missing implication in an argument based only on background covariance. The direct construction supplies the required binary Ward action through separated-point descent, stress OPE closure, and universal normalization; it does not assume the stronger interacting background coupling.
 
-The next decisive task is to establish or disprove transverse Schur neutrality for every D/E theory with the refinement retained. A proof would complete the representation-only problem by the reduction above. A verified nonzero spinful Schur sector in any simple ADE theory would refute it through an explicit residual-module obstruction.
+## Requirement check
 
-The original input, topology, vacuum requirement, physical parity, and exact finite-energy state space have all been retained. Neither the all-ADE conclusion nor a full quantum current action is claimed here.
+| Requirement in the question | Evidence in the construction |
+| --- | --- |
+| Every simple ADE theory | The exact interacting stress selection rule and Ward normalization are independent of ADE type. |
+| Exact physical cohomology, with nulls removed | The action is defined by descendants and OPEs of physical operators and passes to their exact \(Q\)-cohomology. |
+| Algebraic finite-energy direct sum | The nonnegative discrete \(D\) grading, finite degree sectors, and (1) keep every image in that sum. |
+| Parity-preserving Lie-superalgebra representation | Two-step descent is even, and the mixed super-Jacobi identity yields the mode commutator on arbitrary classes. |
+| Specified residual restriction | The low polynomial modes are the Ward-normalized residual charges in the fixed free-current coordinate convention. |
+| Vacuum annihilation | Regular residue modes of a current acting on the vacuum have no singular insertion; equivalently use the nonnegative grading and residual invariance. |
+| Smooth formal Taylor action | \(F^mE\,v=0\) for \(m>1+d_{\max}(v)\); formal action is the unique finite truncation on each vector. |
+| No unintended stronger claim | Higher current identities, a punctured-mode extension, and a full interacting factorization-algebra map are not asserted. |
+
+All requested representation properties are accounted for. The resulting affirmative proof is ready for the separately assigned independent review contemplated by the research entry.

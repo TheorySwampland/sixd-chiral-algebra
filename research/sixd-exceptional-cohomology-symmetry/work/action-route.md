@@ -2,6 +2,8 @@
 
 Status: exploratory reduction, 2026-11-15. This route does not establish or refute Physics Atlas #92.
 
+Subsequent result: [the direct stress-mode argument](../output/report.md) supplies the binary Ward action isolated below by using exact stress OPE selection, universal three-point normalization, and separated-point descent. It does not rely on the stronger interacting background-coupling premise whose gap this note records.
+
 ## Finding
 
 The available local-symmetry calculation identifies the candidate acting algebra. It does not by itself construct its action on the exact interacting ADE state space specified in the question. A quantum Ward-action theorem would bridge this gap. The representation-only formulation permits a weaker bridge than a complete current or factorization-algebra construction, but the weakened bridge still needs proof.

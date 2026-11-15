@@ -1,6 +1,6 @@
 # Spectral route
 
-Research date: 2026-11-15. This note separates exact consequences of superconformal representation theory from proposed descriptions of interacting cohomology. The full statement in [the problem](../input/92-sixd-exceptional-cohomology-symmetry.md) remains undecided here.
+Research date: 2026-11-15. This note separates exact consequences of superconformal representation theory from proposed descriptions of interacting cohomology. The independent index route recorded here retains a D/E input gap. The later [direct stress-mode argument](../output/report.md) settles the representation-only statement without that index premise, awaiting independent review.
 
 ## Positive grading
 
