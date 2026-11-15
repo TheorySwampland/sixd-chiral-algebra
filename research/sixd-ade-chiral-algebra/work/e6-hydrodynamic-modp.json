@@ -1,0 +1,3778 @@
+{
+  "bracket_convention": "{u_i_lambda u_j}=metric[i,j](u)*lambda+sum_k connection[i,j][k](u)*D(u_k)",
+  "coefficient_storage": "Each coefficient list follows monomial_basis[str(weight)]; empty lists are zero.",
+  "connection": {
+    "12,12": [
+      {
+        "coefficients": [
+          5016,
+          21971,
+          238955,
+          244442,
+          418940,
+          530839,
+          158272,
+          280372,
+          602947,
+          964826,
+          455360,
+          653643,
+          105300,
+          754609,
+          969338,
+          421185,
+          380277,
+          947902
+        ],
+        "weight": 20
+      },
+      {
+        "coefficients": [
+          357151,
+          400098,
+          207413,
+          238955,
+          977768,
+          280372,
+          309883,
+          913413,
+          656447
+        ],
+        "weight": 17
+      },
+      {
+        "coefficients": [
+          150012,
+          207413,
+          43942,
+          238955,
+          765421,
+          237408,
+          654943,
+          113840,
+          101843,
+          172535
+        ],
+        "weight": 16
+      },
+      {
+        "coefficients": [
+          300024,
+          357151,
+          5016,
+          21971,
+          140186,
+          735299,
+          113840,
+          488742
+        ],
+        "weight": 14
+      },
+      {
+        "coefficients": [
+          357151,
+          238955,
+          418940,
+          913413
+        ],
+        "weight": 13
+      },
+      {
+        "coefficients": [
+          200049,
+          5016,
+          765421,
+          21060
+        ],
+        "weight": 10
+      }
+    ],
+    "12,2": [
+      {
+        "coefficients": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "weight": 10
+      },
+      {
+        "coefficients": [
+          0
+        ],
+        "weight": 7
+      },
+      {
+        "coefficients": [
+          0,
+          0
+        ],
+        "weight": 6
+      },
+      {
+        "coefficients": [
+          0
+        ],
+        "weight": 4
+      },
+      {
+        "coefficients": [],
+        "weight": 3
+      },
+      {
+        "coefficients": [
+          11
+        ],
+        "weight": 0
+      }
+    ],
+    "12,5": [
+      {
+        "coefficients": [
+          4224,
+          272321,
+          904457,
+          129054
+        ],
+        "weight": 13
+      },
+      {
+        "coefficients": [
+          333382,
+          2552,
+          970435,
+          509555
+        ],
+        "weight": 10
+      },
+      {
+        "coefficients": [
+          428667,
+          635458
+        ],
+        "weight": 9
+      },
+      {
+        "coefficients": [
+          3256
+        ],
+        "weight": 7
+      },
+      {
+        "coefficients": [
+          539754,
+          854402
+        ],
+        "weight": 6
+      },
+      {
+        "coefficients": [],
+        "weight": 3
+      }
+    ],
+    "12,6": [
+      {
+        "coefficients": [
+          201831,
+          430383,
+          107008,
+          389245,
+          352166,
+          490533,
+          655859,
+          173296
+        ],
+        "weight": 14
+      },
+      {
+        "coefficients": [
+          66727,
+          430383,
+          101856
+        ],
+        "weight": 11
+      },
+      {
+        "coefficients": [
+          733348,
+          199895,
+          811568,
+          67224
+        ],
+        "weight": 10
+      },
+      {
+        "coefficients": [
+          200060,
+          201831,
+          452313
+        ],
+        "weight": 8
+      },
+      {
+        "coefficients": [
+          905653
+        ],
+        "weight": 7
+      },
+      {
+        "coefficients": [
+          396225
+        ],
+        "weight": 4
+      }
+    ],
+    "12,8": [
+      {
+        "coefficients": [
+          3344,
+          506283,
+          911993,
+          438709,
+          230266,
+          606434,
+          404750,
+          898080,
+          400379,
+          478839
+        ],
+        "weight": 16
+      },
+      {
+        "coefficients": [
+          66738,
+          234649,
+          841575,
+          630056
+        ],
+        "weight": 13
+      },
+      {
+        "coefficients": [
+          888960,
+          983531,
+          725874,
+          983474,
+          564035,
+          707418
+        ],
+        "weight": 12
+      },
+      {
+        "coefficients": [
+          666676,
+          804596,
+          363881,
+          619874
+        ],
+        "weight": 10
+      },
+      {
+        "coefficients": [
+          945611,
+          46586
+        ],
+        "weight": 9
+      },
+      {
+        "coefficients": [
+          370554,
+          731883
+        ],
+        "weight": 6
+      }
+    ],
+    "12,9": [
+      {
+        "coefficients": [
+          3960,
+          202711,
+          910799,
+          643202,
+          808043,
+          328784,
+          332325,
+          442735,
+          698045
+        ],
+        "weight": 17
+      },
+      {
+        "coefficients": [
+          200016,
+          600081,
+          202711,
+          910799,
+          316676,
+          559516,
+          692699,
+          562864
+        ],
+        "weight": 14
+      },
+      {
+        "coefficients": [
+          940029,
+          535754,
+          995779,
+          999412
+        ],
+        "weight": 13
+      },
+      {
+        "coefficients": [
+          200016,
+          3960,
+          899421
+        ],
+        "weight": 11
+      },
+      {
+        "coefficients": [
+          666676,
+          616,
+          9856,
+          59832
+        ],
+        "weight": 10
+      },
+      {
+        "coefficients": [
+          137194
+        ],
+        "weight": 7
+      }
+    ],
+    "2,12": [
+      {
+        "coefficients": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "weight": 10
+      },
+      {
+        "coefficients": [
+          0
+        ],
+        "weight": 7
+      },
+      {
+        "coefficients": [
+          0,
+          0
+        ],
+        "weight": 6
+      },
+      {
+        "coefficients": [
+          0
+        ],
+        "weight": 4
+      },
+      {
+        "coefficients": [],
+        "weight": 3
+      },
+      {
+        "coefficients": [
+          1
+        ],
+        "weight": 0
+      }
+    ],
+    "2,2": [
+      {
+        "coefficients": [
+          1
+        ],
+        "weight": 0
+      },
+      {
+        "coefficients": [],
+        "weight": -3
+      },
+      {
+        "coefficients": [],
+        "weight": -4
+      },
+      {
+        "coefficients": [],
+        "weight": -6
+      },
+      {
+        "coefficients": [],
+        "weight": -7
+      },
+      {
+        "coefficients": [],
+        "weight": -10
+      }
+    ],
+    "2,5": [
+      {
+        "coefficients": [],
+        "weight": 3
+      },
+      {
+        "coefficients": [
+          1
+        ],
+        "weight": 0
+      },
+      {
+        "coefficients": [],
+        "weight": -1
+      },
+      {
+        "coefficients": [],
+        "weight": -3
+      },
+      {
+        "coefficients": [],
+        "weight": -4
+      },
+      {
+        "coefficients": [],
+        "weight": -7
+      }
+    ],
+    "2,6": [
+      {
+        "coefficients": [
+          0
+        ],
+        "weight": 4
+      },
+      {
+        "coefficients": [],
+        "weight": 1
+      },
+      {
+        "coefficients": [
+          1
+        ],
+        "weight": 0
+      },
+      {
+        "coefficients": [],
+        "weight": -2
+      },
+      {
+        "coefficients": [],
+        "weight": -3
+      },
+      {
+        "coefficients": [],
+        "weight": -6
+      }
+    ],
+    "2,8": [
+      {
+        "coefficients": [
+          0,
+          0
+        ],
+        "weight": 6
+      },
+      {
+        "coefficients": [],
+        "weight": 3
+      },
+      {
+        "coefficients": [
+          0
+        ],
+        "weight": 2
+      },
+      {
+        "coefficients": [
+          1
+        ],
+        "weight": 0
+      },
+      {
+        "coefficients": [],
+        "weight": -1
+      },
+      {
+        "coefficients": [],
+        "weight": -4
+      }
+    ],
+    "2,9": [
+      {
+        "coefficients": [
+          0
+        ],
+        "weight": 7
+      },
+      {
+        "coefficients": [
+          0
+        ],
+        "weight": 4
+      },
+      {
+        "coefficients": [],
+        "weight": 3
+      },
+      {
+        "coefficients": [],
+        "weight": 1
+      },
+      {
+        "coefficients": [
+          1
+        ],
+        "weight": 0
+      },
+      {
+        "coefficients": [],
+        "weight": -3
+      }
+    ],
+    "5,12": [
+      {
+        "coefficients": [
+          72,
+          311233,
+          504230,
+          55435
+        ],
+        "weight": 13
+      },
+      {
+        "coefficients": [
+          666686,
+          1744,
+          321345,
+          927347
+        ],
+        "weight": 10
+      },
+      {
+        "coefficients": [
+          428587,
+          656322
+        ],
+        "weight": 9
+      },
+      {
+        "coefficients": [
+          1040
+        ],
+        "weight": 7
+      },
+      {
+        "coefficients": [
+          317500,
+          281829
+        ],
+        "weight": 6
+      },
+      {
+        "coefficients": [],
+        "weight": 3
+      }
+    ],
+    "5,2": [
+      {
+        "coefficients": [],
+        "weight": 3
+      },
+      {
+        "coefficients": [
+          4
+        ],
+        "weight": 0
+      },
+      {
+        "coefficients": [],
+        "weight": -1
+      },
+      {
+        "coefficients": [],
+        "weight": -3
+      },
+      {
+        "coefficients": [],
+        "weight": -4
+      },
+      {
+        "coefficients": [],
+        "weight": -7
+      }
+    ],
+    "5,5": [
+      {
+        "coefficients": [
+          998723,
+          457594
+        ],
+        "weight": 6
+      },
+      {
+        "coefficients": [],
+        "weight": 3
+      },
+      {
+        "coefficients": [
+          998723
+        ],
+        "weight": 2
+      },
+      {
+        "coefficients": [
+          120
+        ],
+        "weight": 0
+      },
+      {
+        "coefficients": [],
+        "weight": -1
+      },
+      {
+        "coefficients": [],
+        "weight": -4
+      }
+    ],
+    "5,6": [
+      {
+        "coefficients": [
+          976963
+        ],
+        "weight": 7
+      },
+      {
+        "coefficients": [
+          0
+        ],
+        "weight": 4
+      },
+      {
+        "coefficients": [],
+        "weight": 3
+      },
+      {
+        "coefficients": [],
+        "weight": 1
+      },
+      {
+        "coefficients": [
+          142949
+        ],
+        "weight": 0
+      },
+      {
+        "coefficients": [],
+        "weight": -3
+      }
+    ],
+    "5,8": [
+      {
+        "coefficients": [
+          809831,
+          518723
+        ],
+        "weight": 9
+      },
+      {
+        "coefficients": [
+          666738,
+          815683
+        ],
+        "weight": 6
+      },
+      {
+        "coefficients": [
+          666682
+        ],
+        "weight": 5
+      },
+      {
+        "coefficients": [],
+        "weight": 3
+      },
+      {
+        "coefficients": [
+          811111
+        ],
+        "weight": 2
+      },
+      {
+        "coefficients": [],
+        "weight": -1
+      }
+    ],
+    "5,9": [
+      {
+        "coefficients": [
+          932918,
+          955203,
+          401408,
+          364799
+        ],
+        "weight": 10
+      },
+      {
+        "coefficients": [
+          466907
+        ],
+        "weight": 7
+      },
+      {
+        "coefficients": [
+          111099,
+          352449
+        ],
+        "weight": 6
+      },
+      {
+        "coefficients": [
+          993731
+        ],
+        "weight": 4
+      },
+      {
+        "coefficients": [],
+        "weight": 3
+      },
+      {
+        "coefficients": [
+          112
+        ],
+        "weight": 0
+      }
+    ],
+    "6,12": [
+      {
+        "coefficients": [
+          999779,
+          857214,
+          69120,
+          1280,
+          706094,
+          454763,
+          214624,
+          351499
+        ],
+        "weight": 14
+      },
+      {
+        "coefficients": [
+          66675,
+          857214,
+          936985
+        ],
+        "weight": 11
+      },
+      {
+        "coefficients": [
+          333356,
+          1712,
+          578960,
+          906875
+        ],
+        "weight": 10
+      },
+      {
+        "coefficients": [
+          27,
+          999779,
+          784014
+        ],
+        "weight": 8
+      },
+      {
+        "coefficients": [
+          381944
+        ],
+        "weight": 7
+      },
+      {
+        "coefficients": [
+          691842
+        ],
+        "weight": 4
+      }
+    ],
+    "6,2": [
+      {
+        "coefficients": [
+          0
+        ],
+        "weight": 4
+      },
+      {
+        "coefficients": [],
+        "weight": 1
+      },
+      {
+        "coefficients": [
+          5
+        ],
+        "weight": 0
+      },
+      {
+        "coefficients": [],
+        "weight": -2
+      },
+      {
+        "coefficients": [],
+        "weight": -3
+      },
+      {
+        "coefficients": [],
+        "weight": -6
+      }
+    ],
+    "6,5": [
+      {
+        "coefficients": [
+          0
+        ],
+        "weight": 7
+      },
+      {
+        "coefficients": [
+          988483
+        ],
+        "weight": 4
+      },
+      {
+        "coefficients": [],
+        "weight": 3
+      },
+      {
+        "coefficients": [],
+        "weight": 1
+      },
+      {
+        "coefficients": [
+          428687
+        ],
+        "weight": 0
+      },
+      {
+        "coefficients": [],
+        "weight": -3
+      }
+    ],
+    "6,6": [
+      {
+        "coefficients": [
+          576,
+          18432,
+          305334
+        ],
+        "weight": 8
+      },
+      {
+        "coefficients": [
+          600021
+        ],
+        "weight": 5
+      },
+      {
+        "coefficients": [
+          9216
+        ],
+        "weight": 4
+      },
+      {
+        "coefficients": [
+          576
+        ],
+        "weight": 2
+      },
+      {
+        "coefficients": [],
+        "weight": 1
+      },
+      {
+        "coefficients": [],
+        "weight": -2
+      }
+    ],
+    "6,8": [
+      {
+        "coefficients": [
+          555159,
+          676226,
+          876930,
+          699553
+        ],
+        "weight": 10
+      },
+      {
+        "coefficients": [
+          510585
+        ],
+        "weight": 7
+      },
+      {
+        "coefficients": [
+          629673,
+          25877
+        ],
+        "weight": 6
+      },
+      {
+        "coefficients": [
+          321985
+        ],
+        "weight": 4
+      },
+      {
+        "coefficients": [],
+        "weight": 3
+      },
+      {
+        "coefficients": [
+          333441
+        ],
+        "weight": 0
+      }
+    ],
+    "6,9": [
+      {
+        "coefficients": [
+          599733,
+          53760,
+          258584
+        ],
+        "weight": 11
+      },
+      {
+        "coefficients": [
+          600027,
+          599733,
+          64646
+        ],
+        "weight": 8
+      },
+      {
+        "coefficients": [
+          601077
+        ],
+        "weight": 7
+      },
+      {
+        "coefficients": [
+          600027
+        ],
+        "weight": 5
+      },
+      {
+        "coefficients": [
+          19200
+        ],
+        "weight": 4
+      },
+      {
+        "coefficients": [],
+        "weight": 1
+      }
+    ],
+    "8,12": [
+      {
+        "coefficients": [
+          400606,
+          997452,
+          21800,
+          471212,
+          17853,
+          10949,
+          35167,
+          263347,
+          533397,
+          122897
+        ],
+        "weight": 16
+      },
+      {
+        "coefficients": [
+          600006,
+          772815,
+          113387,
+          89904
+        ],
+        "weight": 13
+      },
+      {
+        "coefficients": [
+          168,
+          534974,
+          777861,
+          983427,
+          180888,
+          114880
+        ],
+        "weight": 12
+      },
+      {
+        "coefficients": [
+          666699,
+          3304,
+          603017,
+          812415
+        ],
+        "weight": 10
+      },
+      {
+        "coefficients": [
+          238115,
+          908376
+        ],
+        "weight": 9
+      },
+      {
+        "coefficients": [
+          518574,
+          17492
+        ],
+        "weight": 6
+      }
+    ],
+    "8,2": [
+      {
+        "coefficients": [
+          0,
+          0
+        ],
+        "weight": 6
+      },
+      {
+        "coefficients": [],
+        "weight": 3
+      },
+      {
+        "coefficients": [
+          0
+        ],
+        "weight": 2
+      },
+      {
+        "coefficients": [
+          7
+        ],
+        "weight": 0
+      },
+      {
+        "coefficients": [],
+        "weight": -1
+      },
+      {
+        "coefficients": [],
+        "weight": -4
+      }
+    ],
+    "8,5": [
+      {
+        "coefficients": [
+          670082,
+          68163
+        ],
+        "weight": 9
+      },
+      {
+        "coefficients": [
+          666706,
+          713283
+        ],
+        "weight": 6
+      },
+      {
+        "coefficients": [
+          666762
+        ],
+        "weight": 5
+      },
+      {
+        "coefficients": [],
+        "weight": 3
+      },
+      {
+        "coefficients": [
+          668802
+        ],
+        "weight": 2
+      },
+      {
+        "coefficients": [],
+        "weight": -1
+      }
+    ],
+    "8,6": [
+      {
+        "coefficients": [
+          977492,
+          295105,
+          868545,
+          579373
+        ],
+        "weight": 10
+      },
+      {
+        "coefficients": [
+          554711
+        ],
+        "weight": 7
+      },
+      {
+        "coefficients": [
+          481541,
+          555948
+        ],
+        "weight": 6
+      },
+      {
+        "coefficients": [
+          663682
+        ],
+        "weight": 4
+      },
+      {
+        "coefficients": [],
+        "weight": 3
+      },
+      {
+        "coefficients": [
+          666818
+        ],
+        "weight": 0
+      }
+    ],
+    "8,8": [
+      {
+        "coefficients": [
+          3584,
+          332737,
+          305857,
+          279686,
+          643780,
+          379642
+        ],
+        "weight": 12
+      },
+      {
+        "coefficients": [
+          555575,
+          305857
+        ],
+        "weight": 9
+      },
+      {
+        "coefficients": [
+          112,
+          665474,
+          160945
+        ],
+        "weight": 8
+      },
+      {
+        "coefficients": [
+          112,
+          426563
+        ],
+        "weight": 6
+      },
+      {
+        "coefficients": [
+          555575
+        ],
+        "weight": 5
+      },
+      {
+        "coefficients": [
+          3584
+        ],
+        "weight": 2
+      }
+    ],
+    "8,9": [
+      {
+        "coefficients": [
+          41035,
+          813911,
+          659456,
+          718878
+        ],
+        "weight": 13
+      },
+      {
+        "coefficients": [
+          360005,
+          200471,
+          194983,
+          873391
+        ],
+        "weight": 10
+      },
+      {
+        "coefficients": [
+          666818,
+          987459
+        ],
+        "weight": 9
+      },
+      {
+        "coefficients": [
+          2352
+        ],
+        "weight": 7
+      },
+      {
+        "coefficients": [
+          666706,
+          286720
+        ],
+        "weight": 6
+      },
+      {
+        "coefficients": [],
+        "weight": 3
+      }
+    ],
+    "9,12": [
+      {
+        "coefficients": [
+          144,
+          803228,
+          506486,
+          693122,
+          500953,
+          30440,
+          622073,
+          295428,
+          526757
+        ],
+        "weight": 17
+      },
+      {
+        "coefficients": [
+          640019,
+          400006,
+          803228,
+          506486,
+          646815,
+          226894,
+          45902,
+          183538
+        ],
+        "weight": 14
+      },
+      {
+        "coefficients": [
+          900009,
+          298810,
+          672386,
+          739192
+        ],
+        "weight": 13
+      },
+      {
+        "coefficients": [
+          640019,
+          144,
+          886992
+        ],
+        "weight": 11
+      },
+      {
+        "coefficients": [
+          333369,
+          3488,
+          658306,
+          887803
+        ],
+        "weight": 10
+      },
+      {
+        "coefficients": [
+          868745
+        ],
+        "weight": 7
+      }
+    ],
+    "9,2": [
+      {
+        "coefficients": [
+          0
+        ],
+        "weight": 7
+      },
+      {
+        "coefficients": [
+          0
+        ],
+        "weight": 4
+      },
+      {
+        "coefficients": [],
+        "weight": 3
+      },
+      {
+        "coefficients": [],
+        "weight": 1
+      },
+      {
+        "coefficients": [
+          8
+        ],
+        "weight": 0
+      },
+      {
+        "coefficients": [],
+        "weight": -3
+      }
+    ],
+    "9,5": [
+      {
+        "coefficients": [
+          867177,
+          974915,
+          286720,
+          729598
+        ],
+        "weight": 10
+      },
+      {
+        "coefficients": [
+          133274
+        ],
+        "weight": 7
+      },
+      {
+        "coefficients": [
+          222198,
+          876930
+        ],
+        "weight": 6
+      },
+      {
+        "coefficients": [
+          971331
+        ],
+        "weight": 4
+      },
+      {
+        "coefficients": [],
+        "weight": 3
+      },
+      {
+        "coefficients": [
+          224
+        ],
+        "weight": 0
+      }
+    ],
+    "9,6": [
+      {
+        "coefficients": [
+          761185,
+          58368,
+          613735
+        ],
+        "weight": 11
+      },
+      {
+        "coefficients": [
+          560042,
+          761185,
+          903436
+        ],
+        "weight": 8
+      },
+      {
+        "coefficients": [
+          759841
+        ],
+        "weight": 7
+      },
+      {
+        "coefficients": [
+          560042
+        ],
+        "weight": 5
+      },
+      {
+        "coefficients": [
+          36864
+        ],
+        "weight": 4
+      },
+      {
+        "coefficients": [],
+        "weight": 1
+      }
+    ],
+    "9,8": [
+      {
+        "coefficients": [
+          402286,
+          622512,
+          11709,
+          141620
+        ],
+        "weight": 13
+      },
+      {
+        "coefficients": [
+          840007,
+          242850,
+          23227,
+          98711
+        ],
+        "weight": 10
+      },
+      {
+        "coefficients": [
+          333361,
+          230754
+        ],
+        "weight": 9
+      },
+      {
+        "coefficients": [
+          440969
+        ],
+        "weight": 7
+      },
+      {
+        "coefficients": [
+          333473,
+          270336
+        ],
+        "weight": 6
+      },
+      {
+        "coefficients": [],
+        "weight": 3
+      }
+    ],
+    "9,9": [
+      {
+        "coefficients": [
+          159436,
+          802556,
+          490318,
+          161004,
+          209731,
+          827576,
+          294723,
+          602183
+        ],
+        "weight": 14
+      },
+      {
+        "coefficients": [
+          80012,
+          802556,
+          473155
+        ],
+        "weight": 11
+      },
+      {
+        "coefficients": [
+          40006,
+          159436,
+          161004,
+          858947
+        ],
+        "weight": 10
+      },
+      {
+        "coefficients": [
+          360054,
+          159436,
+          206894
+        ],
+        "weight": 8
+      },
+      {
+        "coefficients": [
+          802556
+        ],
+        "weight": 7
+      },
+      {
+        "coefficients": [
+          245159
+        ],
+        "weight": 4
+      }
+    ]
+  },
+  "connection_storage": "All36 ordered degree-pair keys are stored; each list follows generator_order.",
+  "construction": {
+    "attempt_count": 22,
+    "attempt_limit": 128,
+    "cartan_inverse_metric_modp": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      666669
+    ],
+    "interpolation_certificate": {
+      "-1": {
+        "determinant_modp": 1,
+        "dimension": 0,
+        "sample_indices": []
+      },
+      "-10": {
+        "determinant_modp": 1,
+        "dimension": 0,
+        "sample_indices": []
+      },
+      "-2": {
+        "determinant_modp": 1,
+        "dimension": 0,
+        "sample_indices": []
+      },
+      "-3": {
+        "determinant_modp": 1,
+        "dimension": 0,
+        "sample_indices": []
+      },
+      "-4": {
+        "determinant_modp": 1,
+        "dimension": 0,
+        "sample_indices": []
+      },
+      "-6": {
+        "determinant_modp": 1,
+        "dimension": 0,
+        "sample_indices": []
+      },
+      "-7": {
+        "determinant_modp": 1,
+        "dimension": 0,
+        "sample_indices": []
+      },
+      "0": {
+        "determinant_modp": 1,
+        "dimension": 1,
+        "sample_indices": [
+          0
+        ]
+      },
+      "1": {
+        "determinant_modp": 1,
+        "dimension": 0,
+        "sample_indices": []
+      },
+      "10": {
+        "determinant_modp": 974845,
+        "dimension": 4,
+        "sample_indices": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "11": {
+        "determinant_modp": 360865,
+        "dimension": 3,
+        "sample_indices": [
+          0,
+          1,
+          2
+        ]
+      },
+      "12": {
+        "determinant_modp": 402902,
+        "dimension": 6,
+        "sample_indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "13": {
+        "determinant_modp": 793956,
+        "dimension": 4,
+        "sample_indices": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "14": {
+        "determinant_modp": 23050,
+        "dimension": 8,
+        "sample_indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      "15": {
+        "determinant_modp": 677300,
+        "dimension": 6,
+        "sample_indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "16": {
+        "determinant_modp": 162774,
+        "dimension": 10,
+        "sample_indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      "17": {
+        "determinant_modp": 604009,
+        "dimension": 9,
+        "sample_indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "18": {
+        "determinant_modp": 870069,
+        "dimension": 14,
+        "sample_indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ]
+      },
+      "19": {
+        "determinant_modp": 615181,
+        "dimension": 11,
+        "sample_indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      "2": {
+        "determinant_modp": 38819,
+        "dimension": 1,
+        "sample_indices": [
+          0
+        ]
+      },
+      "20": {
+        "determinant_modp": 94376,
+        "dimension": 18,
+        "sample_indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17
+        ]
+      },
+      "22": {
+        "determinant_modp": 445071,
+        "dimension": 22,
+        "sample_indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21
+        ]
+      },
+      "3": {
+        "determinant_modp": 1,
+        "dimension": 0,
+        "sample_indices": []
+      },
+      "4": {
+        "determinant_modp": 910243,
+        "dimension": 1,
+        "sample_indices": [
+          0
+        ]
+      },
+      "5": {
+        "determinant_modp": 131145,
+        "dimension": 1,
+        "sample_indices": [
+          0
+        ]
+      },
+      "6": {
+        "determinant_modp": 311555,
+        "dimension": 2,
+        "sample_indices": [
+          0,
+          1
+        ]
+      },
+      "7": {
+        "determinant_modp": 902485,
+        "dimension": 1,
+        "sample_indices": [
+          0
+        ]
+      },
+      "8": {
+        "determinant_modp": 193667,
+        "dimension": 3,
+        "sample_indices": [
+          0,
+          1,
+          2
+        ]
+      },
+      "9": {
+        "determinant_modp": 960999,
+        "dimension": 2,
+        "sample_indices": [
+          0,
+          1
+        ]
+      }
+    },
+    "linear_forms": [
+      [
+        -2,
+        0,
+        0,
+        0,
+        0,
+        -2
+      ],
+      [
+        2,
+        0,
+        0,
+        0,
+        0,
+        -2
+      ],
+      [
+        0,
+        -2,
+        0,
+        0,
+        0,
+        -2
+      ],
+      [
+        0,
+        2,
+        0,
+        0,
+        0,
+        -2
+      ],
+      [
+        0,
+        0,
+        -2,
+        0,
+        0,
+        -2
+      ],
+      [
+        0,
+        0,
+        2,
+        0,
+        0,
+        -2
+      ],
+      [
+        0,
+        0,
+        0,
+        -2,
+        0,
+        -2
+      ],
+      [
+        0,
+        0,
+        0,
+        2,
+        0,
+        -2
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        -2,
+        -2
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        2,
+        -2
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        4
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        1,
+        1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        1,
+        -1,
+        1
+      ],
+      [
+        -1,
+        -1,
+        1,
+        -1,
+        -1,
+        1
+      ],
+      [
+        -1,
+        -1,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        -1,
+        1,
+        -1,
+        -1,
+        -1,
+        1
+      ],
+      [
+        -1,
+        1,
+        -1,
+        1,
+        1,
+        1
+      ],
+      [
+        -1,
+        1,
+        1,
+        -1,
+        1,
+        1
+      ],
+      [
+        -1,
+        1,
+        1,
+        1,
+        -1,
+        1
+      ],
+      [
+        1,
+        -1,
+        -1,
+        -1,
+        -1,
+        1
+      ],
+      [
+        1,
+        -1,
+        -1,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        -1,
+        1,
+        -1,
+        1,
+        1
+      ],
+      [
+        1,
+        -1,
+        1,
+        1,
+        -1,
+        1
+      ],
+      [
+        1,
+        1,
+        -1,
+        -1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        -1,
+        1,
+        -1,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        -1,
+        -1,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    ],
+    "normalized_invariant_values": [
+      [
+        38819,
+        131145,
+        888200,
+        308950,
+        551737,
+        217555
+      ],
+      [
+        909027,
+        907826,
+        652168,
+        759337,
+        894222,
+        393888
+      ],
+      [
+        859759,
+        698954,
+        736236,
+        703077,
+        875617,
+        81236
+      ],
+      [
+        56169,
+        685363,
+        965398,
+        726388,
+        893815,
+        725870
+      ],
+      [
+        540078,
+        558099,
+        773354,
+        247261,
+        452610,
+        416433
+      ],
+      [
+        509061,
+        327629,
+        65368,
+        7309,
+        326132,
+        466091
+      ],
+      [
+        225089,
+        837107,
+        427308,
+        274890,
+        818808,
+        347278
+      ],
+      [
+        546262,
+        721620,
+        531905,
+        719997,
+        63998,
+        539543
+      ],
+      [
+        933314,
+        673709,
+        228079,
+        967283,
+        657563,
+        983950
+      ],
+      [
+        601895,
+        79791,
+        615464,
+        248740,
+        421347,
+        709508
+      ],
+      [
+        419423,
+        651385,
+        696882,
+        75801,
+        878309,
+        983170
+      ],
+      [
+        217695,
+        844375,
+        453051,
+        353472,
+        855624,
+        219024
+      ],
+      [
+        519673,
+        678731,
+        153705,
+        31090,
+        200134,
+        585872
+      ],
+      [
+        623058,
+        79155,
+        685275,
+        707794,
+        54210,
+        965621
+      ],
+      [
+        247785,
+        446800,
+        200384,
+        656013,
+        52216,
+        616341
+      ],
+      [
+        626026,
+        718329,
+        329071,
+        257053,
+        907500,
+        464937
+      ],
+      [
+        1887,
+        860855,
+        490357,
+        220066,
+        26915,
+        546312
+      ],
+      [
+        187382,
+        59475,
+        210735,
+        956580,
+        69603,
+        353122
+      ],
+      [
+        607596,
+        355401,
+        239596,
+        334934,
+        416036,
+        821365
+      ],
+      [
+        475242,
+        688141,
+        142109,
+        436325,
+        876346,
+        915516
+      ],
+      [
+        934436,
+        549167,
+        907225,
+        231266,
+        450469,
+        950588
+      ],
+      [
+        171259,
+        408802,
+        683169,
+        802873,
+        662038,
+        608879
+      ]
+    ],
+    "normalized_jacobian_determinants_modp": [
+      257826,
+      698725,
+      540775,
+      976987,
+      423855,
+      204564,
+      794109,
+      877876,
+      498441,
+      925025,
+      91432,
+      433236,
+      404483,
+      667875,
+      654375,
+      900717,
+      250259,
+      422820,
+      742768,
+      601272,
+      572780,
+      248695
+    ],
+    "orbit_charge": [
+      -2,
+      0
+    ],
+    "orbit_script_sha256": "08a1a63670dbac53782f073a4a5946b87b2672588de4d520131ab2c5e52e537a",
+    "point_rule": "Python random.Random(seed); six randrange(1,modulus) calls per attempt; skip singular normalized Jacobian.",
+    "random_seed": 91062026,
+    "raw_quadratic_scale": 24,
+    "sample_points": [
+      [
+        779953,
+        676243,
+        949706,
+        73106,
+        594909,
+        281381
+      ],
+      [
+        356577,
+        317114,
+        371426,
+        84922,
+        752014,
+        680910
+      ],
+      [
+        565344,
+        188781,
+        796504,
+        100969,
+        54916,
+        188447
+      ],
+      [
+        571595,
+        508691,
+        915004,
+        57022,
+        610518,
+        974403
+      ],
+      [
+        121909,
+        468210,
+        194556,
+        758111,
+        402341,
+        434477
+      ],
+      [
+        366491,
+        16031,
+        782289,
+        203284,
+        316671,
+        383379
+      ],
+      [
+        576205,
+        378562,
+        663012,
+        848999,
+        972560,
+        157888
+      ],
+      [
+        689791,
+        45268,
+        311589,
+        460658,
+        872141,
+        183441
+      ],
+      [
+        69932,
+        392598,
+        142013,
+        723912,
+        177670,
+        760594
+      ],
+      [
+        885696,
+        281051,
+        774694,
+        208242,
+        379632,
+        54602
+      ],
+      [
+        915306,
+        324825,
+        896747,
+        224372,
+        194237,
+        493540
+      ],
+      [
+        530419,
+        762220,
+        451704,
+        415419,
+        956079,
+        174527
+      ],
+      [
+        282846,
+        566920,
+        811671,
+        550943,
+        45563,
+        626327
+      ],
+      [
+        347470,
+        666849,
+        434830,
+        349229,
+        507644,
+        52900
+      ],
+      [
+        951462,
+        214237,
+        359979,
+        106511,
+        678933,
+        401424
+      ],
+      [
+        598682,
+        130116,
+        109372,
+        332647,
+        598506,
+        364405
+      ],
+      [
+        359558,
+        193065,
+        517614,
+        12725,
+        94125,
+        875865
+      ],
+      [
+        796747,
+        955538,
+        730601,
+        905976,
+        904659,
+        715852
+      ],
+      [
+        568311,
+        512357,
+        288643,
+        33338,
+        852936,
+        221503
+      ],
+      [
+        117361,
+        827753,
+        253807,
+        304912,
+        847866,
+        342879
+      ],
+      [
+        415073,
+        408340,
+        752576,
+        271000,
+        910700,
+        48353
+      ],
+      [
+        745286,
+        352113,
+        455386,
+        130400,
+        55098,
+        514298
+      ]
+    ],
+    "script_sha256": "239c30e97ed67c97a9531812fbe82217c791f2cbb6ccd9de4038b55fccfb497b",
+    "stress_normalization": "T=f2/48"
+  },
+  "count": {
+    "largest_interpolation_dimension": 22,
+    "ordered_connection_coefficients": 415,
+    "symmetric_metric_coefficients": 130,
+    "upper_connection_coefficients": 257
+  },
+  "generator_order": [
+    {
+      "degree": 2,
+      "name": "T",
+      "raw_invariant_scale_modp": 104167
+    },
+    {
+      "degree": 5,
+      "name": "w5",
+      "raw_invariant_scale_modp": 1
+    },
+    {
+      "degree": 6,
+      "name": "w6",
+      "raw_invariant_scale_modp": 1
+    },
+    {
+      "degree": 8,
+      "name": "w8",
+      "raw_invariant_scale_modp": 1
+    },
+    {
+      "degree": 9,
+      "name": "w9",
+      "raw_invariant_scale_modp": 1
+    },
+    {
+      "degree": 12,
+      "name": "w12",
+      "raw_invariant_scale_modp": 1
+    }
+  ],
+  "metric": {
+    "12,12": {
+      "coefficients": [
+        300024,
+        714302,
+        400098,
+        207413,
+        10032,
+        43942,
+        477910,
+        488884,
+        418940,
+        530839,
+        158272,
+        280372,
+        735299,
+        309883,
+        227680,
+        826823,
+        42120,
+        101843,
+        656447,
+        977484,
+        345070,
+        717802
+      ],
+      "weight": 22
+    },
+    "2,12": {
+      "coefficients": [
+        12,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "weight": 12
+    },
+    "2,2": {
+      "coefficients": [
+        2
+      ],
+      "weight": 2
+    },
+    "2,5": {
+      "coefficients": [
+        5
+      ],
+      "weight": 5
+    },
+    "2,6": {
+      "coefficients": [
+        6,
+        0
+      ],
+      "weight": 6
+    },
+    "2,8": {
+      "coefficients": [
+        8,
+        0,
+        0
+      ],
+      "weight": 8
+    },
+    "2,9": {
+      "coefficients": [
+        9,
+        0
+      ],
+      "weight": 9
+    },
+    "5,12": {
+      "coefficients": [
+        857254,
+        333356,
+        4296,
+        291777,
+        136228,
+        436899
+      ],
+      "weight": 15
+    },
+    "5,5": {
+      "coefficients": [
+        240,
+        997443,
+        228797
+      ],
+      "weight": 8
+    },
+    "5,6": {
+      "coefficients": [
+        571636,
+        988483
+      ],
+      "weight": 9
+    },
+    "5,8": {
+      "coefficients": [
+        333441,
+        479910,
+        528963
+      ],
+      "weight": 11
+    },
+    "5,9": {
+      "coefficients": [
+        336,
+        666650,
+        800092,
+        965059,
+        229376,
+        682401
+      ],
+      "weight": 12
+    },
+    "6,12": {
+      "coefficients": [
+        600045,
+        66701,
+        201607,
+        287594,
+        88064,
+        695264,
+        19419,
+        236324,
+        974099,
+        940602
+      ],
+      "weight": 16
+    },
+    "6,6": {
+      "coefficients": [
+        600021,
+        1152,
+        18432,
+        922136
+      ],
+      "weight": 10
+    },
+    "6,8": {
+      "coefficients": [
+        256,
+        555607,
+        532648,
+        985667,
+        581825,
+        879823
+      ],
+      "weight": 12
+    },
+    "6,9": {
+      "coefficients": [
+        160066,
+        360915,
+        56064,
+        968082
+      ],
+      "weight": 13
+    },
+    "8,12": {
+      "coefficients": [
+        591863,
+        889128,
+        172834,
+        333372,
+        403950,
+        503732,
+        966898,
+        954962,
+        749375,
+        872463,
+        359980,
+        432286,
+        822298,
+        177971
+      ],
+      "weight": 18
+    },
+    "8,8": {
+      "coefficients": [
+        224,
+        111147,
+        7168,
+        665474,
+        305857,
+        853126,
+        321890,
+        822757
+      ],
+      "weight": 14
+    },
+    "8,9": {
+      "coefficients": [
+        176,
+        400004,
+        443321,
+        218210,
+        557056,
+        972102
+      ],
+      "weight": 15
+    },
+    "9,12": {
+      "coefficients": [
+        840035,
+        42,
+        4104,
+        5936,
+        417282,
+        668162,
+        654498,
+        786410,
+        738601,
+        947635,
+        746402
+      ],
+      "weight": 19
+    },
+    "9,9": {
+      "coefficients": [
+        360054,
+        80012,
+        318872,
+        605109,
+        490318,
+        161004,
+        473155,
+        413788,
+        717891,
+        900548
+      ],
+      "weight": 16
+    }
+  },
+  "metric_storage": "Only i<=j degree-pair keys are stored; the metric is symmetric.",
+  "modulus": 1000003,
+  "monomial_basis": {
+    "-1": [],
+    "-10": [],
+    "-2": [],
+    "-3": [],
+    "-4": [],
+    "-6": [],
+    "-7": [],
+    "0": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "1": [],
+    "10": [
+      [
+        0,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        2,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        5,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "11": [
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        3,
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "12": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        3,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        6,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "13": [
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        4,
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "14": [
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        3,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        4,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        7,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "15": [
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        3,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        2,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        3,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        5,
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "16": [
+      [
+        0,
+        0,
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        0,
+        2,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        2,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        2,
+        0,
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        3,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        4,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        5,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        8,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "17": [
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        3,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        3,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        4,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        6,
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "18": [
+      [
+        0,
+        0,
+        0,
+        0,
+        2,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        3,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        2,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        1,
+        2,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        2,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        3,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        3,
+        0,
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        4,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        5,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        6,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        9,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "19": [
+      [
+        0,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        2,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        2,
+        3,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        3,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        4,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        5,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        7,
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "2": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "20": [
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        2,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        4,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        2,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        3,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        2,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        2,
+        0,
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        2,
+        2,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        3,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        3,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        4,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        4,
+        0,
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        5,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        6,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        7,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        10,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "22": [
+      [
+        0,
+        0,
+        1,
+        2,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        2,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        2,
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        2,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        4,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        0,
+        0,
+        0,
+        2,
+        0
+      ],
+      [
+        2,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        2,
+        0,
+        3,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        2,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        3,
+        0,
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        3,
+        2,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        4,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        4,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        5,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        5,
+        0,
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        6,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        7,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        8,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        11,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "3": [],
+    "4": [
+      [
+        2,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "5": [
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "6": [
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        3,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "7": [
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "8": [
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        4,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "9": [
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        2,
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    ]
+  },
+  "schema": "e6_hydrodynamic_pva_modp_v1",
+  "validation": {
+    "global_euler_identities": 36,
+    "global_skew_coefficient_identities": 216,
+    "jacobi_basis": "The table is the certified reduction of the characteristic-zero Cartan-induced PVA; no deformation H2 is computed.",
+    "known_rational_g55_reduction": "passed",
+    "stress_ward_identities": "passed in both orientations"
+  }
+}

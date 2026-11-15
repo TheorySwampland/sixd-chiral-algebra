@@ -2,7 +2,7 @@
 
 Protected contour derivations give a general route to physical Casimir independence. Under the standard local SCFT and regular tensor-branch inputs stated below, every ordered normally ordered monomial in the holomorphic derivatives of the actual Casimir images is independent. An exact ordinary character bound then proves strong generation. The argument uses neither a proposed W-algebra OPE nor a map on all ultraviolet operators to a free theory.
 
-This is a new physical derivation dated 2026-11-15, pending independent review. Its most substantial physical step is the large-radius evaluation of a protected linking response. The full principal-W identification for general ADE is not claimed.
+This is a new physical derivation dated 2026-11-15, pending independent review. Its most substantial physical step is the large-radius evaluation of a protected linking response. This note proves the PBW/strong-generation part; the subsequent [full ADE synthesis](../output/ade-identification.md) supplies the separate quantum-OPE comparison.
 
 ## Physical input
 
@@ -81,8 +81,8 @@ At \(A_5\), the degrees are \(2,3,4,5,6\) and the charge is \(845\). With the ex
 
 The separate [rank-five identification](rank-five-identification.md) combines its finite spectrum calculation, mode criterion, endpoint subalgebra, and module obstruction into a second proof without the general large-radius response argument. The endpoint exclusions use those explicit algebraic steps, not bounded character agreement alone.
 
-## Remaining general identification
+## General identification
 
-Strong generation and a PBW basis still do not specify every singular OPE coefficient. The original target's first clause remains to be proved in general ADE. The [secondary comparison](secondary-ope-comparison.md) and [fixed-fiber universality](free-a-identification.md), followed by the [Newton/Ward parameter proof](a-principal-parameter.md), now identify every A type under the retained physical inputs. The [completed D-series comparison](d-series-identification.md) identifies every D type with the explicit physical involution input; the separate [D4 reconstruction](de-rigidity-source.md) remains valid. Exceptional E type still requires its complete quantum identification; central charge and degree agreement are not substituted for it.
+Strong generation and a PBW basis do not by themselves specify every singular OPE coefficient. The subsequent arguments supply that separate step. The [secondary comparison](secondary-ope-comparison.md) and [fixed-fiber universality](free-a-identification.md), followed by the [Newton/Ward parameter proof](a-principal-parameter.md), identify every A type under the retained physical inputs. The [D-series comparison](d-series-identification.md) identifies every D type with the explicit physical involution input. The [complete E6 reconstruction](e6-identification.md) and its independent [deformation argument](e6-deformation-cohomology.md) supply E6. The [E7 comparison](e7-identification.md) and the [E8 comparison](e8-identification.md) fix every generating OPE through Gram reconstruction and mode propagation. Thus both clauses of the ADE target hold in the assembled argument on the stated physical framework inputs; central charge and degree agreement have not been substituted for the quantum comparison.
 
 The critical review points of this general result are the protected linking operation and its large-radius response. The proof records them explicitly so they can be examined without confusing the new derivation with an assumed free-field realization or an already-established principal-W correspondence.

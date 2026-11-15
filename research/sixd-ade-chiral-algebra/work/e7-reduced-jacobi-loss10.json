@@ -1,0 +1,41 @@
+{
+  "loss": 10,
+  "modulus": 1000003,
+  "sources": {
+    "e7-hydrodynamic-modp.json": "28a2f4d405398a8da86ac3418938f34bd150e677d1fb63e9ae7120053a30c13c",
+    "e7-deformation-count.json": "2c0f7c7b86cbc00ba93ddc2150cac4d3850c7a71b52a2bdfb352a183b5887dfa",
+    "e7-two-base-witt-result.json": "97e0ad8bc815299aa0dd5f431ee2713b4adadd288bb3d341f9a660fdf5b997ec"
+  },
+  "raw_columns": 3538,
+  "affine_columns": 1,
+  "affine_eliminated_rank": 3537,
+  "reduced_rows": 8,
+  "reduced_rank": 1,
+  "necessary_kernel_dimension_modp": 0,
+  "parameter_order": [
+    "stress18_0"
+  ],
+  "equation_blocks": [
+    {
+      "label": "affine compatibility",
+      "start": 0,
+      "count": 8
+    }
+  ],
+  "pivot_rows": [
+    0
+  ],
+  "pivot_columns": [
+    0
+  ],
+  "pivot_values": [
+    1
+  ],
+  "nonzero_minor": [
+    [
+      1
+    ]
+  ],
+  "nullspace_modp": [],
+  "seconds": 4.070079291937873
+}

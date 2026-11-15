@@ -1,0 +1,1248 @@
+[
+  {
+    "type": "E7",
+    "degrees": [
+      2,
+      6,
+      8,
+      10,
+      12,
+      14,
+      18
+    ],
+    "weak_seed_degrees": [
+      2,
+      6,
+      8
+    ],
+    "cochain_count": 315012,
+    "gauge_count": 405,
+    "mixed_T_cochain_count": 1946,
+    "pair_counts": {
+      "2,2": 1,
+      "2,6": 13,
+      "2,8": 32,
+      "2,10": 74,
+      "2,12": 161,
+      "2,14": 336,
+      "2,18": 1329,
+      "6,6": 74,
+      "6,8": 161,
+      "6,10": 336,
+      "6,12": 678,
+      "6,14": 1329,
+      "6,18": 4794,
+      "8,8": 336,
+      "8,10": 678,
+      "8,12": 1329,
+      "8,14": 2549,
+      "8,18": 8862,
+      "10,10": 1329,
+      "10,12": 2549,
+      "10,14": 4794,
+      "10,18": 16138,
+      "12,12": 4794,
+      "12,14": 8862,
+      "12,18": 28993,
+      "14,14": 16138,
+      "14,18": 51456,
+      "18,18": 156887
+    },
+    "gauge_counts": {
+      "2": 0,
+      "6": 3,
+      "8": 7,
+      "10": 16,
+      "12": 35,
+      "14": 71,
+      "18": 273
+    },
+    "sectors": {
+      "2": {
+        "cochains": 6933,
+        "mixed_T_cochains": 251,
+        "gauges": 74,
+        "nonT_factor_blocks": 396,
+        "largest_nonT_factor_block": 41,
+        "largest_mixedT_factor_block": 20,
+        "largest_nonT_input_weights": [
+          18,
+          18
+        ],
+        "largest_nonT_output_factors": [
+          2,
+          2,
+          2,
+          2,
+          6,
+          8,
+          10
+        ]
+      },
+      "4": {
+        "cochains": 15780,
+        "mixed_T_cochains": 385,
+        "gauges": 97,
+        "nonT_factor_blocks": 311,
+        "largest_nonT_factor_block": 182,
+        "largest_mixedT_factor_block": 44,
+        "largest_nonT_input_weights": [
+          18,
+          18
+        ],
+        "largest_nonT_output_factors": [
+          2,
+          2,
+          2,
+          6,
+          8,
+          10
+        ]
+      },
+      "6": {
+        "cochains": 26740,
+        "mixed_T_cochains": 423,
+        "gauges": 92,
+        "nonT_factor_blocks": 240,
+        "largest_nonT_factor_block": 496,
+        "largest_mixedT_factor_block": 95,
+        "largest_nonT_input_weights": [
+          18,
+          18
+        ],
+        "largest_nonT_output_factors": [
+          2,
+          2,
+          6,
+          8,
+          10
+        ]
+      },
+      "8": {
+        "cochains": 36955,
+        "mixed_T_cochains": 377,
+        "gauges": 70,
+        "nonT_factor_blocks": 184,
+        "largest_nonT_factor_block": 945,
+        "largest_mixedT_factor_block": 125,
+        "largest_nonT_input_weights": [
+          18,
+          18
+        ],
+        "largest_nonT_output_factors": [
+          2,
+          2,
+          2,
+          6,
+          6,
+          8
+        ]
+      },
+      "10": {
+        "cochains": 43603,
+        "mixed_T_cochains": 266,
+        "gauges": 42,
+        "nonT_factor_blocks": 140,
+        "largest_nonT_factor_block": 1615,
+        "largest_mixedT_factor_block": 121,
+        "largest_nonT_input_weights": [
+          18,
+          18
+        ],
+        "largest_nonT_output_factors": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          6,
+          8
+        ]
+      },
+      "12": {
+        "cochains": 45236,
+        "mixed_T_cochains": 152,
+        "gauges": 21,
+        "nonT_factor_blocks": 103,
+        "largest_nonT_factor_block": 2845,
+        "largest_mixedT_factor_block": 123,
+        "largest_nonT_input_weights": [
+          18,
+          18
+        ],
+        "largest_nonT_output_factors": [
+          2,
+          2,
+          2,
+          2,
+          6,
+          8
+        ]
+      },
+      "14": {
+        "cochains": 41724,
+        "mixed_T_cochains": 73,
+        "gauges": 8,
+        "nonT_factor_blocks": 76,
+        "largest_nonT_factor_block": 3771,
+        "largest_mixedT_factor_block": 72,
+        "largest_nonT_input_weights": [
+          18,
+          18
+        ],
+        "largest_nonT_output_factors": [
+          2,
+          2,
+          2,
+          6,
+          8
+        ]
+      },
+      "16": {
+        "cochains": 34623,
+        "mixed_T_cochains": 18,
+        "gauges": 1,
+        "nonT_factor_blocks": 55,
+        "largest_nonT_factor_block": 3456,
+        "largest_mixedT_factor_block": 18,
+        "largest_nonT_input_weights": [
+          18,
+          18
+        ],
+        "largest_nonT_output_factors": [
+          2,
+          2,
+          2,
+          6,
+          6
+        ]
+      },
+      "18": {
+        "cochains": 25923,
+        "mixed_T_cochains": 1,
+        "gauges": 0,
+        "nonT_factor_blocks": 38,
+        "largest_nonT_factor_block": 4544,
+        "largest_mixedT_factor_block": 1,
+        "largest_nonT_input_weights": [
+          18,
+          18
+        ],
+        "largest_nonT_output_factors": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          6
+        ]
+      },
+      "20": {
+        "cochains": 17439,
+        "mixed_T_cochains": 0,
+        "gauges": 0,
+        "nonT_factor_blocks": 26,
+        "largest_nonT_factor_block": 4801,
+        "largest_mixedT_factor_block": 0,
+        "largest_nonT_input_weights": [
+          18,
+          18
+        ],
+        "largest_nonT_output_factors": [
+          2,
+          2,
+          2,
+          2,
+          6
+        ]
+      },
+      "22": {
+        "cochains": 10545,
+        "mixed_T_cochains": 0,
+        "gauges": 0,
+        "nonT_factor_blocks": 18,
+        "largest_nonT_factor_block": 3650,
+        "largest_mixedT_factor_block": 0,
+        "largest_nonT_input_weights": [
+          18,
+          18
+        ],
+        "largest_nonT_output_factors": [
+          2,
+          2,
+          2,
+          6
+        ]
+      },
+      "24": {
+        "cochains": 5610,
+        "mixed_T_cochains": 0,
+        "gauges": 0,
+        "nonT_factor_blocks": 11,
+        "largest_nonT_factor_block": 2602,
+        "largest_mixedT_factor_block": 0,
+        "largest_nonT_input_weights": [
+          18,
+          18
+        ],
+        "largest_nonT_output_factors": [
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "26": {
+        "cochains": 2582,
+        "mixed_T_cochains": 0,
+        "gauges": 0,
+        "nonT_factor_blocks": 7,
+        "largest_nonT_factor_block": 1908,
+        "largest_mixedT_factor_block": 0,
+        "largest_nonT_input_weights": [
+          18,
+          18
+        ],
+        "largest_nonT_output_factors": [
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "28": {
+        "cochains": 1011,
+        "mixed_T_cochains": 0,
+        "gauges": 0,
+        "nonT_factor_blocks": 4,
+        "largest_nonT_factor_block": 950,
+        "largest_mixedT_factor_block": 0,
+        "largest_nonT_input_weights": [
+          18,
+          18
+        ],
+        "largest_nonT_output_factors": [
+          2,
+          2,
+          2
+        ]
+      },
+      "30": {
+        "cochains": 273,
+        "mixed_T_cochains": 0,
+        "gauges": 0,
+        "nonT_factor_blocks": 2,
+        "largest_nonT_factor_block": 272,
+        "largest_mixedT_factor_block": 0,
+        "largest_nonT_input_weights": [
+          18,
+          18
+        ],
+        "largest_nonT_output_factors": [
+          2,
+          2
+        ]
+      },
+      "32": {
+        "cochains": 34,
+        "mixed_T_cochains": 0,
+        "gauges": 0,
+        "nonT_factor_blocks": 1,
+        "largest_nonT_factor_block": 34,
+        "largest_mixedT_factor_block": 0,
+        "largest_nonT_input_weights": [
+          18,
+          18
+        ],
+        "largest_nonT_output_factors": [
+          2
+        ]
+      },
+      "34": {
+        "cochains": 1,
+        "mixed_T_cochains": 0,
+        "gauges": 0,
+        "nonT_factor_blocks": 1,
+        "largest_nonT_factor_block": 1,
+        "largest_mixedT_factor_block": 0,
+        "largest_nonT_input_weights": [
+          18,
+          18
+        ],
+        "largest_nonT_output_factors": []
+      }
+    },
+    "largest_nonT_factor_block": {
+      "columns": 4801,
+      "input_weights": [
+        18,
+        18
+      ],
+      "loss": 20,
+      "output_factors": [
+        2,
+        2,
+        2,
+        2,
+        6
+      ]
+    },
+    "largest_mixedT_factor_block": {
+      "columns": 125,
+      "input_weights": [
+        2,
+        18
+      ],
+      "loss": 8,
+      "output_factors": [
+        2,
+        2,
+        6
+      ]
+    },
+    "weak_seed_pair_counts": {
+      "2,2": 1,
+      "2,6": 13,
+      "2,8": 32,
+      "6,6": 74,
+      "6,8": 161,
+      "8,8": 336
+    },
+    "weak_seed_triple_ambient_rows": {
+      "6,6,6": {
+        "by_loss": {
+          "2": 194,
+          "4": 316,
+          "6": 372,
+          "8": 322,
+          "10": 252,
+          "12": 120,
+          "14": 17
+        },
+        "total_ambient_rows": 1593
+      },
+      "6,6,8": {
+        "by_loss": {
+          "2": 304,
+          "4": 522,
+          "6": 681,
+          "8": 679,
+          "10": 532,
+          "12": 372,
+          "14": 153,
+          "16": 19
+        },
+        "total_ambient_rows": 3262
+      },
+      "6,8,8": {
+        "by_loss": {
+          "2": 444,
+          "4": 852,
+          "6": 1169,
+          "8": 1305,
+          "10": 1149,
+          "12": 831,
+          "14": 525,
+          "16": 190,
+          "18": 21
+        },
+        "total_ambient_rows": 6486
+      },
+      "8,8,8": {
+        "by_loss": {
+          "2": 649,
+          "4": 1312,
+          "6": 1974,
+          "8": 2323,
+          "10": 2301,
+          "12": 1838,
+          "14": 1242,
+          "16": 715,
+          "18": 231,
+          "20": 23
+        },
+        "total_ambient_rows": 12608
+      }
+    }
+  },
+  {
+    "type": "E8",
+    "degrees": [
+      2,
+      8,
+      12,
+      14,
+      18,
+      20,
+      24,
+      30
+    ],
+    "weak_seed_degrees": [
+      2,
+      8,
+      12
+    ],
+    "cochain_count": 18731048,
+    "gauge_count": 4553,
+    "mixed_T_cochain_count": 25516,
+    "pair_counts": {
+      "2,2": 1,
+      "2,8": 28,
+      "2,12": 115,
+      "2,14": 220,
+      "2,18": 744,
+      "2,20": 1325,
+      "2,24": 4003,
+      "2,30": 19080,
+      "8,8": 220,
+      "8,12": 744,
+      "8,14": 1325,
+      "8,18": 4003,
+      "8,20": 6815,
+      "8,24": 19080,
+      "8,30": 83170,
+      "12,12": 2320,
+      "12,14": 4003,
+      "12,18": 11464,
+      "12,20": 19080,
+      "12,24": 51353,
+      "12,30": 213229,
+      "14,14": 6815,
+      "14,18": 19080,
+      "14,20": 31444,
+      "14,24": 83170,
+      "14,30": 337873,
+      "18,18": 51353,
+      "18,20": 83170,
+      "18,24": 213229,
+      "18,30": 832472,
+      "20,20": 133656,
+      "20,24": 337873,
+      "20,30": 1295322,
+      "24,24": 832472,
+      "24,30": 3086248,
+      "30,30": 10944549
+    },
+    "gauge_counts": {
+      "2": 0,
+      "8": 6,
+      "12": 24,
+      "14": 44,
+      "18": 144,
+      "20": 251,
+      "24": 734,
+      "30": 3350
+    },
+    "sectors": {
+      "2": {
+        "cochains": 20499,
+        "mixed_T_cochains": 542,
+        "gauges": 159,
+        "nonT_factor_blocks": 934,
+        "largest_nonT_factor_block": 62,
+        "largest_mixedT_factor_block": 25,
+        "largest_nonT_input_weights": [
+          30,
+          30
+        ],
+        "largest_nonT_output_factors": [
+          2,
+          2,
+          8,
+          12,
+          14,
+          18
+        ]
+      },
+      "4": {
+        "cochains": 60950,
+        "mixed_T_cochains": 1150,
+        "gauges": 303,
+        "nonT_factor_blocks": 796,
+        "largest_nonT_factor_block": 252,
+        "largest_mixedT_factor_block": 91,
+        "largest_nonT_input_weights": [
+          30,
+          30
+        ],
+        "largest_nonT_output_factors": [
+          2,
+          8,
+          12,
+          14,
+          18
+        ]
+      },
+      "6": {
+        "cochains": 138399,
+        "mixed_T_cochains": 1909,
+        "gauges": 457,
+        "nonT_factor_blocks": 675,
+        "largest_nonT_factor_block": 878,
+        "largest_mixedT_factor_block": 200,
+        "largest_nonT_input_weights": [
+          30,
+          30
+        ],
+        "largest_nonT_output_factors": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          8,
+          8,
+          12,
+          14
+        ]
+      },
+      "8": {
+        "cochains": 261786,
+        "mixed_T_cochains": 2652,
+        "gauges": 571,
+        "nonT_factor_blocks": 572,
+        "largest_nonT_factor_block": 2596,
+        "largest_mixedT_factor_block": 342,
+        "largest_nonT_input_weights": [
+          30,
+          30
+        ],
+        "largest_nonT_output_factors": [
+          2,
+          2,
+          2,
+          2,
+          8,
+          8,
+          12,
+          14
+        ]
+      },
+      "10": {
+        "cochains": 434853,
+        "mixed_T_cochains": 3189,
+        "gauges": 631,
+        "nonT_factor_blocks": 485,
+        "largest_nonT_factor_block": 5912,
+        "largest_mixedT_factor_block": 567,
+        "largest_nonT_input_weights": [
+          30,
+          30
+        ],
+        "largest_nonT_output_factors": [
+          2,
+          2,
+          2,
+          8,
+          8,
+          12,
+          14
+        ]
+      },
+      "12": {
+        "cochains": 650491,
+        "mixed_T_cochains": 3492,
+        "gauges": 634,
+        "nonT_factor_blocks": 402,
+        "largest_nonT_factor_block": 10825,
+        "largest_mixedT_factor_block": 973,
+        "largest_nonT_input_weights": [
+          30,
+          30
+        ],
+        "largest_nonT_output_factors": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          8,
+          12,
+          14
+        ]
+      },
+      "14": {
+        "cochains": 893905,
+        "mixed_T_cochains": 3385,
+        "gauges": 561,
+        "nonT_factor_blocks": 339,
+        "largest_nonT_factor_block": 21089,
+        "largest_mixedT_factor_block": 1333,
+        "largest_nonT_input_weights": [
+          30,
+          30
+        ],
+        "largest_nonT_output_factors": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          8,
+          12,
+          14
+        ]
+      },
+      "16": {
+        "cochains": 1142344,
+        "mixed_T_cochains": 3001,
+        "gauges": 461,
+        "nonT_factor_blocks": 281,
+        "largest_nonT_factor_block": 34108,
+        "largest_mixedT_factor_block": 1326,
+        "largest_nonT_input_weights": [
+          30,
+          30
+        ],
+        "largest_nonT_output_factors": [
+          2,
+          2,
+          2,
+          2,
+          8,
+          12,
+          14
+        ]
+      },
+      "18": {
+        "cochains": 1368292,
+        "mixed_T_cochains": 2411,
+        "gauges": 338,
+        "nonT_factor_blocks": 231,
+        "largest_nonT_factor_block": 49717,
+        "largest_mixedT_factor_block": 1231,
+        "largest_nonT_input_weights": [
+          30,
+          30
+        ],
+        "largest_nonT_output_factors": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          8,
+          8,
+          12
+        ]
+      },
+      "20": {
+        "cochains": 1548994,
+        "mixed_T_cochains": 1732,
+        "gauges": 224,
+        "nonT_factor_blocks": 190,
+        "largest_nonT_factor_block": 75452,
+        "largest_mixedT_factor_block": 1346,
+        "largest_nonT_input_weights": [
+          30,
+          30
+        ],
+        "largest_nonT_output_factors": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          8,
+          8,
+          12
+        ]
+      },
+      "22": {
+        "cochains": 1661476,
+        "mixed_T_cochains": 1171,
+        "gauges": 138,
+        "nonT_factor_blocks": 157,
+        "largest_nonT_factor_block": 94555,
+        "largest_mixedT_factor_block": 1123,
+        "largest_nonT_input_weights": [
+          30,
+          30
+        ],
+        "largest_nonT_output_factors": [
+          2,
+          2,
+          2,
+          2,
+          8,
+          8,
+          12
+        ]
+      },
+      "24": {
+        "cochains": 1696409,
+        "mixed_T_cochains": 641,
+        "gauges": 61,
+        "nonT_factor_blocks": 124,
+        "largest_nonT_factor_block": 121756,
+        "largest_mixedT_factor_block": 640,
+        "largest_nonT_input_weights": [
+          30,
+          30
+        ],
+        "largest_nonT_output_factors": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          8,
+          12
+        ]
+      },
+      "26": {
+        "cochains": 1652958,
+        "mixed_T_cochains": 210,
+        "gauges": 14,
+        "nonT_factor_blocks": 102,
+        "largest_nonT_factor_block": 158892,
+        "largest_mixedT_factor_block": 210,
+        "largest_nonT_input_weights": [
+          30,
+          30
+        ],
+        "largest_nonT_output_factors": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          8,
+          12
+        ]
+      },
+      "28": {
+        "cochains": 1537118,
+        "mixed_T_cochains": 30,
+        "gauges": 1,
+        "nonT_factor_blocks": 81,
+        "largest_nonT_factor_block": 176129,
+        "largest_mixedT_factor_block": 30,
+        "largest_nonT_input_weights": [
+          30,
+          30
+        ],
+        "largest_nonT_output_factors": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          8,
+          12
+        ]
+      },
+      "30": {
+        "cochains": 1367733,
+        "mixed_T_cochains": 1,
+        "gauges": 0,
+        "nonT_factor_blocks": 63,
+        "largest_nonT_factor_block": 195319,
+        "largest_mixedT_factor_block": 1,
+        "largest_nonT_input_weights": [
+          30,
+          30
+        ],
+        "largest_nonT_output_factors": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          8,
+          8
+        ]
+      },
+      "32": {
+        "cochains": 1162452,
+        "mixed_T_cochains": 0,
+        "gauges": 0,
+        "nonT_factor_blocks": 50,
+        "largest_nonT_factor_block": 195004,
+        "largest_mixedT_factor_block": 0,
+        "largest_nonT_input_weights": [
+          30,
+          30
+        ],
+        "largest_nonT_output_factors": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          8,
+          8
+        ]
+      },
+      "34": {
+        "cochains": 943133,
+        "mixed_T_cochains": 0,
+        "gauges": 0,
+        "nonT_factor_blocks": 40,
+        "largest_nonT_factor_block": 213989,
+        "largest_mixedT_factor_block": 0,
+        "largest_nonT_input_weights": [
+          30,
+          30
+        ],
+        "largest_nonT_output_factors": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          8
+        ]
+      },
+      "36": {
+        "cochains": 731177,
+        "mixed_T_cochains": 0,
+        "gauges": 0,
+        "nonT_factor_blocks": 29,
+        "largest_nonT_factor_block": 231981,
+        "largest_mixedT_factor_block": 0,
+        "largest_nonT_input_weights": [
+          30,
+          30
+        ],
+        "largest_nonT_output_factors": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          8
+        ]
+      },
+      "38": {
+        "cochains": 537786,
+        "mixed_T_cochains": 0,
+        "gauges": 0,
+        "nonT_factor_blocks": 23,
+        "largest_nonT_factor_block": 216337,
+        "largest_mixedT_factor_block": 0,
+        "largest_nonT_input_weights": [
+          30,
+          30
+        ],
+        "largest_nonT_output_factors": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          8
+        ]
+      },
+      "40": {
+        "cochains": 373935,
+        "mixed_T_cochains": 0,
+        "gauges": 0,
+        "nonT_factor_blocks": 17,
+        "largest_nonT_factor_block": 165343,
+        "largest_mixedT_factor_block": 0,
+        "largest_nonT_input_weights": [
+          30,
+          30
+        ],
+        "largest_nonT_output_factors": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          8
+        ]
+      },
+      "42": {
+        "cochains": 245192,
+        "mixed_T_cochains": 0,
+        "gauges": 0,
+        "nonT_factor_blocks": 12,
+        "largest_nonT_factor_block": 110536,
+        "largest_mixedT_factor_block": 0,
+        "largest_nonT_input_weights": [
+          30,
+          30
+        ],
+        "largest_nonT_output_factors": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "44": {
+        "cochains": 149759,
+        "mixed_T_cochains": 0,
+        "gauges": 0,
+        "nonT_factor_blocks": 9,
+        "largest_nonT_factor_block": 96820,
+        "largest_mixedT_factor_block": 0,
+        "largest_nonT_input_weights": [
+          30,
+          30
+        ],
+        "largest_nonT_output_factors": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "46": {
+        "cochains": 84711,
+        "mixed_T_cochains": 0,
+        "gauges": 0,
+        "nonT_factor_blocks": 7,
+        "largest_nonT_factor_block": 70941,
+        "largest_mixedT_factor_block": 0,
+        "largest_nonT_input_weights": [
+          30,
+          30
+        ],
+        "largest_nonT_output_factors": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "48": {
+        "cochains": 43111,
+        "mixed_T_cochains": 0,
+        "gauges": 0,
+        "nonT_factor_blocks": 4,
+        "largest_nonT_factor_block": 41185,
+        "largest_mixedT_factor_block": 0,
+        "largest_nonT_input_weights": [
+          30,
+          30
+        ],
+        "largest_nonT_output_factors": [
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "50": {
+        "cochains": 17709,
+        "mixed_T_cochains": 0,
+        "gauges": 0,
+        "nonT_factor_blocks": 3,
+        "largest_nonT_factor_block": 17605,
+        "largest_mixedT_factor_block": 0,
+        "largest_nonT_input_weights": [
+          30,
+          30
+        ],
+        "largest_nonT_output_factors": [
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "52": {
+        "cochains": 5005,
+        "mixed_T_cochains": 0,
+        "gauges": 0,
+        "nonT_factor_blocks": 2,
+        "largest_nonT_factor_block": 5004,
+        "largest_mixedT_factor_block": 0,
+        "largest_nonT_input_weights": [
+          30,
+          30
+        ],
+        "largest_nonT_output_factors": [
+          2,
+          2,
+          2
+        ]
+      },
+      "54": {
+        "cochains": 812,
+        "mixed_T_cochains": 0,
+        "gauges": 0,
+        "nonT_factor_blocks": 1,
+        "largest_nonT_factor_block": 812,
+        "largest_mixedT_factor_block": 0,
+        "largest_nonT_input_weights": [
+          30,
+          30
+        ],
+        "largest_nonT_output_factors": [
+          2,
+          2
+        ]
+      },
+      "56": {
+        "cochains": 58,
+        "mixed_T_cochains": 0,
+        "gauges": 0,
+        "nonT_factor_blocks": 1,
+        "largest_nonT_factor_block": 58,
+        "largest_mixedT_factor_block": 0,
+        "largest_nonT_input_weights": [
+          30,
+          30
+        ],
+        "largest_nonT_output_factors": [
+          2
+        ]
+      },
+      "58": {
+        "cochains": 1,
+        "mixed_T_cochains": 0,
+        "gauges": 0,
+        "nonT_factor_blocks": 1,
+        "largest_nonT_factor_block": 1,
+        "largest_mixedT_factor_block": 0,
+        "largest_nonT_input_weights": [
+          30,
+          30
+        ],
+        "largest_nonT_output_factors": []
+      }
+    },
+    "largest_nonT_factor_block": {
+      "columns": 231981,
+      "input_weights": [
+        30,
+        30
+      ],
+      "loss": 36,
+      "output_factors": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        8
+      ]
+    },
+    "largest_mixedT_factor_block": {
+      "columns": 1346,
+      "input_weights": [
+        2,
+        30
+      ],
+      "loss": 20,
+      "output_factors": [
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "weak_seed_pair_counts": {
+      "2,2": 1,
+      "2,8": 28,
+      "2,12": 115,
+      "8,8": 220,
+      "8,12": 744,
+      "12,12": 2320
+    },
+    "weak_seed_triple_ambient_rows": {
+      "8,8,8": {
+        "by_loss": {
+          "2": 234,
+          "4": 505,
+          "6": 782,
+          "8": 1045,
+          "10": 1174,
+          "12": 1158,
+          "14": 1089,
+          "16": 715,
+          "18": 231,
+          "20": 23
+        },
+        "total_ambient_rows": 6956
+      },
+      "8,8,12": {
+        "by_loss": {
+          "2": 427,
+          "4": 951,
+          "6": 1670,
+          "8": 2444,
+          "10": 2996,
+          "12": 3316,
+          "14": 3183,
+          "16": 2828,
+          "18": 2272,
+          "20": 1222,
+          "22": 325,
+          "24": 27
+        },
+        "total_ambient_rows": 21661
+      },
+      "8,12,12": {
+        "by_loss": {
+          "2": 721,
+          "4": 1749,
+          "6": 3286,
+          "8": 5097,
+          "10": 6987,
+          "12": 8326,
+          "14": 8874,
+          "16": 8610,
+          "18": 7440,
+          "20": 6050,
+          "22": 4225,
+          "24": 1925,
+          "26": 435,
+          "28": 31
+        },
+        "total_ambient_rows": 63756
+      },
+      "12,12,12": {
+        "by_loss": {
+          "2": 1176,
+          "4": 3067,
+          "6": 6073,
+          "8": 10191,
+          "10": 14683,
+          "12": 18888,
+          "14": 22105,
+          "16": 23146,
+          "18": 22290,
+          "20": 19590,
+          "22": 15658,
+          "24": 11727,
+          "26": 7225,
+          "28": 2856,
+          "30": 561,
+          "32": 35
+        },
+        "total_ambient_rows": 179271
+      }
+    }
+  }
+]

@@ -1,5 +1,7 @@
 # E8 self correlator and a direct single seed proof
 
+The subsequent [mixed-correlator calculation](e8-quantum.md) fixes the remaining parameter isolated here and determines the full \(AA,AB\) singular OPEs. The [complete E8 synthesis](e8-identification.md) supplies the later boundary reconstruction and all remaining pairs.
+
 The complete weight-eight self-correlator gives two exact linear constraints on its three squared primitive couplings. These constraints prove that the weight-twelve coupling is nonzero in the physical real normalization, independently of the exceptional Jacobi formulas in the supplied paper. They reproduce the two reference equations used in [the earlier single-seed argument](exceptional-single-seed.md), so that argument no longer needs those equations as an external input. The derivation retains the established physical PBW spectrum, central charge, and reality of the normalized primitive three-point coefficients. New deductions dated 2026-11-15 await independent review.
 
 ## Complete singular channel list

@@ -1,0 +1,632 @@
+{
+  "degrees": [
+    2,
+    5,
+    6,
+    8,
+    9,
+    12
+  ],
+  "full_cochain_count": 21483,
+  "pair_counts": {
+    "2,2": 1,
+    "2,5": 10,
+    "2,6": 16,
+    "2,8": 43,
+    "2,9": 71,
+    "2,12": 246,
+    "5,5": 43,
+    "5,6": 71,
+    "5,8": 166,
+    "5,9": 246,
+    "5,12": 804,
+    "6,6": 106,
+    "6,8": 246,
+    "6,9": 372,
+    "6,12": 1158,
+    "8,8": 543,
+    "8,9": 804,
+    "8,12": 2397,
+    "9,9": 1158,
+    "9,12": 3426,
+    "12,12": 9556
+  },
+  "full_R_sector_counts": {
+    "1": 703,
+    "2": 1170,
+    "3": 1487,
+    "4": 1940,
+    "5": 2056,
+    "6": 2357,
+    "7": 2095,
+    "8": 2200,
+    "9": 1736,
+    "10": 1687,
+    "11": 1111,
+    "12": 1094,
+    "13": 595,
+    "14": 568,
+    "15": 236,
+    "16": 275,
+    "17": 38,
+    "18": 111,
+    "19": 1,
+    "20": 22,
+    "21": 0,
+    "22": 1
+  },
+  "generator_change_counts": {
+    "2": 0,
+    "5": 2,
+    "6": 4,
+    "8": 10,
+    "9": 16,
+    "12": 56
+  },
+  "mixed_virasoro_blocks": [
+    {
+      "generator_weight": 5,
+      "additional_R_decrease": 1,
+      "cochains": 4,
+      "equations": 10,
+      "jacobi_rank": 3,
+      "cocycles": 1,
+      "generator_changes": 1,
+      "boundary_rank": 1,
+      "mixed_virasoro_cohomology": 0,
+      "quotient_representatives": [],
+      "primary_generator_changes": [],
+      "fixed_stress_cocycles": 1,
+      "fixed_stress_mixed_cohomology": 0,
+      "fixed_stress_quotient_representatives": []
+    },
+    {
+      "generator_weight": 5,
+      "additional_R_decrease": 3,
+      "cochains": 5,
+      "equations": 18,
+      "jacobi_rank": 3,
+      "cocycles": 2,
+      "generator_changes": 1,
+      "boundary_rank": 1,
+      "mixed_virasoro_cohomology": 1,
+      "quotient_representatives": [
+        "-2*u2_0*z**4/9 + 2*u2_1*z**3/9"
+      ],
+      "primary_generator_changes": [],
+      "fixed_stress_cocycles": 2,
+      "fixed_stress_mixed_cohomology": 1,
+      "fixed_stress_quotient_representatives": [
+        "-2*u2_0*z**4/9 + 2*u2_1*z**3/9"
+      ]
+    },
+    {
+      "generator_weight": 5,
+      "additional_R_decrease": 5,
+      "cochains": 1,
+      "equations": 4,
+      "jacobi_rank": 1,
+      "cocycles": 0,
+      "generator_changes": 0,
+      "boundary_rank": 0,
+      "mixed_virasoro_cohomology": 0,
+      "quotient_representatives": [],
+      "primary_generator_changes": [],
+      "fixed_stress_cocycles": 0,
+      "fixed_stress_mixed_cohomology": 0,
+      "fixed_stress_quotient_representatives": []
+    },
+    {
+      "generator_weight": 6,
+      "additional_R_decrease": 1,
+      "cochains": 3,
+      "equations": 8,
+      "jacobi_rank": 2,
+      "cocycles": 1,
+      "generator_changes": 1,
+      "boundary_rank": 1,
+      "mixed_virasoro_cohomology": 0,
+      "quotient_representatives": [],
+      "primary_generator_changes": [],
+      "fixed_stress_cocycles": 1,
+      "fixed_stress_mixed_cohomology": 0,
+      "fixed_stress_quotient_representatives": []
+    },
+    {
+      "generator_weight": 6,
+      "additional_R_decrease": 2,
+      "cochains": 6,
+      "equations": 16,
+      "jacobi_rank": 4,
+      "cocycles": 2,
+      "generator_changes": 2,
+      "boundary_rank": 2,
+      "mixed_virasoro_cohomology": 0,
+      "quotient_representatives": [],
+      "primary_generator_changes": [],
+      "fixed_stress_cocycles": 2,
+      "fixed_stress_mixed_cohomology": 0,
+      "fixed_stress_quotient_representatives": []
+    },
+    {
+      "generator_weight": 6,
+      "additional_R_decrease": 4,
+      "cochains": 6,
+      "equations": 24,
+      "jacobi_rank": 4,
+      "cocycles": 2,
+      "generator_changes": 1,
+      "boundary_rank": 1,
+      "mixed_virasoro_cohomology": 1,
+      "quotient_representatives": [
+        "-u2_0*z**5/7 + 5*u2_1*z**4/14 - u2_2*z**3/7"
+      ],
+      "primary_generator_changes": [],
+      "fixed_stress_cocycles": 2,
+      "fixed_stress_mixed_cohomology": 1,
+      "fixed_stress_quotient_representatives": [
+        "-u2_0*z**5/7 + 5*u2_1*z**4/14 - u2_2*z**3/7"
+      ]
+    },
+    {
+      "generator_weight": 6,
+      "additional_R_decrease": 6,
+      "cochains": 1,
+      "equations": 4,
+      "jacobi_rank": 1,
+      "cocycles": 0,
+      "generator_changes": 0,
+      "boundary_rank": 0,
+      "mixed_virasoro_cohomology": 0,
+      "quotient_representatives": [],
+      "primary_generator_changes": [],
+      "fixed_stress_cocycles": 0,
+      "fixed_stress_mixed_cohomology": 0,
+      "fixed_stress_quotient_representatives": []
+    },
+    {
+      "generator_weight": 8,
+      "additional_R_decrease": 1,
+      "cochains": 6,
+      "equations": 14,
+      "jacobi_rank": 4,
+      "cocycles": 2,
+      "generator_changes": 2,
+      "boundary_rank": 1,
+      "mixed_virasoro_cohomology": 1,
+      "quotient_representatives": [
+        "u2_0*u5_1*z - 5*u2_1*u5_0*z/2"
+      ],
+      "primary_generator_changes": [
+        "u2_0*u5_1 - 5*u2_1*u5_0/2"
+      ],
+      "fixed_stress_cocycles": 1,
+      "fixed_stress_mixed_cohomology": 0,
+      "fixed_stress_quotient_representatives": []
+    },
+    {
+      "generator_weight": 8,
+      "additional_R_decrease": 2,
+      "cochains": 11,
+      "equations": 30,
+      "jacobi_rank": 7,
+      "cocycles": 4,
+      "generator_changes": 3,
+      "boundary_rank": 3,
+      "mixed_virasoro_cohomology": 1,
+      "quotient_representatives": [
+        "-6*u6_0*z**3/13"
+      ],
+      "primary_generator_changes": [],
+      "fixed_stress_cocycles": 4,
+      "fixed_stress_mixed_cohomology": 1,
+      "fixed_stress_quotient_representatives": [
+        "-6*u6_0*z**3/13"
+      ]
+    },
+    {
+      "generator_weight": 8,
+      "additional_R_decrease": 3,
+      "cochains": 5,
+      "equations": 18,
+      "jacobi_rank": 3,
+      "cocycles": 2,
+      "generator_changes": 1,
+      "boundary_rank": 1,
+      "mixed_virasoro_cohomology": 1,
+      "quotient_representatives": [
+        "-5*u5_0*z**4/18 + u5_1*z**3/9"
+      ],
+      "primary_generator_changes": [],
+      "fixed_stress_cocycles": 2,
+      "fixed_stress_mixed_cohomology": 1,
+      "fixed_stress_quotient_representatives": [
+        "-5*u5_0*z**4/18 + u5_1*z**3/9"
+      ]
+    },
+    {
+      "generator_weight": 8,
+      "additional_R_decrease": 4,
+      "cochains": 12,
+      "equations": 40,
+      "jacobi_rank": 8,
+      "cocycles": 4,
+      "generator_changes": 3,
+      "boundary_rank": 3,
+      "mixed_virasoro_cohomology": 1,
+      "quotient_representatives": [
+        "2*u2_0**2*z**5/49 - 5*u2_0*u2_1*z**4/49 + 2*u2_0*u2_2*z**3/49"
+      ],
+      "primary_generator_changes": [],
+      "fixed_stress_cocycles": 4,
+      "fixed_stress_mixed_cohomology": 1,
+      "fixed_stress_quotient_representatives": [
+        "2*u2_0**2*z**5/49 - 5*u2_0*u2_1*z**4/49 + 2*u2_0*u2_2*z**3/49"
+      ]
+    },
+    {
+      "generator_weight": 8,
+      "additional_R_decrease": 6,
+      "cochains": 8,
+      "equations": 40,
+      "jacobi_rank": 7,
+      "cocycles": 1,
+      "generator_changes": 1,
+      "boundary_rank": 1,
+      "mixed_virasoro_cohomology": 0,
+      "quotient_representatives": [],
+      "primary_generator_changes": [],
+      "fixed_stress_cocycles": 1,
+      "fixed_stress_mixed_cohomology": 0,
+      "fixed_stress_quotient_representatives": []
+    },
+    {
+      "generator_weight": 8,
+      "additional_R_decrease": 8,
+      "cochains": 1,
+      "equations": 6,
+      "jacobi_rank": 1,
+      "cocycles": 0,
+      "generator_changes": 0,
+      "boundary_rank": 0,
+      "mixed_virasoro_cohomology": 0,
+      "quotient_representatives": [],
+      "primary_generator_changes": [],
+      "fixed_stress_cocycles": 0,
+      "fixed_stress_mixed_cohomology": 0,
+      "fixed_stress_quotient_representatives": []
+    },
+    {
+      "generator_weight": 9,
+      "additional_R_decrease": 1,
+      "cochains": 13,
+      "equations": 32,
+      "jacobi_rank": 9,
+      "cocycles": 4,
+      "generator_changes": 4,
+      "boundary_rank": 3,
+      "mixed_virasoro_cohomology": 1,
+      "quotient_representatives": [
+        "u2_0*u6_1*z - 3*u2_1*u6_0*z"
+      ],
+      "primary_generator_changes": [
+        "u2_0*u6_1 - 3*u2_1*u6_0"
+      ],
+      "fixed_stress_cocycles": 3,
+      "fixed_stress_mixed_cohomology": 0,
+      "fixed_stress_quotient_representatives": []
+    },
+    {
+      "generator_weight": 9,
+      "additional_R_decrease": 2,
+      "cochains": 10,
+      "equations": 26,
+      "jacobi_rank": 7,
+      "cocycles": 3,
+      "generator_changes": 3,
+      "boundary_rank": 3,
+      "mixed_virasoro_cohomology": 0,
+      "quotient_representatives": [],
+      "primary_generator_changes": [],
+      "fixed_stress_cocycles": 3,
+      "fixed_stress_mixed_cohomology": 0,
+      "fixed_stress_quotient_representatives": []
+    },
+    {
+      "generator_weight": 9,
+      "additional_R_decrease": 3,
+      "cochains": 16,
+      "equations": 50,
+      "jacobi_rank": 11,
+      "cocycles": 5,
+      "generator_changes": 4,
+      "boundary_rank": 4,
+      "mixed_virasoro_cohomology": 1,
+      "quotient_representatives": [
+        "-2*u6_0*z**4/7 + 2*u6_1*z**3/21"
+      ],
+      "primary_generator_changes": [],
+      "fixed_stress_cocycles": 5,
+      "fixed_stress_mixed_cohomology": 1,
+      "fixed_stress_quotient_representatives": [
+        "-2*u6_0*z**4/7 + 2*u6_1*z**3/21"
+      ]
+    },
+    {
+      "generator_weight": 9,
+      "additional_R_decrease": 4,
+      "cochains": 6,
+      "equations": 24,
+      "jacobi_rank": 4,
+      "cocycles": 2,
+      "generator_changes": 1,
+      "boundary_rank": 1,
+      "mixed_virasoro_cohomology": 1,
+      "quotient_representatives": [
+        "-5*u5_0*z**5/26 + 5*u5_1*z**4/26 - 5*u5_2*z**3/143"
+      ],
+      "primary_generator_changes": [],
+      "fixed_stress_cocycles": 2,
+      "fixed_stress_mixed_cohomology": 1,
+      "fixed_stress_quotient_representatives": [
+        "-5*u5_0*z**5/26 + 5*u5_1*z**4/26 - 5*u5_2*z**3/143"
+      ]
+    },
+    {
+      "generator_weight": 9,
+      "additional_R_decrease": 5,
+      "cochains": 16,
+      "equations": 60,
+      "jacobi_rank": 12,
+      "cocycles": 4,
+      "generator_changes": 3,
+      "boundary_rank": 3,
+      "mixed_virasoro_cohomology": 1,
+      "quotient_representatives": [
+        "2*u2_0**2*z**6/105 - 3*u2_0*u2_1*z**5/35 - u2_0*u2_2*z**4/35 + 2*u2_0*u2_3*z**3/105 + u2_1**2*z**4/7 - 2*u2_1*u2_2*z**3/35"
+      ],
+      "primary_generator_changes": [],
+      "fixed_stress_cocycles": 4,
+      "fixed_stress_mixed_cohomology": 1,
+      "fixed_stress_quotient_representatives": [
+        "2*u2_0**2*z**6/105 - 3*u2_0*u2_1*z**5/35 - u2_0*u2_2*z**4/35 + 2*u2_0*u2_3*z**3/105 + u2_1**2*z**4/7 - 2*u2_1*u2_2*z**3/35"
+      ]
+    },
+    {
+      "generator_weight": 9,
+      "additional_R_decrease": 7,
+      "cochains": 9,
+      "equations": 50,
+      "jacobi_rank": 8,
+      "cocycles": 1,
+      "generator_changes": 1,
+      "boundary_rank": 1,
+      "mixed_virasoro_cohomology": 0,
+      "quotient_representatives": [],
+      "primary_generator_changes": [],
+      "fixed_stress_cocycles": 1,
+      "fixed_stress_mixed_cohomology": 0,
+      "fixed_stress_quotient_representatives": []
+    },
+    {
+      "generator_weight": 9,
+      "additional_R_decrease": 9,
+      "cochains": 1,
+      "equations": 8,
+      "jacobi_rank": 1,
+      "cocycles": 0,
+      "generator_changes": 0,
+      "boundary_rank": 0,
+      "mixed_virasoro_cohomology": 0,
+      "quotient_representatives": [],
+      "primary_generator_changes": [],
+      "fixed_stress_cocycles": 0,
+      "fixed_stress_mixed_cohomology": 0,
+      "fixed_stress_quotient_representatives": []
+    },
+    {
+      "generator_weight": 12,
+      "additional_R_decrease": 1,
+      "cochains": 19,
+      "equations": 44,
+      "jacobi_rank": 13,
+      "cocycles": 6,
+      "generator_changes": 6,
+      "boundary_rank": 3,
+      "mixed_virasoro_cohomology": 3,
+      "quotient_representatives": [
+        "u5_0*u6_1*z - 6*u5_1*u6_0*z/5",
+        "u2_0*u9_1*z - 9*u2_1*u9_0*z/2",
+        "u2_0**3*u5_1*z - 5*u2_0**2*u2_1*u5_0*z/2"
+      ],
+      "primary_generator_changes": [
+        "u5_0*u6_1 - 6*u5_1*u6_0/5",
+        "u2_0*u9_1 - 9*u2_1*u9_0/2",
+        "u2_0**3*u5_1 - 5*u2_0**2*u2_1*u5_0/2"
+      ],
+      "fixed_stress_cocycles": 3,
+      "fixed_stress_mixed_cohomology": 0,
+      "fixed_stress_quotient_representatives": []
+    },
+    {
+      "generator_weight": 12,
+      "additional_R_decrease": 2,
+      "cochains": 36,
+      "equations": 92,
+      "jacobi_rank": 25,
+      "cocycles": 11,
+      "generator_changes": 11,
+      "boundary_rank": 10,
+      "mixed_virasoro_cohomology": 1,
+      "quotient_representatives": [
+        "u2_0**2*u6_2*z - 13*u2_0*u2_1*u6_1*z/2 - 3*u2_0*u2_2*u6_0*z + 27*u2_1**2*u6_0*z/2"
+      ],
+      "primary_generator_changes": [
+        "u2_0**2*u6_2 - 13*u2_0*u2_1*u6_1/2 - 3*u2_0*u2_2*u6_0 + 27*u2_1**2*u6_0/2"
+      ],
+      "fixed_stress_cocycles": 10,
+      "fixed_stress_mixed_cohomology": 0,
+      "fixed_stress_quotient_representatives": []
+    },
+    {
+      "generator_weight": 12,
+      "additional_R_decrease": 3,
+      "cochains": 27,
+      "equations": 78,
+      "jacobi_rank": 19,
+      "cocycles": 8,
+      "generator_changes": 7,
+      "boundary_rank": 7,
+      "mixed_virasoro_cohomology": 1,
+      "quotient_representatives": [
+        "-3*u9_0*z**4/10 + u9_1*z**3/15"
+      ],
+      "primary_generator_changes": [],
+      "fixed_stress_cocycles": 8,
+      "fixed_stress_mixed_cohomology": 1,
+      "fixed_stress_quotient_representatives": [
+        "-3*u9_0*z**4/10 + u9_1*z**3/15"
+      ]
+    },
+    {
+      "generator_weight": 12,
+      "additional_R_decrease": 4,
+      "cochains": 45,
+      "equations": 146,
+      "jacobi_rank": 31,
+      "cocycles": 14,
+      "generator_changes": 11,
+      "boundary_rank": 11,
+      "mixed_virasoro_cohomology": 3,
+      "quotient_representatives": [
+        "-4*u8_0*z**5/19 + 5*u8_1*z**4/38 - 5*u8_2*z**3/323",
+        "-286*u2_0*u6_0*z**5/3507 + 14066*u2_0*u6_1*z**4/52605 - 3778*u2_0*u6_2*z**3/52605 - 3497*u2_1*u6_0*z**4/5845 + 3497*u2_1*u6_1*z**3/17535",
+        "2314*u2_0*u6_0*z**5/17535 - 15301*u2_0*u6_1*z**4/52605 + 3818*u2_0*u6_2*z**3/52605 + 3172*u2_1*u6_0*z**4/5845 - 3172*u2_1*u6_1*z**3/17535"
+      ],
+      "primary_generator_changes": [],
+      "fixed_stress_cocycles": 14,
+      "fixed_stress_mixed_cohomology": 3,
+      "fixed_stress_quotient_representatives": [
+        "-4*u8_0*z**5/19 + 5*u8_1*z**4/38 - 5*u8_2*z**3/323",
+        "-286*u2_0*u6_0*z**5/3507 + 14066*u2_0*u6_1*z**4/52605 - 3778*u2_0*u6_2*z**3/52605 - 3497*u2_1*u6_0*z**4/5845 + 3497*u2_1*u6_1*z**3/17535",
+        "2314*u2_0*u6_0*z**5/17535 - 15301*u2_0*u6_1*z**4/52605 + 3818*u2_0*u6_2*z**3/52605 + 3172*u2_1*u6_0*z**4/5845 - 3172*u2_1*u6_1*z**3/17535"
+      ]
+    },
+    {
+      "generator_weight": 12,
+      "additional_R_decrease": 5,
+      "cochains": 28,
+      "equations": 100,
+      "jacobi_rank": 20,
+      "cocycles": 8,
+      "generator_changes": 6,
+      "boundary_rank": 6,
+      "mixed_virasoro_cohomology": 2,
+      "quotient_representatives": [
+        "-24607*u2_0*u5_0*z**6/1498770 + 6413*u2_0*u5_1*z**5/57645 - 81397*u2_0*u5_2*z**4/1498770 + 2053*u2_0*u5_3*z**3/749385 - 87461*u2_1*u5_0*z**5/428220 + 979*u2_1*u5_1*z**4/47580 + 6349*u2_1*u5_2*z**3/214110 + 605*u2_2*u5_0*z**4/3294 - 121*u2_2*u5_1*z**3/1647",
+        "379*u2_0*u5_0*z**6/8190 - 53*u2_0*u5_1*z**5/315 + 529*u2_0*u5_2*z**4/8190 - u2_0*u5_3*z**3/4095 + 497*u2_1*u5_0*z**5/2340 + 17*u2_1*u5_1*z**4/260 - 73*u2_1*u5_2*z**3/1170 - 5*u2_2*u5_0*z**4/18 + u2_2*u5_1*z**3/9"
+      ],
+      "primary_generator_changes": [],
+      "fixed_stress_cocycles": 8,
+      "fixed_stress_mixed_cohomology": 2,
+      "fixed_stress_quotient_representatives": [
+        "-24607*u2_0*u5_0*z**6/1498770 + 6413*u2_0*u5_1*z**5/57645 - 81397*u2_0*u5_2*z**4/1498770 + 2053*u2_0*u5_3*z**3/749385 - 87461*u2_1*u5_0*z**5/428220 + 979*u2_1*u5_1*z**4/47580 + 6349*u2_1*u5_2*z**3/214110 + 605*u2_2*u5_0*z**4/3294 - 121*u2_2*u5_1*z**3/1647",
+        "379*u2_0*u5_0*z**6/8190 - 53*u2_0*u5_1*z**5/315 + 529*u2_0*u5_2*z**4/8190 - u2_0*u5_3*z**3/4095 + 497*u2_1*u5_0*z**5/2340 + 17*u2_1*u5_1*z**4/260 - 73*u2_1*u5_2*z**3/1170 - 5*u2_2*u5_0*z**4/18 + u2_2*u5_1*z**3/9"
+      ]
+    },
+    {
+      "generator_weight": 12,
+      "additional_R_decrease": 6,
+      "cochains": 39,
+      "equations": 152,
+      "jacobi_rank": 30,
+      "cocycles": 9,
+      "generator_changes": 8,
+      "boundary_rank": 8,
+      "mixed_virasoro_cohomology": 1,
+      "quotient_representatives": [
+        "-53*u2_0**3*z**7/24300 + 371*u2_0**2*u2_1*z**6/24300 + 14*u2_0**2*u2_2*z**5/675 - 1211*u2_0**2*u2_3*z**4/48600 + 133*u2_0**2*u2_4*z**3/24300 - 217*u2_0*u2_1**2*z**5/3600 + 217*u2_0*u2_1*u2_2*z**4/3600 - 217*u2_0*u2_1*u2_3*z**3/16200"
+      ],
+      "primary_generator_changes": [],
+      "fixed_stress_cocycles": 9,
+      "fixed_stress_mixed_cohomology": 1,
+      "fixed_stress_quotient_representatives": [
+        "-53*u2_0**3*z**7/24300 + 371*u2_0**2*u2_1*z**6/24300 + 14*u2_0**2*u2_2*z**5/675 - 1211*u2_0**2*u2_3*z**4/48600 + 133*u2_0**2*u2_4*z**3/24300 - 217*u2_0*u2_1**2*z**5/3600 + 217*u2_0*u2_1*u2_2*z**4/3600 - 217*u2_0*u2_1*u2_3*z**3/16200"
+      ]
+    },
+    {
+      "generator_weight": 12,
+      "additional_R_decrease": 7,
+      "cochains": 9,
+      "equations": 50,
+      "jacobi_rank": 8,
+      "cocycles": 1,
+      "generator_changes": 1,
+      "boundary_rank": 1,
+      "mixed_virasoro_cohomology": 0,
+      "quotient_representatives": [],
+      "primary_generator_changes": [],
+      "fixed_stress_cocycles": 1,
+      "fixed_stress_mixed_cohomology": 0,
+      "fixed_stress_quotient_representatives": []
+    },
+    {
+      "generator_weight": 12,
+      "additional_R_decrease": 8,
+      "cochains": 30,
+      "equations": 140,
+      "jacobi_rank": 25,
+      "cocycles": 5,
+      "generator_changes": 5,
+      "boundary_rank": 5,
+      "mixed_virasoro_cohomology": 0,
+      "quotient_representatives": [],
+      "primary_generator_changes": [],
+      "fixed_stress_cocycles": 5,
+      "fixed_stress_mixed_cohomology": 0,
+      "fixed_stress_quotient_representatives": []
+    },
+    {
+      "generator_weight": 12,
+      "additional_R_decrease": 10,
+      "cochains": 12,
+      "equations": 84,
+      "jacobi_rank": 11,
+      "cocycles": 1,
+      "generator_changes": 1,
+      "boundary_rank": 1,
+      "mixed_virasoro_cohomology": 0,
+      "quotient_representatives": [],
+      "primary_generator_changes": [],
+      "fixed_stress_cocycles": 1,
+      "fixed_stress_mixed_cohomology": 0,
+      "fixed_stress_quotient_representatives": []
+    },
+    {
+      "generator_weight": 12,
+      "additional_R_decrease": 12,
+      "cochains": 1,
+      "equations": 10,
+      "jacobi_rank": 1,
+      "cocycles": 0,
+      "generator_changes": 0,
+      "boundary_rank": 0,
+      "mixed_virasoro_cohomology": 0,
+      "quotient_representatives": [],
+      "primary_generator_changes": [],
+      "fixed_stress_cocycles": 0,
+      "fixed_stress_mixed_cohomology": 0,
+      "fixed_stress_quotient_representatives": []
+    }
+  ],
+  "mixed_virasoro_totals": {
+    "cochains": 386,
+    "cocycles": 103,
+    "generator_changes": 88,
+    "boundary_rank": 82,
+    "mixed_virasoro_cohomology": 21,
+    "fixed_stress_cocycles": 97,
+    "fixed_stress_mixed_cohomology": 15
+  },
+  "seconds": 3.469448500080034
+}

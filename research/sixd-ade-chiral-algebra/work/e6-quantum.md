@@ -1,5 +1,7 @@
 # E6 seed OPE from two exact correlators
 
+The subsequent [complete E6 comparison](e6-identification.md) extends these seed results to every generating OPE. The calculations below remain the initial input to that proof.
+
 Two meromorphic correlators determine the complete singular OPEs of the weight-five and weight-six E6 seed fields. This gives new quantum data beyond the leading gradient bracket, proves that the weight-six seed cannot decouple, and reduces the physical E6 algebra to weak generation by its stress tensor and the weight-five Casimir. The derivation uses the established physical PBW spectrum, Virasoro Ward identities, and real positive-norm half-BPS normalization. It imports no principal W-algebra structure constants. New deductions dated 2026-11-15 await independent review.
 
 ## Spectrum and notation

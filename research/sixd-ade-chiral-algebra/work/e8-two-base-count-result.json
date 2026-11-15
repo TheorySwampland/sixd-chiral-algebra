@@ -1,0 +1,1615 @@
+{
+  "degrees": [
+    2,
+    8,
+    12,
+    14,
+    18,
+    20,
+    24,
+    30
+  ],
+  "groups": {
+    "two_base": {
+      "pairs": [
+        [
+          8,
+          8
+        ],
+        [
+          8,
+          12
+        ],
+        [
+          8,
+          14
+        ],
+        [
+          8,
+          18
+        ],
+        [
+          8,
+          20
+        ],
+        [
+          8,
+          24
+        ],
+        [
+          8,
+          30
+        ],
+        [
+          12,
+          12
+        ],
+        [
+          12,
+          14
+        ],
+        [
+          12,
+          18
+        ],
+        [
+          12,
+          20
+        ],
+        [
+          12,
+          24
+        ],
+        [
+          12,
+          30
+        ]
+      ],
+      "total_columns": 416806,
+      "pair_counts": {
+        "8,8": 220,
+        "8,12": 744,
+        "8,14": 1325,
+        "8,18": 4003,
+        "8,20": 6815,
+        "8,24": 19080,
+        "8,30": 83170,
+        "12,12": 2320,
+        "12,14": 4003,
+        "12,18": 11464,
+        "12,20": 19080,
+        "12,24": 51353,
+        "12,30": 213229
+      },
+      "largest_block": {
+        "columns": 10508,
+        "loss": 22,
+        "input_pair": [
+          12,
+          30
+        ],
+        "output_factors": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          8
+        ]
+      },
+      "by_loss": {
+        "2": {
+          "columns": 3066,
+          "factor_blocks": 193,
+          "largest_block": 40,
+          "largest_input_pair": [
+            12,
+            30
+          ],
+          "largest_output_factors": [
+            2,
+            2,
+            8,
+            12,
+            14
+          ]
+        },
+        "4": {
+          "columns": 7598,
+          "factor_blocks": 161,
+          "largest_block": 126,
+          "largest_input_pair": [
+            12,
+            30
+          ],
+          "largest_output_factors": [
+            2,
+            8,
+            12,
+            14
+          ]
+        },
+        "6": {
+          "columns": 14523,
+          "factor_blocks": 132,
+          "largest_block": 370,
+          "largest_input_pair": [
+            12,
+            30
+          ],
+          "largest_output_factors": [
+            2,
+            2,
+            2,
+            8,
+            8,
+            12
+          ]
+        },
+        "8": {
+          "columns": 23095,
+          "factor_blocks": 108,
+          "largest_block": 746,
+          "largest_input_pair": [
+            12,
+            30
+          ],
+          "largest_output_factors": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            8,
+            12
+          ]
+        },
+        "10": {
+          "columns": 32229,
+          "factor_blocks": 89,
+          "largest_block": 1615,
+          "largest_input_pair": [
+            12,
+            30
+          ],
+          "largest_output_factors": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            8,
+            12
+          ]
+        },
+        "12": {
+          "columns": 40321,
+          "factor_blocks": 71,
+          "largest_block": 2845,
+          "largest_input_pair": [
+            12,
+            30
+          ],
+          "largest_output_factors": [
+            2,
+            2,
+            2,
+            2,
+            8,
+            12
+          ]
+        },
+        "14": {
+          "columns": 45974,
+          "factor_blocks": 57,
+          "largest_block": 3771,
+          "largest_input_pair": [
+            12,
+            30
+          ],
+          "largest_output_factors": [
+            2,
+            2,
+            2,
+            8,
+            12
+          ]
+        },
+        "16": {
+          "columns": 48409,
+          "factor_blocks": 46,
+          "largest_block": 5104,
+          "largest_input_pair": [
+            12,
+            30
+          ],
+          "largest_output_factors": [
+            2,
+            2,
+            2,
+            2,
+            8,
+            8
+          ]
+        },
+        "18": {
+          "columns": 47059,
+          "factor_blocks": 35,
+          "largest_block": 6475,
+          "largest_input_pair": [
+            12,
+            30
+          ],
+          "largest_output_factors": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            8
+          ]
+        },
+        "20": {
+          "columns": 42669,
+          "factor_blocks": 28,
+          "largest_block": 8993,
+          "largest_input_pair": [
+            12,
+            30
+          ],
+          "largest_output_factors": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            8
+          ]
+        },
+        "22": {
+          "columns": 35941,
+          "factor_blocks": 22,
+          "largest_block": 10508,
+          "largest_input_pair": [
+            12,
+            30
+          ],
+          "largest_output_factors": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            8
+          ]
+        },
+        "24": {
+          "columns": 27994,
+          "factor_blocks": 16,
+          "largest_block": 9666,
+          "largest_input_pair": [
+            12,
+            30
+          ],
+          "largest_output_factors": [
+            2,
+            2,
+            2,
+            2,
+            8
+          ]
+        },
+        "26": {
+          "columns": 20288,
+          "factor_blocks": 12,
+          "largest_block": 7194,
+          "largest_input_pair": [
+            12,
+            30
+          ],
+          "largest_output_factors": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ]
+        },
+        "28": {
+          "columns": 13439,
+          "factor_blocks": 9,
+          "largest_block": 7341,
+          "largest_input_pair": [
+            12,
+            30
+          ],
+          "largest_output_factors": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ]
+        },
+        "30": {
+          "columns": 8013,
+          "factor_blocks": 6,
+          "largest_block": 6074,
+          "largest_input_pair": [
+            12,
+            30
+          ],
+          "largest_output_factors": [
+            2,
+            2,
+            2,
+            2,
+            2
+          ]
+        },
+        "32": {
+          "columns": 4148,
+          "factor_blocks": 4,
+          "largest_block": 3774,
+          "largest_input_pair": [
+            12,
+            30
+          ],
+          "largest_output_factors": [
+            2,
+            2,
+            2,
+            2
+          ]
+        },
+        "34": {
+          "columns": 1618,
+          "factor_blocks": 3,
+          "largest_block": 1581,
+          "largest_input_pair": [
+            12,
+            30
+          ],
+          "largest_output_factors": [
+            2,
+            2,
+            2
+          ]
+        },
+        "36": {
+          "columns": 381,
+          "factor_blocks": 2,
+          "largest_block": 380,
+          "largest_input_pair": [
+            12,
+            30
+          ],
+          "largest_output_factors": [
+            2,
+            2
+          ]
+        },
+        "38": {
+          "columns": 40,
+          "factor_blocks": 1,
+          "largest_block": 40,
+          "largest_input_pair": [
+            12,
+            30
+          ],
+          "largest_output_factors": [
+            2
+          ]
+        },
+        "40": {
+          "columns": 1,
+          "factor_blocks": 1,
+          "largest_block": 1,
+          "largest_input_pair": [
+            12,
+            30
+          ],
+          "largest_output_factors": []
+        }
+      }
+    },
+    "quantum_four": {
+      "pairs": [
+        [
+          8,
+          8
+        ],
+        [
+          8,
+          12
+        ],
+        [
+          8,
+          14
+        ],
+        [
+          12,
+          12
+        ]
+      ],
+      "total_columns": 4609,
+      "pair_counts": {
+        "8,8": 220,
+        "8,12": 744,
+        "8,14": 1325,
+        "12,12": 2320
+      },
+      "largest_block": {
+        "columns": 295,
+        "loss": 14,
+        "input_pair": [
+          12,
+          12
+        ],
+        "output_factors": [
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "by_loss": {
+        "2": {
+          "columns": 228,
+          "factor_blocks": 22,
+          "largest_block": 16,
+          "largest_input_pair": [
+            12,
+            12
+          ],
+          "largest_output_factors": [
+            2,
+            2,
+            8,
+            8
+          ]
+        },
+        "4": {
+          "columns": 436,
+          "factor_blocks": 17,
+          "largest_block": 45,
+          "largest_input_pair": [
+            12,
+            12
+          ],
+          "largest_output_factors": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            8
+          ]
+        },
+        "6": {
+          "columns": 632,
+          "factor_blocks": 14,
+          "largest_block": 109,
+          "largest_input_pair": [
+            12,
+            12
+          ],
+          "largest_output_factors": [
+            2,
+            2,
+            2,
+            2,
+            8
+          ]
+        },
+        "8": {
+          "columns": 764,
+          "factor_blocks": 10,
+          "largest_block": 189,
+          "largest_input_pair": [
+            12,
+            12
+          ],
+          "largest_output_factors": [
+            2,
+            2,
+            2,
+            8
+          ]
+        },
+        "10": {
+          "columns": 787,
+          "factor_blocks": 8,
+          "largest_block": 203,
+          "largest_input_pair": [
+            12,
+            12
+          ],
+          "largest_output_factors": [
+            2,
+            2,
+            8
+          ]
+        },
+        "12": {
+          "columns": 704,
+          "factor_blocks": 6,
+          "largest_block": 254,
+          "largest_input_pair": [
+            12,
+            12
+          ],
+          "largest_output_factors": [
+            2,
+            2,
+            2,
+            2,
+            2
+          ]
+        },
+        "14": {
+          "columns": 558,
+          "factor_blocks": 5,
+          "largest_block": 295,
+          "largest_input_pair": [
+            12,
+            12
+          ],
+          "largest_output_factors": [
+            2,
+            2,
+            2,
+            2
+          ]
+        },
+        "16": {
+          "columns": 345,
+          "factor_blocks": 3,
+          "largest_block": 237,
+          "largest_input_pair": [
+            12,
+            12
+          ],
+          "largest_output_factors": [
+            2,
+            2,
+            2
+          ]
+        },
+        "18": {
+          "columns": 131,
+          "factor_blocks": 3,
+          "largest_block": 110,
+          "largest_input_pair": [
+            12,
+            12
+          ],
+          "largest_output_factors": [
+            2,
+            2
+          ]
+        },
+        "20": {
+          "columns": 23,
+          "factor_blocks": 2,
+          "largest_block": 22,
+          "largest_input_pair": [
+            12,
+            12
+          ],
+          "largest_output_factors": [
+            2
+          ]
+        },
+        "22": {
+          "columns": 1,
+          "factor_blocks": 1,
+          "largest_block": 1,
+          "largest_input_pair": [
+            12,
+            12
+          ],
+          "largest_output_factors": []
+        }
+      }
+    },
+    "seed_stress": {
+      "pairs": [
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          8
+        ],
+        [
+          2,
+          12
+        ]
+      ],
+      "total_columns": 144,
+      "pair_counts": {
+        "2,2": 1,
+        "2,8": 28,
+        "2,12": 115
+      },
+      "largest_block": {
+        "columns": 31,
+        "loss": 6,
+        "input_pair": [
+          2,
+          12
+        ],
+        "output_factors": [
+          2,
+          2,
+          2
+        ]
+      },
+      "by_loss": {
+        "2": {
+          "columns": 25,
+          "factor_blocks": 4,
+          "largest_block": 10,
+          "largest_input_pair": [
+            2,
+            12
+          ],
+          "largest_output_factors": [
+            2,
+            8
+          ]
+        },
+        "4": {
+          "columns": 36,
+          "factor_blocks": 3,
+          "largest_block": 18,
+          "largest_input_pair": [
+            2,
+            12
+          ],
+          "largest_output_factors": [
+            2,
+            2,
+            2,
+            2
+          ]
+        },
+        "6": {
+          "columns": 39,
+          "factor_blocks": 2,
+          "largest_block": 31,
+          "largest_input_pair": [
+            2,
+            12
+          ],
+          "largest_output_factors": [
+            2,
+            2,
+            2
+          ]
+        },
+        "8": {
+          "columns": 31,
+          "factor_blocks": 2,
+          "largest_block": 30,
+          "largest_input_pair": [
+            2,
+            12
+          ],
+          "largest_output_factors": [
+            2,
+            2
+          ]
+        },
+        "10": {
+          "columns": 12,
+          "factor_blocks": 1,
+          "largest_block": 12,
+          "largest_input_pair": [
+            2,
+            12
+          ],
+          "largest_output_factors": [
+            2
+          ]
+        },
+        "12": {
+          "columns": 1,
+          "factor_blocks": 1,
+          "largest_block": 1,
+          "largest_input_pair": [
+            2,
+            12
+          ],
+          "largest_output_factors": []
+        }
+      }
+    },
+    "full_stress": {
+      "pairs": [
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          8
+        ],
+        [
+          2,
+          12
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          18
+        ],
+        [
+          2,
+          20
+        ],
+        [
+          2,
+          24
+        ],
+        [
+          2,
+          30
+        ]
+      ],
+      "total_columns": 25516,
+      "pair_counts": {
+        "2,2": 1,
+        "2,8": 28,
+        "2,12": 115,
+        "2,14": 220,
+        "2,18": 744,
+        "2,20": 1325,
+        "2,24": 4003,
+        "2,30": 19080
+      },
+      "largest_block": {
+        "columns": 1346,
+        "loss": 20,
+        "input_pair": [
+          2,
+          30
+        ],
+        "output_factors": [
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "by_loss": {
+        "2": {
+          "columns": 542,
+          "factor_blocks": 44,
+          "largest_block": 25,
+          "largest_input_pair": [
+            2,
+            30
+          ],
+          "largest_output_factors": [
+            2,
+            2,
+            2,
+            2,
+            8,
+            12
+          ]
+        },
+        "4": {
+          "columns": 1150,
+          "factor_blocks": 36,
+          "largest_block": 91,
+          "largest_input_pair": [
+            2,
+            30
+          ],
+          "largest_output_factors": [
+            2,
+            2,
+            2,
+            8,
+            12
+          ]
+        },
+        "6": {
+          "columns": 1909,
+          "factor_blocks": 29,
+          "largest_block": 200,
+          "largest_input_pair": [
+            2,
+            30
+          ],
+          "largest_output_factors": [
+            2,
+            2,
+            8,
+            12
+          ]
+        },
+        "8": {
+          "columns": 2652,
+          "factor_blocks": 22,
+          "largest_block": 342,
+          "largest_input_pair": [
+            2,
+            30
+          ],
+          "largest_output_factors": [
+            2,
+            2,
+            2,
+            8,
+            8
+          ]
+        },
+        "10": {
+          "columns": 3189,
+          "factor_blocks": 18,
+          "largest_block": 567,
+          "largest_input_pair": [
+            2,
+            30
+          ],
+          "largest_output_factors": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            8
+          ]
+        },
+        "12": {
+          "columns": 3492,
+          "factor_blocks": 14,
+          "largest_block": 973,
+          "largest_input_pair": [
+            2,
+            30
+          ],
+          "largest_output_factors": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            8
+          ]
+        },
+        "14": {
+          "columns": 3385,
+          "factor_blocks": 10,
+          "largest_block": 1333,
+          "largest_input_pair": [
+            2,
+            30
+          ],
+          "largest_output_factors": [
+            2,
+            2,
+            2,
+            2,
+            8
+          ]
+        },
+        "16": {
+          "columns": 3001,
+          "factor_blocks": 8,
+          "largest_block": 1326,
+          "largest_input_pair": [
+            2,
+            30
+          ],
+          "largest_output_factors": [
+            2,
+            2,
+            2,
+            8
+          ]
+        },
+        "18": {
+          "columns": 2411,
+          "factor_blocks": 6,
+          "largest_block": 1231,
+          "largest_input_pair": [
+            2,
+            30
+          ],
+          "largest_output_factors": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ]
+        },
+        "20": {
+          "columns": 1732,
+          "factor_blocks": 4,
+          "largest_block": 1346,
+          "largest_input_pair": [
+            2,
+            30
+          ],
+          "largest_output_factors": [
+            2,
+            2,
+            2,
+            2,
+            2
+          ]
+        },
+        "22": {
+          "columns": 1171,
+          "factor_blocks": 3,
+          "largest_block": 1123,
+          "largest_input_pair": [
+            2,
+            30
+          ],
+          "largest_output_factors": [
+            2,
+            2,
+            2,
+            2
+          ]
+        },
+        "24": {
+          "columns": 641,
+          "factor_blocks": 2,
+          "largest_block": 640,
+          "largest_input_pair": [
+            2,
+            30
+          ],
+          "largest_output_factors": [
+            2,
+            2,
+            2
+          ]
+        },
+        "26": {
+          "columns": 210,
+          "factor_blocks": 1,
+          "largest_block": 210,
+          "largest_input_pair": [
+            2,
+            30
+          ],
+          "largest_output_factors": [
+            2,
+            2
+          ]
+        },
+        "28": {
+          "columns": 30,
+          "factor_blocks": 1,
+          "largest_block": 30,
+          "largest_input_pair": [
+            2,
+            30
+          ],
+          "largest_output_factors": [
+            2
+          ]
+        },
+        "30": {
+          "columns": 1,
+          "factor_blocks": 1,
+          "largest_block": 1,
+          "largest_input_pair": [
+            2,
+            30
+          ],
+          "largest_output_factors": []
+        }
+      }
+    },
+    "sum_at_most_36": {
+      "pairs": [
+        [
+          8,
+          8
+        ],
+        [
+          8,
+          12
+        ],
+        [
+          8,
+          14
+        ],
+        [
+          12,
+          12
+        ],
+        [
+          8,
+          18
+        ],
+        [
+          12,
+          14
+        ],
+        [
+          8,
+          20
+        ],
+        [
+          14,
+          14
+        ],
+        [
+          12,
+          18
+        ],
+        [
+          8,
+          24
+        ],
+        [
+          12,
+          20
+        ],
+        [
+          14,
+          18
+        ],
+        [
+          14,
+          20
+        ],
+        [
+          12,
+          24
+        ],
+        [
+          18,
+          18
+        ]
+      ],
+      "total_columns": 229099,
+      "pair_counts": {
+        "8,8": 220,
+        "8,12": 744,
+        "8,14": 1325,
+        "12,12": 2320,
+        "8,18": 4003,
+        "12,14": 4003,
+        "8,20": 6815,
+        "14,14": 6815,
+        "12,18": 11464,
+        "8,24": 19080,
+        "12,20": 19080,
+        "14,18": 19080,
+        "14,20": 31444,
+        "12,24": 51353,
+        "18,18": 51353
+      },
+      "largest_block": {
+        "columns": 3247,
+        "loss": 18,
+        "input_pair": [
+          12,
+          24
+        ],
+        "output_factors": [
+          2,
+          2,
+          2,
+          2,
+          8
+        ]
+      },
+      "by_loss": {
+        "2": {
+          "columns": 2906,
+          "factor_blocks": 199,
+          "largest_block": 28,
+          "largest_input_pair": [
+            12,
+            24
+          ],
+          "largest_output_factors": [
+            2,
+            2,
+            8,
+            8,
+            12
+          ]
+        },
+        "4": {
+          "columns": 6824,
+          "factor_blocks": 162,
+          "largest_block": 96,
+          "largest_input_pair": [
+            12,
+            24
+          ],
+          "largest_output_factors": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            8,
+            12
+          ]
+        },
+        "6": {
+          "columns": 12322,
+          "factor_blocks": 135,
+          "largest_block": 275,
+          "largest_input_pair": [
+            12,
+            24
+          ],
+          "largest_output_factors": [
+            2,
+            2,
+            2,
+            2,
+            8,
+            12
+          ]
+        },
+        "8": {
+          "columns": 18503,
+          "factor_blocks": 107,
+          "largest_block": 575,
+          "largest_input_pair": [
+            12,
+            24
+          ],
+          "largest_output_factors": [
+            2,
+            2,
+            2,
+            8,
+            12
+          ]
+        },
+        "10": {
+          "columns": 24188,
+          "factor_blocks": 89,
+          "largest_block": 851,
+          "largest_input_pair": [
+            12,
+            24
+          ],
+          "largest_output_factors": [
+            2,
+            2,
+            2,
+            2,
+            8,
+            8
+          ]
+        },
+        "12": {
+          "columns": 28216,
+          "factor_blocks": 69,
+          "largest_block": 1245,
+          "largest_input_pair": [
+            12,
+            24
+          ],
+          "largest_output_factors": [
+            2,
+            2,
+            2,
+            8,
+            8
+          ]
+        },
+        "14": {
+          "columns": 29762,
+          "factor_blocks": 56,
+          "largest_block": 1978,
+          "largest_input_pair": [
+            12,
+            24
+          ],
+          "largest_output_factors": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            8
+          ]
+        },
+        "16": {
+          "columns": 28643,
+          "factor_blocks": 43,
+          "largest_block": 2842,
+          "largest_input_pair": [
+            12,
+            24
+          ],
+          "largest_output_factors": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            8
+          ]
+        },
+        "18": {
+          "columns": 25123,
+          "factor_blocks": 34,
+          "largest_block": 3247,
+          "largest_input_pair": [
+            12,
+            24
+          ],
+          "largest_output_factors": [
+            2,
+            2,
+            2,
+            2,
+            8
+          ]
+        },
+        "20": {
+          "columns": 20159,
+          "factor_blocks": 25,
+          "largest_block": 2678,
+          "largest_input_pair": [
+            12,
+            24
+          ],
+          "largest_output_factors": [
+            2,
+            2,
+            2,
+            8
+          ]
+        },
+        "22": {
+          "columns": 14690,
+          "factor_blocks": 20,
+          "largest_block": 2689,
+          "largest_input_pair": [
+            12,
+            24
+          ],
+          "largest_output_factors": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ]
+        },
+        "24": {
+          "columns": 9565,
+          "factor_blocks": 14,
+          "largest_block": 2602,
+          "largest_input_pair": [
+            12,
+            24
+          ],
+          "largest_output_factors": [
+            2,
+            2,
+            2,
+            2,
+            2
+          ]
+        },
+        "26": {
+          "columns": 5317,
+          "factor_blocks": 11,
+          "largest_block": 1908,
+          "largest_input_pair": [
+            12,
+            24
+          ],
+          "largest_output_factors": [
+            2,
+            2,
+            2,
+            2
+          ]
+        },
+        "28": {
+          "columns": 2231,
+          "factor_blocks": 7,
+          "largest_block": 950,
+          "largest_input_pair": [
+            12,
+            24
+          ],
+          "largest_output_factors": [
+            2,
+            2,
+            2
+          ]
+        },
+        "30": {
+          "columns": 579,
+          "factor_blocks": 6,
+          "largest_block": 272,
+          "largest_input_pair": [
+            12,
+            24
+          ],
+          "largest_output_factors": [
+            2,
+            2
+          ]
+        },
+        "32": {
+          "columns": 69,
+          "factor_blocks": 3,
+          "largest_block": 34,
+          "largest_input_pair": [
+            12,
+            24
+          ],
+          "largest_output_factors": [
+            2
+          ]
+        },
+        "34": {
+          "columns": 2,
+          "factor_blocks": 2,
+          "largest_block": 1,
+          "largest_input_pair": [
+            12,
+            24
+          ],
+          "largest_output_factors": []
+        }
+      }
+    },
+    "initial_six": {
+      "pairs": [
+        [
+          8,
+          8
+        ],
+        [
+          8,
+          12
+        ],
+        [
+          8,
+          14
+        ],
+        [
+          12,
+          12
+        ],
+        [
+          8,
+          18
+        ],
+        [
+          12,
+          14
+        ]
+      ],
+      "total_columns": 12615,
+      "pair_counts": {
+        "8,8": 220,
+        "8,12": 744,
+        "8,14": 1325,
+        "12,12": 2320,
+        "8,18": 4003,
+        "12,14": 4003
+      },
+      "largest_block": {
+        "columns": 431,
+        "loss": 16,
+        "input_pair": [
+          8,
+          18
+        ],
+        "output_factors": [
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "by_loss": {
+        "2": {
+          "columns": 466,
+          "factor_blocks": 40,
+          "largest_block": 20,
+          "largest_input_pair": [
+            8,
+            18
+          ],
+          "largest_output_factors": [
+            2,
+            8,
+            12
+          ]
+        },
+        "4": {
+          "columns": 930,
+          "factor_blocks": 33,
+          "largest_block": 50,
+          "largest_input_pair": [
+            8,
+            18
+          ],
+          "largest_output_factors": [
+            2,
+            2,
+            8,
+            8
+          ]
+        },
+        "6": {
+          "columns": 1440,
+          "factor_blocks": 26,
+          "largest_block": 116,
+          "largest_input_pair": [
+            8,
+            18
+          ],
+          "largest_output_factors": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            8
+          ]
+        },
+        "8": {
+          "columns": 1842,
+          "factor_blocks": 20,
+          "largest_block": 233,
+          "largest_input_pair": [
+            8,
+            18
+          ],
+          "largest_output_factors": [
+            2,
+            2,
+            2,
+            2,
+            8
+          ]
+        },
+        "10": {
+          "columns": 2007,
+          "factor_blocks": 16,
+          "largest_block": 339,
+          "largest_input_pair": [
+            8,
+            18
+          ],
+          "largest_output_factors": [
+            2,
+            2,
+            2,
+            8
+          ]
+        },
+        "12": {
+          "columns": 1944,
+          "factor_blocks": 12,
+          "largest_block": 308,
+          "largest_input_pair": [
+            8,
+            18
+          ],
+          "largest_output_factors": [
+            2,
+            2,
+            8
+          ]
+        },
+        "14": {
+          "columns": 1646,
+          "factor_blocks": 9,
+          "largest_block": 408,
+          "largest_input_pair": [
+            8,
+            18
+          ],
+          "largest_output_factors": [
+            2,
+            2,
+            2,
+            2,
+            2
+          ]
+        },
+        "16": {
+          "columns": 1243,
+          "factor_blocks": 7,
+          "largest_block": 431,
+          "largest_input_pair": [
+            8,
+            18
+          ],
+          "largest_output_factors": [
+            2,
+            2,
+            2,
+            2
+          ]
+        },
+        "18": {
+          "columns": 759,
+          "factor_blocks": 5,
+          "largest_block": 314,
+          "largest_input_pair": [
+            8,
+            18
+          ],
+          "largest_output_factors": [
+            2,
+            2,
+            2
+          ]
+        },
+        "20": {
+          "columns": 287,
+          "factor_blocks": 4,
+          "largest_block": 132,
+          "largest_input_pair": [
+            8,
+            18
+          ],
+          "largest_output_factors": [
+            2,
+            2
+          ]
+        },
+        "22": {
+          "columns": 49,
+          "factor_blocks": 3,
+          "largest_block": 24,
+          "largest_input_pair": [
+            8,
+            18
+          ],
+          "largest_output_factors": [
+            2
+          ]
+        },
+        "24": {
+          "columns": 2,
+          "factor_blocks": 2,
+          "largest_block": 1,
+          "largest_input_pair": [
+            8,
+            18
+          ],
+          "largest_output_factors": []
+        }
+      }
+    }
+  }
+}
