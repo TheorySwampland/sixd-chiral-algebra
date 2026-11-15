@@ -82,7 +82,7 @@ Higher generators likewise have quantum terms invisible to the leading bracket. 
 
 Its uniqueness theorem for jets of affine symplectic varieties cannot be imported merely because the Casimir base is an affine space. Here the ordinary bracket obtained by setting derivatives and \(\lambda\) to zero is zero, while the vertex bracket is nonzero and first order in \(\lambda\). The Casimir base with that ordinary bracket is not a positive-dimensional symplectic variety. The rank-one example already has a family of central charges despite its affine-line base.
 
-A sufficient remaining mathematical theorem would identify the allowed graded coisson deformation classes for this Coxeter bracket and show that, after fixing the conformal central charge, all quantizations compatible with the physical filtration are equivalent to the principal one. No vanishing of those deformation groups is asserted here.
+A sufficient remaining mathematical theorem would identify the allowed graded coisson deformation classes for this Coxeter bracket and show that, after fixing the conformal central charge, all quantizations compatible with the physical filtration are equivalent to the principal one. No vanishing of those deformation groups is asserted here. The subsequent [Cartan-cover analysis](cartan-quantization.md) computes the ordinary Weyl-equivariant cover case and isolates the additional quantum descent problem on the quotient.
 
 ## Why low A-series metric data do not select the parameter
 
@@ -99,7 +99,7 @@ Before imposing the finite-rank trace relations, set \(q_s=N^{(s-2)/2}p_s\) for 
 =ij\bigl(q_{i+j-2}-q_{i-1}q_{j-1}\bigr).
 \]
 
-The explicit \(N\) dependence disappears from these unrestricted low-degree metric formulas. Rank returns through the first finite trace relation and the number of independent coordinates. This does not prove that different quantum parameters have the same full filtered theory; it explains why the near-extremal metric alone, without normalization and higher quantum data, is insufficient to read off the physical \(C_{334}\) or Linshaw parameter. The nonzero spin-raising conclusion remains valid and is proved in [the comparison note](secondary-ope-comparison.md).
+The explicit \(N\) dependence disappears from these unrestricted low-degree metric formulas. Rank returns through the first finite trace relation and the number of independent coordinates. This does not prove that different quantum parameters have the same full filtered theory; it explains why the near-extremal metric alone, without normalization and higher quantum data, is insufficient to read off the physical \(C_{334}\) or Linshaw parameter. The [subsequent scalar calculation](a-cubic-normalization.md) makes that normalization dependence explicit: the universal seed and gradient metric give \(\lambda_*=3c_N/(2Nn_3)\), leaving a particular ultraviolet cubic norm to determine. The nonzero spin-raising conclusion remains valid and is proved in [the comparison note](secondary-ope-comparison.md).
 
 ## Consequence
 

@@ -88,17 +88,21 @@ eq((-h * E * D / (12 * P)).subs({c: cn, h: n}), charge_ratio)
 eq(charge_ratio.subs(n, 4), -1)
 curve_A = -3 * c + 10 * n - 2 * c * n - 19 * n**2 + 2 * c * n**2 + 12 * n**3
 curve_B = -6 * c - 9 * c**2 - 28 * n + 120 * c * n - 2 * c**2 * n + 10 * n**2 - 147 * c * n**2 + 2 * c**2 * n**2 + 24 * n**3 + 36 * c * n**3
-kl_printed_lambda = -Q / (7 * (n - 1) * (4 * n - 1) * (16 * n**2 - 16 * n - 17) * H)
-eq((-curve_B / (7 * (c - 1) * (5 * c + 22) * curve_A)).subs(c, cn), kl_printed_lambda)
+physical_lambda = Q / (7 * (n - 1) * (4 * n - 1) * (16 * n**2 - 16 * n - 17) * H)
+# KL corrected the sign of the D curve in v4; it remains corrected in v6.
+eq((curve_B / (7 * (c - 1) * (5 * c + 22) * curve_A)).subs(c, cn), physical_lambda)
 x = (2 * c - 1) * (7 * c + 68) * (h - 4) * (c * h + 3 * c + 48 * h**2 - 52 * h) / (6 * (c + 24) * P)
 lambda_from_x = -(7 * c + 68) / ((c - 1) * (84 * (c + 24) * x - 49 * (7 * c + 68)))
-# The two printed source conversions disagree in sign. Preserve this as an
-# explicit check, rather than identifying inequivalent branches silently.
-eq(lambda_from_x.subs({c: cn, h: n}), -kl_printed_lambda)
+eq(lambda_from_x.subs({c: cn, h: n}), physical_lambda)
 eq(lambda_from_x.subs(h, 4), 1 / (49 * (c - 1)))
-eq((-curve_B / (7 * (c - 1) * (5 * c + 22) * curve_A)).subs(n, 4), -1 / (49 * (c - 1)))
+eq((curve_B / (7 * (c - 1) * (5 * c + 22) * curve_A)).subs(n, 4), 1 / (49 * (c - 1)))
+
+# The universal quartic normalization does not vanish at the physical point.
+normalization_factor = 1 - 49 * physical_lambda**2 * (cn - 25) * (cn - 1)
+regular_factor = 24 * (2 * n - 1) ** 2 * (2 * n + 1) ** 2 * (4 * n - 7) ** 2 * (16 * n**2 - 16 * n + 1) * (cn + 24) / ((n - 1) * (16 * n**2 - 16 * n - 17) ** 2 * H**2)
+eq(normalization_factor, regular_factor)
 
 print("Ward, associator, raising, commutator and D-parameter checks passed.")
 print("D4 K_0,K_2,K_4,K_6:", [s.factor(physical_K.subs({n: 4, m: j})) for j in (0, 2, 4, 6)])
-print("D4 printed KL lambda and invariant gamma:", kl_printed_lambda.subs(n, 4), physical_gamma.subs(n, 4))
-print("Prochazka's printed x-to-lambda conversion gives the opposite lambda sign.")
+print("D4 lambda and invariant gamma:", physical_lambda.subs(n, 4), physical_gamma.subs(n, 4))
+print("KL v6 and Prochazka parameters agree; universal quartic normalization is regular.")
