@@ -1,47 +1,46 @@
-\section{\lang{径向量子化与荷}{Radial quantization and charges}}\label{sec:radial}
+\section{\lang{物理态与残余作用}{Physical states and residual symmetry}}\label{sec:radial}
 
-\lang{以下列出定理~\ref{thm:main} 所用的全部物理输入。它们取自通常的局域超共形场论框架。特别把缝合的解析条件写出，便于区分代数结论与对给定理论的应用。以下常略去下标 $\g$。}
-{Here are the physical inputs to Theorem~\ref{thm:main}. They are formulated in the usual framework of local superconformal field theory. Making the analytic sewing condition explicit separates the algebraic conclusion from its application to any given theory. We usually suppress $\g$.}
+\subsection{\lang{局域理论所给的数据}{Data supplied by the local theory}}
+\lang{以下省略 $\g$。在给定的幺正局域超共形场论中，我们使用如下通常结构~\cite[\S\S2, 6--7]{tasi}。式~\eqref{eq:space} 的局域态域有正定径向内积、非负能量、超共形不变的非零真空 $\one$ 和态算符对应。内积第一槽反线性，第二槽线性。费米宇称是酉对合，故偶态与奇态正交。原有的超共形荷及其径向伴随在这个共同的代数域上作用。这里的伴随是普通 Hermitian 伴随，满足 $\langle l,Xb\rangle=\langle X^\dagger l,b\rangle$，移项时不另加宇称符号。我们只使用域上的矩阵元等式。}
+{We suppress $\g$. We use the following ordinary structure of the given unitary local superconformal theory~\cite[\S\S2, 6--7]{tasi}. The local state domain in \eqref{eq:space} has a positive definite radial inner product, nonnegative energy, a nonzero superconformally invariant vacuum $\one$ and a state-operator correspondence. The first slot of the inner product is antilinear and the second linear. Fermion parity is a unitary involution, so even and odd states are orthogonal. The original superconformal charges and their radial adjoints act on this common algebraic domain. We use ordinary Hermitian adjoints, $\langle l,Xb\rangle=\langle X^\dagger l,b\rangle$, with no extra parity sign in passing to an adjoint. Only matrix element identities on this domain are used.}
 
-\subsection{\lang{物理输入}{Physical input}}
-\lang{\lead{一、态与对称性。}式~\eqref{eq:space} 有正定的径向内积、非负能量、有限维能量本征空间、态算符对应和超共形不变的非零真空 $\one$。物理 $(2,0)$ 超共形代数及其径向伴随保持有限能量向量的代数直和，满足下述关系。紧致旋转群和 $R$ 对称群按通常的权格作用。物理费米宇称给出超交换符号。}
-{\lead{I. States and symmetry.} Equation~\eqref{eq:space} carries a positive radial inner product, nonnegative energy, finite-dimensional energy eigenspaces, the state-operator correspondence and a nonzero superconformally invariant vacuum $\one$. The physical $(2,0)$ superconformal algebra and its radial adjoints preserve the algebraic sum of finite-energy states and obey the relations below. Compact rotations and $R$ symmetry act with the usual weight lattices. The super signs use physical fermion parity.}
+\lang{旋转和 $R$ 对称由紧致群 $\Spin(6)\times\Spin(5)_R$ 作用。分离插入满足原有超共形荷的分次 Ward 恒等式，包括特殊超荷的恒等式，并有物理对称荷的普通通量定标。具体用到维数五、旋转向量且按伴随表示变换的总 $R$ 流，其完整通量对任何局域插入实施相应的 $R$ 生成元~\cite[\S5.1.2]{cdi}。第~\ref{sec:matrix} 节写出这两个 Ward 等式。它们是局域理论的物理内容，单独一个抽象残余模并不提供。我们不预设例外 Ward 恒等式、有限能层重数或多插入态的缝合性质。}
+{Rotations and $R$ symmetry act through the compact group $\Spin(6)\times\Spin(5)_R$. Separated insertions obey the graded Ward identities of the original superconformal charges, including special supercharges, with the ordinary flux normalization of physical charges. In particular we use the total $R$ current of dimension five, a rotation vector in the adjoint representation whose full flux implements the corresponding $R$ generator on any local insertion~\cite[\S5.1.2]{cdi}. Section~\ref{sec:matrix} states both Ward identities. This is physical information supplied by the local theory. An abstract residual module alone does not provide it. We assume no exceptional Ward identities, finite energy multiplicities or sewing property for multi-insertion states.}
 
-\lang{\lead{二、分离点与缝合。}不同点处的欧氏矩阵元光滑，服从分次局域性以及原超共形代数的平移、旋转、缩放与超对称 Ward 恒等式，包括特殊超荷的恒等式。无穷小作用可按分次 Leibniz 律在插入之间移动，外态用径向伴随。严格分隔两组插入的一张球面将矩阵元写成内外两个有限范数径向态的配对。这些态在原态空间的径向范数完备化中，改变球的尺度由径向演化实现。此条件用于有限能量外态和有限多个场及其后裔，包括下文至多两个流的插入。范数由径向反射配对给出，因而在保持严格分离的紧致位置族上一致有界。}
-{\lead{II. Separation and sewing.} Euclidean matrix elements at distinct points are smooth and obey graded locality and the translation, rotation, dilation and supersymmetry Ward identities of the original superconformal algebra, including those for special supercharges. Infinitesimal actions can be moved between insertions by the graded Leibniz rule, with the radial adjoint on an exterior state. A sphere strictly separating two groups of insertions expresses the matrix element as a pairing of two finite-norm radial states in the Hilbert completion of the original space. Changes of scale are implemented by radial evolution. We need this for finite-energy external states and finitely many fields and descendants, with at most two current insertions below. Norms are given by radial reflection pairings, hence are uniformly bounded on compact families maintaining strict separation.}
-
-\lang{更具体地，在固定球内插入能量为 $h_a$ 的场 $A_a$，若把插入点同时缩为原来的 $t$ 倍，$0<t\leq1$，则球面上的内态变为 $t^{H-\sum_a h_a}$ 作用于原态。以任意内球中心为原点均可用此公式。这是径向算符乘积展开的缝合输入，参见~\cite[\S\S3--4]{ope}。本文对带自旋后裔也明确要求这一性质。只在估计此类矩阵元时用到 Hilbert 空间。}
-{Concretely, for fields $A_a$ of energies $h_a$ inside a fixed sphere, shrinking all positions by a factor $t$, $0<t\leq1$, acts on the inner state by $t^{H-\sum_a h_a}$. The center of any inner sphere can serve as the origin. This is the sewing input behind the radial operator product expansion, as in~\cite[\S\S3--4]{ope}. We explicitly require it for the spinning descendants used here. The Hilbert space enters only in controlling such matrix elements.}
-
-\lang{\lead{三、应力多重态。}总 $R$ 流属于由能量四的标量超共形初级场生成的物理应力多重态。以 $\Spin(5)_R$ 表示的维数标记，各能层所需的共形初级场为}
-{\lead{III. Stress multiplet.} The total $R$ current belongs to the physical stress multiplet generated by a scalar superconformal primary of energy four. Labelling $\Spin(5)_R$ representations by dimension, the conformal primaries needed at the first three levels are}
-\begin{equation}\label{eq:levels}
-\begin{array}{c|ccc}
- H & 4 & 9/2 & 5 \\ \hline
- \Spin(6)\times\Spin(5)_R &
- (\mathbf{1},\mathbf{14}) & (\mathbf{4},\mathbf{16}) &
- (\mathbf{6},\mathbf{10})\oplus(\mathbf{10},\mathbf{5}).
-\end{array}
-\end{equation}
-\lang{能量五还含有标量的平移后裔。向量 $\mathbf{6}$ 中的总流 $j_A$ 由通常的 Ward 恒等式定标。其穿过环绕原点球面的完整通量对任意原点插入实施生成元 $A$ 的无穷小作用。见~\cite[(5.132)]{cdi}、\cite[\S5.8.3]{bhp} 和~\cite[\S3.1]{dpt}。这里只用多重态内容、循环生成性和流的物理定标，后文另算所需的相对系数。不需要知道任意两个应力多重态如何分解。}
-{At energy five there are also translation descendants of the scalar. The total current $j_A$ in the vector $\mathbf{6}$ is normalized by the ordinary Ward identity. Its full flux through a sphere linking the origin implements the infinitesimal action of $A$ on every insertion there. See~\cite[(5.132)]{cdi}, \cite[\S5.8.3]{bhp} and~\cite[\S3.1]{dpt}. We use the multiplet content, cyclic generation and the physical current normalization. We compute the required relative coefficient below. No decomposition of the product of two stress multiplets is needed.}
-
-\subsection{\lang{超荷与残余作用}{Supercharges and the residual action}}
-\lang{按~\cite[(24)--(26)]{chen} 的荷约定，取 $R=R_1+R_2$，并令}
-{Use the charges of~\cite[(24)--(26)]{chen}, put $R=R_1+R_2$ and take}
+\subsection{\lang{能层与调和代表}{Energy spaces and harmonic representatives}}
+\lang{按~\cite[HTML (24)--(26), PDF (2.12)]{chen} 的荷约定，取 $R=R_1+R_2$，并令}
+{Use the charge convention of~\cite[HTML (24)--(26), PDF (2.12)]{chen}, put $R=R_1+R_2$ and take}
 \begin{align}
  (H;J_1,J_2,J_3;R_1,R_2)(Q)
  &=\bigl(\half;-\half,-\half,-\half;\half,\half\bigr),\notag\\
  \Delta&=\{Q,Q^\dagger\}=H-S-2R\geq0 .
  \label{eq:delta}
 \end{align}
-\lang{由于 $[H,Q]=Q/2$ 且 $[\Delta,Q]=0$，可在代数直和上取调和代表。事实上，对闭的 $\Delta$ 本征向量 $b$，若本征值 $\delta>0$，则 $b=Q(Q^\dagger b/\delta)$。零本征空间与所有边界正交。因此}
-{Since $[H,Q]=Q/2$ and $[\Delta,Q]=0$, harmonic representatives exist on the algebraic direct sum. Indeed, a closed $\Delta$ eigenvector $b$ of eigenvalue $\delta>0$ satisfies $b=Q(Q^\dagger b/\delta)$. The zero eigenspace is orthogonal to every boundary. Thus}
-\begin{equation}\label{eq:harmonic}
-  \Hco\simeq\ker\Delta=\ker Q\cap\ker Q^\dagger,\qquad
-  \Pi=\text{\lang{到 $\ker\Delta$ 的正交投影}{orthogonal projection onto $\ker\Delta$}}.
-\end{equation}
 
+\begin{lemma}[\lang{逐向量的有限性}{Finiteness on each vector}]\label{lem:positive}
+\lang{每个局域态都在一个有限维的紧致群不变子空间内，且是有限个能量与紧致 Cartan 联合权向量之和。上同调与原域中的调和空间自然同构，}
+{Each local state belongs to a finite-dimensional compact-group invariant subspace and is a finite sum of joint weight vectors for energy and the compact Cartan. Cohomology identifies canonically with the harmonic space in the original domain,}
+\begin{equation}\label{eq:harmonic}
+ M:=\Hco\simeq\ker\Delta=\ker Q\cap\ker Q^\dagger.
+\end{equation}
+\lang{在 $M$ 上有 $S\geq0$ 和 $D\geq3H/4\geq0$。}
+{On $M$ one has $S\geq0$ and $D\geq3H/4\geq0$.}
+\end{lemma}
+\begin{proof}
+\lang{在任一能量 $h$ 上，对~\eqref{eq:delta} 作紧致 Weyl 共轭，有}
+{At energy $h$, compact Weyl conjugates of \eqref{eq:delta} give}
+\begin{equation}\label{eq:weyl}
+ \sum_i\sigma_iJ_i+2\sum_a\tau_a R_a\leq h,\qquad
+ \sigma_i,\tau_a\in\{\pm1\},\qquad \prod_i\sigma_i=1 .
+\end{equation}
+\lang{固定一个符号并平均其余允许的符号，得到 $|J_i|\leq h$、$|R_a|\leq h/2$。这些界最初可读作二次型界。物理局域场具有有限自旋分量。即使容许任意重数，在能层的酉紧致群分解中，权格与上述界也只允许有限多种最高权。每个等型分量具有形式 $V_\lambda\otimes A_\lambda$，其中 $V_\lambda$ 有限维。沿 $V_\lambda$ 的一组基展开任一向量，只需 $A_\lambda$ 中有限多个向量，故其轨道张成有限维空间。若先在能层的完备化上分解，有界 Cartan 生成元的有限谱投影是生成元的多项式，仍保持原域。权格来自真实的紧致群作用。}
+{Fix one sign and average the remaining allowed signs to get $|J_i|\leq h$ and $|R_a|\leq h/2$. The bounds can first be read as quadratic form bounds. Local fields have finite spin components. Even with arbitrary multiplicity the weight lattice and these bounds allow only finitely many highest weights in the unitary compact-group decomposition at this energy. An isotypic component is of the form $V_\lambda\otimes A_\lambda$ with $V_\lambda$ finite-dimensional. Expansion of a vector along a basis of $V_\lambda$ uses just finitely many vectors in $A_\lambda$, so its orbit spans a finite-dimensional space. If the decomposition is taken first in the completion of an energy space, the finite spectral projections of the bounded Cartan generators are polynomials in them and preserve the original domain. The weight lattice comes from the actual compact group action.}
+
+\lang{由于 $[H,Q]=Q/2$ 且 $[\Delta,Q]=0$，闭态可按有限多个 $\Delta$ 本征值逐项处理。对本征值 $\delta>0$ 的闭分量 $b$，有 $b=Q(Q^\dagger b/\delta)$，原像在原域内。零本征向量被 $Q,Q^\dagger$ 同时湮灭且与所有边界正交。最后在调和权上，将~\eqref{eq:weyl} 中两个旋转号翻转并减去调和等式，得 $J_i+J_j\geq0$（$i\ne j$）。对三对求和即得结论。}
+{Since $[H,Q]=Q/2$ and $[\Delta,Q]=0$, a cycle can be treated componentwise at the finitely many $\Delta$ eigenvalues it occupies. A closed component $b$ of eigenvalue $\delta>0$ has $b=Q(Q^\dagger b/\delta)$ with primitive in the original domain. Zero eigenvectors are killed by $Q,Q^\dagger$ and orthogonal to all boundaries. Finally, on a harmonic weight flip two rotation signs in \eqref{eq:weyl} and subtract the harmonic equality to obtain $J_i+J_j\geq0$ for $i\ne j$. Sum over the three pairs.}
+\end{proof}
+
+\subsection{\lang{超荷的标号与伴随}{Generators and adjoints}}
 \lang{为固定括号符号，写出正交辛代数的复模型。令 $L$ 的基为 $e_0,e_1,e_2,e_3$，对偶基为 $e^a$。在 $L\oplus L^\vee$ 上用对称配对 $b(e_a,e^c)=\delta_{ac}$，两个直和项都是全迷向子空间。辛空间 $U\oplus W$ 是两个相互正交的辛平面之和，分别取基 $v_+,v_-$ 和 $u_+,u_-$，使 $\omega(v_+,v_-)=\omega(u_+,u_-)=1$。算符 $R$ 在 $v_\pm$ 上为 $\pm1$，在 $W$ 上为零。令}
 {To fix signs, use the complex orthosymplectic model. Give $L$ the basis $e_0,e_1,e_2,e_3$ with dual basis $e^a$. On $L\oplus L^\vee$ use the symmetric pairing $b(e_a,e^c)=\delta_{ac}$ with isotropic summands. The symplectic space $U\oplus W$ is an orthogonal sum of planes with bases $v_+,v_-$ and $u_+,u_-$, respectively, with $\omega(v_+,v_-)=\omega(u_+,u_-)=1$. The charge $R$ is $\pm1$ on $v_\pm$ and zero on $W$. Put}
 \begin{align}
@@ -69,17 +68,20 @@
 \lang{在 $L$ 上，$H$ 为 $1/2$，$S$ 在 $e_0$ 上为 $-3/2$，在 $e_i$ 上为 $1/2$。特别地，$G_i$ 的 $(H,S,R)$ 权为 $(1/2,1/2,-1)$。令 $N_a=L_{e_a e^a}$（不求和），则 $H=\frac{1}{2}\sum_{a=0}^3 N_a$，$H-S=2N_0$，$\Delta=2(N_0-R)$，与 $Q^\dagger=2e^0\otimes v_-$ 一致。}
 {On $L$, the energy $H$ is $1/2$, and $S$ has eigenvalue $-3/2$ on $e_0$ and $1/2$ on $e_i$. In particular $G_i$ has $(H,S,R)$ weights $(1/2,1/2,-1)$. For $N_a=L_{e_a e^a}$ with no summation, $H=\frac{1}{2}\sum_{a=0}^3 N_a$, $H-S=2N_0$ and $\Delta=2(N_0-R)$, consistent with $Q^\dagger=2e^0\otimes v_-$.}
 
+\lang{复坐标的尺度只用来使~\eqref{eq:super} 与物理导数相配。具体说，在 $\bigwedge^2L$ 中欧氏实结构互换互补的 $0i$ 和循环 $jk$ 方向，取定共同相位。在实正交标架中，用平移 $p_\mu$ 及其伴随 $k_\mu$，使 $[k_\mu,p_\mu]=2H$。由~\eqref{eq:osp} 和~\eqref{eq:adj}，$P_{ab}^\dagger=4L_{e^a e^b}$，故 $[P_{ab}^\dagger,P_{ab}]=4(N_a+N_b)$（$a\ne b$）。于是可取 $P_i=p_{2i-1}-\mathrm i p_{2i}$，$\bP_i=p_{2i-1}+\mathrm i p_{2i}$，即对实坐标 $y^\mu$ 取 $z_i=(y^{2i-1}+\mathrm i y^{2i})/2$。这只是坐标选择，径向内积仍以物理单位球定义。下文各球面公式采用所在坐标的欧氏体积，并把相应的常数换算计入通量的流分量。}
+{The scale of the complex coordinates serves to match \eqref{eq:super} to physical derivatives. In $\bigwedge^2L$ the Euclidean real structure exchanges the complementary $0i$ and cyclic $jk$ directions after a common phase choice. In a real orthonormal frame write $p_\mu$ for translations and $k_\mu$ for their adjoints with $[k_\mu,p_\mu]=2H$. By \eqref{eq:osp} and \eqref{eq:adj} we have $P_{ab}^\dagger=4L_{e^a e^b}$, so $[P_{ab}^\dagger,P_{ab}]=4(N_a+N_b)$ for $a\ne b$. Thus we can take $P_i=p_{2i-1}-\mathrm i p_{2i}$ and $\bP_i=p_{2i-1}+\mathrm i p_{2i}$, using $z_i=(y^{2i-1}+\mathrm i y^{2i})/2$ for real coordinates $y^\mu$. This coordinate choice leaves the radial inner product defined by the physical unit sphere. Each sphere formula uses Euclidean volume in its stated coordinates with the constant conversion absorbed into the components of the flux current.}
+
 \lang{由 $e_i,e^i$（$1\leq i\leq3$）和 $W$ 给出的正交辛子代数 $\salg$ 与 $Q$ 和 $Q^\dagger$ 都超对易。其奇生成元为 $q_i(u),s_i(u)$。这正是物理残余作用的模型。在~\cite[(3.13)--(3.14)]{bbmr} 中应取 $h_3=-J_3$、$k=R/2$，其紧致分次等于 $4D$。特别地}
 {The orthosymplectic subalgebra $\salg$ on $e_i,e^i$ for $1\leq i\leq3$ and $W$ supercommutes with both $Q$ and $Q^\dagger$. Its odd generators are $q_i(u),s_i(u)$. This realizes the physical residual action. In~\cite[(3.13)--(3.14)]{bbmr} one takes $h_3=-J_3$ and $k=R/2$, so the compact grading there is $4D$. In particular}
 \begin{equation}\label{eq:grading}
  D=\frac{3H+S}{4}=\frac{1}{2}\sum_{i=1}^{3}N_i\in\salg .
 \end{equation}
 
-\begin{lemma}[\lang{旋转权界}{Rotation bound}]\label{lem:positive}
-\lang{调和态满足 $S\geq0$ 和 $D\geq3H/4\geq0$。每一固定 $D$ 次数的调和子空间有限维。}
-{Harmonic states have $S\geq0$ and $D\geq3H/4\geq0$. Each harmonic subspace of fixed $D$ is finite-dimensional.}
-\end{lemma}
-\begin{proof}
-\lang{在联合权向量上，对式~\eqref{eq:delta} 作同时翻转两个旋转号的 Weyl 变换。对互异的 $i,j,k$，有 $H-J_i+J_j+J_k-2R\geq0$。减去调和等式得到 $J_j+J_k\geq0$，求和即得所需界。调和态的能量 $H=S+2R$ 落在半整数格上，故固定 $D$ 只涉及有限多个有限维能层。}
-{Apply the Weyl transformation flipping two rotation signs in \eqref{eq:delta} and evaluate on a joint weight vector. For distinct $i,j,k$ this gives $H-J_i+J_j+J_k-2R\geq0$. Subtraction of the harmonic equality gives $J_j+J_k\geq0$. Summing proves the bound. Harmonic energy $H=S+2R$ lies in a half-integral lattice, so only finitely many finite-dimensional energy levels contribute at fixed $D$.}
-\end{proof}
+\lang{具体地，在自然超空间上取形式 $b\oplus(-\omega)$。奇元 $\xi\otimes u$ 把正交向量 $\zeta$ 送到 $b(\xi,\zeta)u$，把辛向量 $w$ 送到 $\omega(u,w)\xi$，从而实现~\eqref{eq:osp}。记两辛平面上的反线性四元数结构为 $\mathsf j$，使 $\mathsf j v_+=v_-$、$\mathsf j v_-=-v_+$，对 $u_\pm$ 亦同。与~\eqref{eq:delta} 一致的径向伴随为}
+{Explicitly, use the form $b\oplus(-\omega)$ on the natural superspace. The odd generator $\xi\otimes u$ sends an orthogonal vector $\zeta$ to $b(\xi,\zeta)u$ and a symplectic vector $w$ to $\omega(u,w)\xi$, giving \eqref{eq:osp}. Write $\mathsf j$ for the antilinear quaternionic structure on the two planes, with $\mathsf j v_+=v_-$ and $\mathsf j v_-=-v_+$ and likewise on $u_\pm$. The radial adjoints consistent with \eqref{eq:delta} are}
+\begin{equation}\label{eq:adj}
+ (e_a\otimes w)^\dagger=2e^a\otimes\mathsf j w,\qquad
+ (e^a\otimes w)^\dagger=-\half e_a\otimes\mathsf j w .
+\end{equation}
+\lang{在自然超空间上，$Q$ 把 $e^0$ 送到 $v_+$，把 $v_-$ 送到 $e_0$，形成两对可缩复形。余下空间的基向量是 $e_i,e^i$ 和 $W$ 的基。自然超空间的分次外平方是伴随模。在特征零下这个张量平方的直和项与上同调交换，故上述 $\salg$ 代表全部伴随上同调。其作用在~\eqref{eq:space} 上正是 $\rhoPhys$，且在~\eqref{eq:adj} 下封闭。}
+{On the natural superspace $Q$ sends $e^0$ to $v_+$ and $v_-$ to $e_0$, giving two contractible pairs. The remaining space has basis $e_i,e^i$ together with a basis of $W$. The graded exterior square of the natural superspace is the adjoint module. In characteristic zero taking this summand of the tensor square commutes with cohomology, so $\salg$ represents the whole adjoint cohomology. Its action on \eqref{eq:space} is precisely $\rhoPhys$ and is closed under \eqref{eq:adj}.}

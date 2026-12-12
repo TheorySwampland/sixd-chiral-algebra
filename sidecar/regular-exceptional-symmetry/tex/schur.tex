@@ -17,8 +17,8 @@
 {by the canonical identification with harmonic representatives. The dictionary for~\cite[(2.3), (2.9)--(2.10), (4.8)--(4.9)]{brr} is $(h_1,h_2,h_3;R,r)=(J_1,J_2,-J_3;R_1,R_2)$. The transverse $\SU(2)$ here is their first factor with Cartan generator $J_2-J_3$. Positivity already forces the second Cartan charge $J_2+J_3$ and $R_2$ to vanish. Indeed $\Delta=\Delta'=0$ gives $J_2+J_3+2R_2=0$, while flipping $R_2$ or flipping both rotation signs in $\Delta$ gives $R_2\geq0$ and $J_2+J_3\geq0$ respectively.}
 
 \begin{theorem}[\lang{横向单态}{Transverse singlets}]\label{thm:neutral}
-\lang{任何在式~\eqref{eq:space} 上延拓指定残余作用的 $\Epol$ 表示，都迫使 $\Hco_{\mathrm{Schur}}$ 上的横向 $\SU(2)$ 作用平凡。在定理~\ref{thm:main} 的构造中，即使只保留输入二的单球面部分，此结论仍成立。}
-{Any $\Epol$ representation on \eqref{eq:space} extending the prescribed residual action forces the transverse $\SU(2)$ to act trivially on $\Hco_{\mathrm{Schur}}$. In the construction of Theorem~\ref{thm:main}, this conclusion holds even with only the single-sphere part of Input II.}
+\lang{任何在~\eqref{eq:space} 上延拓指定残余作用的 $\Epol$ 表示，都迫使 $\Hco_{\mathrm{Schur}}$ 上的横向 $\SU(2)$ 作用平凡。特别地，这对每个单 ADE 型成立。}
+{Any $\Epol$ representation on \eqref{eq:space} extending the prescribed residual action forces the transverse $\SU(2)$ to act trivially on $\Hco_{\mathrm{Schur}}$. In particular this holds for every simple ADE type.}
 \end{theorem}
 \begin{proof}
 \lang{在 $\Epol$ 中把 $q$ 与其像等同。式~\eqref{eq:odd} 给出三个显式原像}
@@ -31,12 +31,12 @@
 \lang{末式两个常数流项相消。第一对非对角关系也可与~\cite[(1.5), (1.8)]{kr} 比较。右边张成横向 $\slie_2$，最后一个生成元对应 $N_2-N_3=J_3-J_2$。若 $q w=0$，则 $\{q,Y\}w=q(Yw)$。故这三个算符在~\eqref{eq:schur} 上均为零，连通紧群也作用平凡。}
 {The two constant current terms cancel in the last line. Compare the off-diagonal relations with~\cite[(1.5), (1.8)]{kr}. The right sides span the transverse $\slie_2$, with last generator $N_2-N_3=J_3-J_2$. If $q w=0$, then $\{q,Y\}w=q(Yw)$. All three operators therefore vanish on \eqref{eq:schur}, and the connected compact group acts trivially.}
 
-\lang{对物理构造，式~\eqref{eq:primitive} 只用到~\eqref{eq:qY} 和线性向量场的辨认。前者仅需~\eqref{eq:translation} 和~\eqref{eq:short}，后者由引理~\ref{lem:special} 和混合奇括号得到。这些论证只用一个积分插入与任意原点态、外态之间的矩阵元，不用引理~\ref{lem:jacobi}。}
-{For the physical construction \eqref{eq:primitive} uses only \eqref{eq:qY} and the identification of linear fields. The former needs only \eqref{eq:translation} and \eqref{eq:short}, and the latter follows from Lemma~\ref{lem:special} and the mixed odd brackets. These arguments use just one integrated insertion between arbitrary origin and exterior states, independently of Lemma~\ref{lem:jacobi}.}
+\lang{也可直接用引理~\ref{lem:mixed}，无须先作诱导。对~\eqref{eq:schur} 中的 $l,b$ 有 $q^\dagger l=qb=0$，故~\eqref{eq:pair} 的左边为零。用~\eqref{eq:primitive} 的三种线性组合即知相应旋转的全部矩阵元为零。这些旋转与 $q,q^\dagger$ 对易，保持联合调和空间，因此正定性已经给出所述结论。}
+{One may also use Lemma~\ref{lem:mixed} directly, before induction. For $l,b$ in \eqref{eq:schur} we have $q^\dagger l=qb=0$, so the left side of \eqref{eq:pair} vanishes. Taking the three combinations in \eqref{eq:primitive} kills every matrix element of the corresponding rotations. They commute with $q,q^\dagger$ and preserve the joint harmonic space, so positivity gives the conclusion.}
 \end{proof}
 
-\lang{因此两个横向旋转荷 $J_2,J_3$ 都为零。若采用通常的六维自旋统计关系 $(-1)^F=\exp(2\pi\mathrm{i}J_2)$，所有这些态均为偶。文献~\cite[\S4.1, (4.12)--(4.15)]{brr} 从细化指标对 A 型得到单态结论。这里给出的是所有满足输入的理论共用的算符论证，它不计算态数。}
-{Consequently both transverse rotation charges $J_2,J_3$ vanish. With the usual six-dimensional spin-statistics relation $(-1)^F=\exp(2\pi\mathrm{i}J_2)$ all these states are even. The type A singlet conclusion was obtained from the refined index in~\cite[\S4.1, (4.12)--(4.15)]{brr}. The operator argument here is uniform across theories satisfying the inputs. It gives no count of states.}
+\lang{因此两个横向旋转荷 $J_2,J_3$ 都为零。若采用通常的六维自旋统计关系 $(-1)^F=\exp(2\pi\mathrm{i}J_2)$，所有这些态均为偶。文献~\cite[\S4.1, (4.12)--(4.15)]{brr} 从细化指标对 A 型得到单态结论。这里的算符论证对各型通用，不计算态数。}
+{Consequently both transverse rotation charges $J_2,J_3$ vanish. With the usual six-dimensional spin-statistics relation $(-1)^F=\exp(2\pi\mathrm{i}J_2)$ all these states are even. The type A singlet conclusion was obtained from the refined index in~\cite[\S4.1, (4.12)--(4.15)]{brr}. The operator argument here is uniform in the type and gives no count of states.}
 
 \subsection{\lang{留下的一维作用}{The surviving one-dimensional action}}
 \lang{同一括号还能说明再次取上同调后哪些正则生成元留下来。以下只计算常数奇元 $q$ 的伴随上同调。这与~\cite[\S6]{sw} 中用横向 Euler 场作形变并推前局域流的过程有不同的输入。}

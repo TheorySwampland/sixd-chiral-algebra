@@ -1,12 +1,12 @@
 \opening{\editiontitle}
 \begin{abstractblock}
-\lang{在六维 $(2,0)$ 理论的全纯超荷上同调上，如何把已知的 $\Osp$ 作用延拓到正则的 $\Exc$？本文在明确的幺正径向量子化、分离点 Ward 恒等式和应力多重态假设下给出构造。只需对一个标量三重态作两步下降。常数模是物理 $R$ 荷，两个标量流的正阶留数因旋转权为负而消失。由此得到的多项式流作用和一级短化关系唯一确定例外括号，特别是奇一形式的半密度项。特殊超荷确定指定的残余嵌入。作用在每个有限能量向量上只取有限 Taylor 喷射，且湮灭真空。另以显式原像证明 Schur 态均为横向 $\SU(2)$ 单态。结论适用于满足上述输入的每个相互作用 ADE 理论，不预设其指标、自由模型或量子流映射。}
-{How can the residual $\Osp$ action on holomorphic supercharge cohomology in six dimensions extend to the regular algebra $\Exc$? We give a construction under explicit hypotheses on unitary radial quantization, separated Ward identities and the $(2,0)$ stress multiplet. Only a scalar triplet needs to be integrated by two steps of descent. Its constant mode is the physical $R$ charge. Every positive-order residue of two such fields has negative rotation weight and vanishes. The resulting polynomial current action and a first-level shortening relation force the exceptional brackets, including the half-density term on odd one-forms. Special supercharges fix the residual embedding. The action kills the vacuum and uses only a finite Taylor jet on each finite-energy vector. Explicit primitives also show that every Schur state is a transverse $\SU(2)$ singlet. The result applies to each interacting ADE theory satisfying the stated inputs, without assuming its index, a free model or a quantum current map.}
+\lang{本文给出一个由三点 Ward 恒等式构造六维正则例外对称性的证明方案。对每个单 ADE 型的相互作用 $(2,0)$ 理论，在通常的幺正径向量子化下，将全纯超荷上同调上已有的 $\Osp$ 作用延拓到 $\Exc$。关键在于，常数奇元与线性奇元的混合括号足以检验诱导模中的全部物理关系。总 $R$ 流的超共形投影和一次球面积分给出所需的数值配对，算符则由稳定商产生。这样避开了四点缝合和能层有限重数假设。所得作用保持物理宇称，湮灭真空，并在每个向量上只用有限 Taylor 喷射。作为应用，我们为 Schur 态上的横向旋转写出显式超荷原像。}
+{We present a proposed proof of regular exceptional symmetry in six dimensions using three-point Ward identities. For the interacting $(2,0)$ theory of each simple ADE type in ordinary unitary radial quantization, we extend the given $\Osp$ action on holomorphic supercharge cohomology to $\Exc$. Mixed brackets of constant and linear odd generators suffice to test all physical relations in an induced module. Superconformal projection of the total $R$ current and a single sphere integral supply scalar pairings. The operators arise on invariant quotients. This avoids four-point sewing and any assumption of finite energy multiplicities. The action preserves physical parity, annihilates the vacuum and uses only a finite Taylor jet on each vector. As an application we exhibit supercharge primitives for transverse rotations on Schur states.}
 \end{abstractblock}
 
 \section{\lang{延拓问题}{The extension problem}}\label{sec:question}
 
-\lang{在三个复维度上，常数一形式和反对称线性一形式只占奇对称性的一小部分。例如，$x_2\de x_2$ 不在全纯超荷留下的有限维超共形代数中。若能定义它在物理态上的作用，它与一个常数超荷的反对易子便给出横向旋转 $x_2\pt_3$。这个例子揭示了延拓的约束力。一个额外的奇算符就能迫使这个受保护扇区在第二次取上同调后不再携带相应的旋转荷。}
+\lang{在三个复维度上，常数一形式和反对称线性一形式只占候选奇对称性的一小部分。例如，$x_2\de x_2$ 不在全纯超荷留下的有限维超共形代数中。若能定义它在物理态上的作用，它与一个常数超荷的反对易子便给出横向旋转 $x_2\pt_3$。这个例子揭示了延拓的约束力。一个额外的奇算符就能迫使这个受保护扇区在第二次取上同调后不再携带相应的旋转荷。}
 {In three complex dimensions the constant and skew-linear one-forms account for only a small part of the proposed odd symmetry. For instance, $x_2\de x_2$ lies outside the residual superconformal algebra. If its action on physical states can be constructed, its anticommutator with a constant supercharge gives the transverse rotation $x_2\pt_3$. This illustrates the force of the extension. A single extra odd operator can make a rotation act trivially after taking a second cohomology.}
 
 \lang{固定单 ADE 李代数 $\g$。所讨论的是其六维相互作用 $(2,0)$ 理论在共形原点、平直 $\RR^6$ 上的真空局域算符，采用单位球径向量子化。去掉物理零态，保留后裔，不加缺陷或自由张量。取极小全纯庞加莱超荷 $Q=\qhol$，令}
@@ -15,12 +15,12 @@
   \Hco_{\g}=H_Q(\Op_{\g}),\qquad
   \Op_{\g}=\bigoplus_h \Op_{\g,h},\qquad H|_{\Op_{\g,h}}=h .
 \end{equation}
-\lang{取代数直和与物理宇称。考虑三维形式圆盘上的正则例外李超代数 $E=\Exc$。记 $F^mE$ 为所有系数函数在原点至少消失到 $m$ 阶的子空间。记 $\iota\colon\salg=\Osp\hookrightarrow E$ 为文献~\cite[\S3.2.1]{rw} 指定的嵌入。问题是延拓同一空间上的物理作用 $\rhoPhys$~\cite{atlas}。}
-{We use the algebraic direct sum and physical parity. Let $E=\Exc$ be the regular exceptional Lie superalgebra on the formal three-disk. Write $F^mE$ for elements whose coefficient functions vanish to order at least $m$ at the origin, and $\iota\colon\salg=\Osp\hookrightarrow E$ for the embedding of~\cite[\S3.2.1]{rw}. The problem is to extend the physical action $\rhoPhys$ on this same space~\cite{atlas}.}
+\lang{取代数直和与物理宇称。考虑三维形式圆盘上的正则例外李超代数 $E=\Exc$。记 $F^mE$ 为所有系数函数在原点至少消失到 $m$ 阶的子空间。记 $\iota\colon\salg=\Osp\hookrightarrow E$ 为文献~\cite[\S3.2.1]{rw} 指定的嵌入。《理论物理研究图谱》第 92 题~\cite{atlas} 要求延拓同一空间上的物理作用 $\rhoPhys$。}
+{We use the algebraic direct sum and physical parity. Let $E=\Exc$ be the regular exceptional Lie superalgebra on the formal three-disk. Write $F^mE$ for elements whose coefficient functions vanish to order at least $m$ at the origin, and $\iota\colon\salg=\Osp\hookrightarrow E$ for the embedding of~\cite[\S3.2.1]{rw}. Problem~92 of the Theoretical Physics Research Atlas~\cite{atlas} asks for an extension of the physical action $\rhoPhys$ on this same space.}
 
 \begin{theorem}[\lang{正则作用}{Regular action}]\label{thm:main}
-\lang{设该理论满足第~\ref{sec:radial} 节的物理输入。则在 $\Hco_{\g}$ 上存在保持宇称的李超代数表示}
-{Suppose the theory satisfies the physical inputs in Section~\ref{sec:radial}. There is a parity-preserving representation of Lie superalgebras on $\Hco_{\g}$}
+\lang{按通常的幺正局域超共形场论理解上述理论。对每个单 ADE 型，在 $\Hco_{\g}$ 上存在保持物理宇称的李超代数表示}
+{In the usual sense of a unitary local superconformal field theory, for every simple ADE type there is a representation of Lie superalgebras preserving physical parity on $\Hco_{\g}$}
 \begin{equation}\label{eq:target}
  \rho_{\g}\colon E\longrightarrow\End_{\CC}(\Hco_{\g}),\qquad
  \rho_{\g}\circ\iota=\rhoPhys,\qquad \rho_{\g}(E)\one=0 .
@@ -34,31 +34,37 @@
 {The formal extension is unique once the polynomial action constructed below is fixed.}
 \end{theorem}
 
-\lang{定理中的假设逐个施加于实际理论。证明不构造这些相互作用理论，也不鉴定其谱。所需的动力学输入是普通的总 $R$ 流 Ward 作用，以及相隔球面之间的径向缝合。无需假设例外流存在，也无须在超迹中辨认每个不可约表示的重数。}
-{The hypotheses are imposed on each actual theory. The proof neither constructs those interacting theories nor identifies their spectra. The dynamical inputs include the ordinary Ward action of the total $R$ current and radial sewing across separated spheres. No exceptional currents or multiplicities extracted from a supertrace are assumed.}
+\lang{定理沿用原题的物理对象。第~\ref{sec:radial} 节列出所用的径向量子化与局域 Ward 性质。本文直接使用给定理论的局域算符，不构造这些理论，也不假定其谱由某个候选复形计算。}
+{The theorem uses the physical objects in the question. Section~\ref{sec:radial} spells out the radial quantization and local Ward properties used. We work with local operators of the given theories, without constructing those theories or assuming that a proposed complex computes their spectra.}
 
-\subsection{\lang{从一个三重态出发}{Starting with one triplet}}
-\lang{令 $J_A$ 为应力多重态的调和标量，其中 $A\in\slie_2$。只给这些标量配上多项式测试函数 $f$。所得算符 $\cC_A(f)$ 必须满足}
-{Let $J_A$ be the harmonic scalar in the stress multiplet labelled by $A\in\slie_2$. We attach polynomial test functions $f$ to these scalars alone. The key identity for the resulting operators $\cC_A(f)$ is}
-\begin{equation}\label{eq:basic}
- [\cC_A(f),\cC_B(g)]=\cC_{[A,B]}(fg).
+\subsection{\lang{用一个未知奇元检验关系}{Testing relations with one unknown odd generator}}
+\lang{若把新的奇模直接定义成球面积分，必须解释该积分为何给出原空间里的向量。要把两个这样的模相乘，还需控制中间态。存在性问题允许另一种做法。设 $q$ 是常数奇元，$y$ 是线性奇元。两者的反对易子在已知的残余代数中。我们只为 $y$ 求一个复数值配对 $B_y$，满足}
+{Defining a new odd mode directly by a sphere integral would require showing that the integral gives a vector in the original space. Multiplying two such modes would also require control of intermediate states. Existence allows a different approach. Let $q$ be a constant odd generator and $y$ a linear one. Their anticommutator already belongs to the residual algebra. For $y$ we seek only a scalar pairing $B_y$ satisfying}
+\begin{equation}\label{eq:guide}
+ B_y(q^\dagger l,b)+B_y(l,qb)
+       =\langle l,\rhoPhys(\{q,y\})b\rangle .
 \end{equation}
-\lang{左边作用于任意局域上同调类。第~\ref{sec:reconstruction} 节先在纯代数层面说明，式~\eqref{eq:basic} 配合超平移协变性和一个短化关系，已经决定整个多项式例外作用。因而可以把物理计算集中到三个问题。双下降为何给出正确定标的 $R$ 荷？特殊超荷为何给出指定的线性奇模？在任意第三个插入存在时，为何没有额外的对易项？第~\ref{sec:sphere} 至~\ref{sec:collision} 节依次证明所需的球面公式。第~\ref{sec:taylor} 节完成延拓并处理中心问题。第~\ref{sec:schur} 节给出横向选择律，并指出它只需要证明中的单球面部分。}
-{The left side acts on any local cohomology class. Section~\ref{sec:reconstruction} proves algebraically that \eqref{eq:basic}, supertranslation covariance and one shortening relation determine the entire polynomial exceptional action. This concentrates the physics into three questions. Why does two-step descent give the correctly normalized $R$ charge? How do special supercharges select the prescribed linear odd modes? Why is there no additional commutator term in the presence of an arbitrary third insertion? Sections~\ref{sec:sphere}--\ref{sec:collision} establish the spherical identities. Section~\ref{sec:taylor} completes the extension and treats central terms. Section~\ref{sec:schur} gives a transverse selection rule that already follows from the single-sphere argument.}
+\lang{第~\ref{sec:algebra} 节说明这些线性奇元和残余代数生成所有多项式模。第~\ref{sec:descent} 节给出代数判据。先在没有物理关系的诱导模上作用，再用~\eqref{eq:guide} 按常数奇元的字长归纳，证明关系子模在 $y$ 下稳定。商模本身承载所有括号。只需在同一最低次数生成的子模内使用相应次数差的配对，跨子模的其他矩阵元无须由所得表示实现。}
+{Section~\ref{sec:algebra} shows that the linear odd generators and the residual algebra generate all polynomial modes. The criterion in Section~\ref{sec:descent} starts with an induced module before imposing the physical relations. Induction on the length of a word in constant odd generators, using \eqref{eq:guide}, shows that $y$ preserves the relation submodule. The quotient itself carries all brackets. We use only matrix elements of the appropriate degree difference within a submodule generated at a common lowest degree. The resulting representation need not realize other matrix elements between such submodules.}
+
+\lang{第~\ref{sec:matrix} 至~\ref{sec:mixed} 节在 $\infty,z,0$ 三点上构造配对。先用二次 Casimir 算符选出实施总 $R$ 荷的标量超多重态，再由两步反全纯下降和一次球面积分证明~\eqref{eq:guide}。第~\ref{sec:taylor} 节完成形式延拓，区分正则模与穿孔流的中心问题。第~\ref{sec:schur} 节给出横向选择律。附录~\ref{sec:translation} 说明如何改从应力张量的平移通量取得所需的总流。}
+{Sections~\ref{sec:matrix}--\ref{sec:mixed} construct the pairings at $\infty,z,0$. A quadratic Casimir selects the scalar multiplets carrying the total $R$ charge. Two steps of antiholomorphic descent and a single sphere integral then give \eqref{eq:guide}. Section~\ref{sec:taylor} completes the formal extension and separates the central questions for regular modes and punctured currents. Section~\ref{sec:schur} derives the transverse selection rule. Appendix~\ref{sec:translation} gives an alternative starting from the translation flux of the stress tensor.}
 
 \subsection{\lang{与已有结果的关系}{Relation to earlier work}}
 \lang{Raghavendran 和 Williams 在扭曲超引力与全息候选模型中讨论了该代数的模~\cite{rw}。Hahner、Raghavendran、Saberi 和 Williams 在局域超共形代数的全纯扭曲中辨认出 $\Exc$~\cite[\S6.4.2]{local}。Saberi 和 Williams 为自由张量多重态给出了经典流与量子流映射，并研究了到曲线的局域化~\cite[Thm.~4.10, Prop.~5.5, \S6]{sw}。这些结果以及例外代数本身的构造均归原作者。本文的论证直接处理分离点的物理矩阵元，不从自由理论向相互作用理论搬运流括号。}
 {Raghavendran and Williams study modules for the algebra in twisted supergravity and in a proposed holographic model~\cite{rw}. Hahner, Raghavendran, Saberi and Williams identify $\Exc$ in the holomorphic twist of the local superconformal algebra~\cite[\S6.4.2]{local}. Saberi and Williams construct classical and quantum currents of the free tensor multiplet and study localization to a curve~\cite[Thm.~4.10, Prop.~5.5, \S6]{sw}. Those realizations and the construction of the exceptional algebra are prior work. Here we work directly with separated physical matrix elements, avoiding a transfer of current brackets from the free theory.}
 
-\lang{应力多重态的三点结构和自乘积选择律~\cite[\S\S2.3--2.4]{boot} 能限制可能的通道。本文用两个标量流的单一旋转权界代替逐通道分析。所用的下降与次级运算和文献~\cite{secondary,bw,bgww} 的方法相关。超共形指标的近期公式~\cite{ok,bm} 给出不同层面的谱信息。本文不依赖那些公式，也不推导量子因子化代数作用、穿孔模作用或二维顶点代数的等同。}
-{Stress-multiplet three-point structures and self-OPE selection rules~\cite[\S\S2.3--2.4]{boot} constrain the possible channels. A single rotation bound for two scalar currents will suffice here. The use of descent and secondary operations is related to~\cite{secondary,bw,bgww}. Recent index formulas~\cite{ok,bm} address spectral data. We do not use those formulas or deduce an action of a quantum factorization algebra, an action of punctured modes or an identification of two-dimensional vertex algebras.}
+\lang{应力多重态的三点结构及自乘积选择律见~\cite[\S\S2.3--2.4]{boot}。我们的三点矩阵元允许两个外态任意，不用分解两个应力多重态的乘积。场的下降与文献~\cite{secondary,bw,bgww} 中的次级运算相关。与径向算符乘积展开的收敛问题~\cite{ope} 以及近期的指标公式~\cite{ok,bm} 相比，这里的目标限于表示存在性。本文未证明与算符乘积相容的量子流作用、穿孔模作用或二维顶点代数的等同。}
+{For stress-multiplet three-point structures and self-OPE selection rules see~\cite[\S\S2.3--2.4]{boot}. Our three-point matrix elements allow arbitrary external states and avoid decomposing a product of two stress multiplets. The field descent is related to the secondary operations in~\cite{secondary,bw,bgww}. The question here is representation existence, distinct from radial OPE convergence~\cite{ope} and recent index formulas~\cite{ok,bm}. We do not establish an OPE-compatible quantum current action, a punctured-mode action or an identification of two-dimensional vertex algebras.}
 
 \input{radial}
 \input{algebra}
-\input{reconstruction}
-\input{sphere}
+\input{descent}
+\input{matrix}
 \input{ward}
-\input{collision}
+\input{mixed}
 \input{taylor}
 \input{schur}
+\appendix
+\input{translation}
 \input{reference}

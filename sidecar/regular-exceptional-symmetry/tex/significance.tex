@@ -2,34 +2,31 @@
 
 {\centering\color{ocean}\bfseries\lang{重要性说明}{Significance of the result}\par}
 \vspace{4pt}
-\lang{一个旋转生成元是否能写成超荷的反对易子，会改变受保护的局域算符可以携带哪些自旋。在六维 $(2,0)$ 理论中，把已知的有限维超共形对称性延拓到正则例外李超代数 $\Exc$，恰好给出了这种反对易子的显式原像。}
-{Whether a rotation generator is a supercharge anticommutator can decide which spins a protected operator is allowed to carry. In six-dimensional $(2,0)$ theories, extending the known finite superconformal symmetry to the regular exceptional Lie superalgebra $\Exc$ supplies explicit preimages for such rotations.}
+\lang{六维 $(2,0)$ 理论的局域算符可以带自旋。经过两次超荷上同调后，哪些自旋仍然可能出现？把一个已知的旋转写成超荷与一个新的奇算符的反对易子，就能排除整个横向自旋扇区。论文提出的证明对所有单 ADE 型给出这样的奇算符。}
+{Local operators in a six-dimensional $(2,0)$ theory can carry spin. Which spins survive two successive supercharge cohomologies? Expressing a known rotation as the anticommutator of a supercharge with a new odd operator rules out a whole sector of transverse spins. The proposed proof supplies such operators for every simple ADE type.}
 
-\section*{\lang{结论及其条件}{Result and hypotheses}}
-\markboth{\lang{结论及其条件}{Result and hypotheses}}{}
-\lang{固定任一单 ADE 型相互作用理论，在共形原点取平直空间的真空局域算符。先除去物理零态，保留后裔，不加入缺陷和额外自由张量。令 $\Hco_{\g}$ 是极小全纯超荷 $Q$ 的上同调，带物理宇称和有限能量本征空间的代数直和。}
-{Fix any simple interacting ADE theory at the conformal origin. Take vacuum local operators on flat space, quotient physical nulls, keep descendants and include neither defects nor an extra free tensor. Let $\Hco_{\g}$ denote cohomology of a minimal holomorphic supercharge $Q$, with physical parity on the algebraic sum of finite-energy eigenspaces.}
-
-\lang{论文的条件定理采用三项物理输入。第一是幺正径向量子化及态算符对应。第二是原超共形代数的分离点 Ward 恒等式、分次局域性，以及严格分隔球面上的有限范数缝合，对所用后裔也成立。第三是标准应力多重态的前三个能层和总 $R$ 流的普通 Ward 定标。对每个满足这些条件的理论，论文在该空间上构造}
-{The conditional theorem uses three physical inputs. The first is unitary radial quantization with the state-operator correspondence. The second comprises separated Ward identities of the original superconformal algebra, graded locality and finite-norm sewing across strictly separating spheres, including the descendants used. The third is the first three levels of the standard stress multiplet with the ordinary Ward normalization of the total $R$ current. For each theory satisfying these inputs the paper constructs}
+\section*{\lang{原问题与结论}{The question and the result}}
+\markboth{\lang{原问题与结论}{The question and the result}}{}
+\lang{《理论物理研究图谱》第 92 题（2026 年 10 月 22 日澄清版）问的是相互作用理论本身。固定单 ADE 型 $\g$，在共形原点、平直时空上取真空局域算符，除去物理零态，保留后裔，不加缺陷或额外自由张量。令 $\Hco_{\g}$ 为极小全纯超荷的上同调，采用有限能量本征空间的代数直和与物理宇称。论文在同一空间上构造}
+{Problem 92 of the Theoretical Physics Research Atlas, clarified on 22 October 2026, concerns the interacting theory itself. Fix a simple ADE type $\g$ at the conformal origin on flat space. Take vacuum local operators, remove physical nulls, keep descendants and include no defect or extra free tensor. Let $\Hco_{\g}$ be the cohomology of a minimal holomorphic supercharge, with the algebraic sum of finite-energy eigenspaces and physical parity. On this same space the paper constructs}
 \begin{equation*}
  \rho_{\g}\colon\Exc\longrightarrow\End_{\CC}(\Hco_{\g}),\qquad
  \rho_{\g}\circ\iota=\rhoPhys,\qquad \rho_{\g}(\Exc)\one=0 .
 \end{equation*}
-\lang{这是保持宇称的李超代数表示，其限制就是物理 $\Osp$ 作用。令 $D=(3H+J_1+J_2+J_3)/4$。若系数函数在原点至少消失到 $m$ 阶，且 $m>1+\dmax(v)$，该模就湮灭向量 $v$。所以每个向量只需有限个 Taylor 系数，物理态空间无须完备化。唯一性只针对给定多项式作用的形式延拓。}
-{This Lie superalgebra representation respects parity and restricts to the physical $\Osp$ action. Write $D=(3H+J_1+J_2+J_3)/4$. A mode vanishing to order at least $m$ in its coefficients kills $v$ whenever $m>1+\dmax(v)$. Each vector sees only a finite Taylor jet, with no completion of the state space. Formal uniqueness is relative to the chosen polynomial action.}
+\lang{这是保持宇称的正则例外李超代数表示。它沿指定嵌入限制到物理 $\Osp$ 作用，并湮灭真空。令 $D=(3H+J_1+J_2+J_3)/4$。若系数消失阶 $m>1+\dmax(v)$，该模便杀掉 $v$，其中 $\dmax(v)$ 是其最高占据次数。每个向量只需有限 Taylor 喷射。唯一性只针对给定多项式作用的形式延拓。}
+{This parity-preserving representation of the regular exceptional Lie superalgebra restricts to the physical $\Osp$ action under the specified embedding and kills the vacuum. Set $D=(3H+J_1+J_2+J_3)/4$. A mode whose coefficients vanish to order $m>1+\dmax(v)$ kills $v$, where $\dmax(v)$ is its largest occupied degree. Each vector sees a finite Taylor jet. Formal uniqueness is relative to the given polynomial action.}
 
-\section*{\lang{为什么只需一个标量三重态}{Why one scalar triplet suffices}}
-\lang{在包围任意物理插入的五维球面上，对标量 $J_A$ 做两步反全纯下降并以多项式 $f$ 测试，得到算符 $\cC_A(f)$。下降只取到守恒流的一半通量。一个由超对称性固定的梯度项补足另一半，故常数模就是物理 $R$ 荷。两个标量的 $n$ 阶留数带旋转权 $J_1+J_2+J_3=-n$，而调和态的该权非负。}
-{Two steps of antiholomorphic descent of a scalar $J_A$, integrated with a polynomial $f$ on a five-sphere linking an arbitrary insertion, give $\cC_A(f)$. Descent sees one half of the conserved flux. A gradient term fixed by supersymmetry supplies the other half, identifying the constant mode with the physical $R$ charge. An order-$n$ residue of two scalars has rotation weight $J_1+J_2+J_3=-n$, while this weight is nonnegative on harmonic states.}
+\section*{\lang{为何三点函数就够了}{Why three-point functions suffice}}
+\lang{证明使用幺正局域超共形场论通常具有的径向量子化、态算符对应、原有荷的分离点 Ward 恒等式和总 $R$ 流的通量定标。先用超共形 Casimir 投影选出携带总荷的标量多重态。由两个超荷产生的后裔含有一个梯度项，恰好补全球面通量。}
+{The proof uses ordinary unitary local superconformal structure, namely radial quantization, the state-operator correspondence, separated Ward identities of the original charges and the total $R$ current flux normalization. A superconformal Casimir projection selects the scalar multiplets carrying the charge. Their two-supercharge descendants have a gradient term that completes the sphere flux.}
 
-\lang{因此只有常数留数存活。用径向收缩的强极限处理第三个任意插入，就得到严格的流对易式}
-{Only the constant residue survives. The strong limit of radial contraction controls an arbitrary third insertion and gives the strict current relation}
+\lang{在任意调和态 $l,b$ 之间只积分一个场，为一次奇元 $y$ 得到数值配对 $B_y$。对常数奇超荷 $q$，三点 Ward 恒等式给出}
+{Integrating just one field between arbitrary harmonic states $l,b$ gives a scalar pairing $B_y$ for a linear odd mode $y$. For a constant odd charge $q$, three-point Ward identities yield}
 \begin{equation*}
- [\cC_A(f),\cC_B(g)]=\cC_{[A,B]}(fg).
+ B_y(q^\dagger l,b)+B_y(l,qb)=\langle l,\rhoPhys(\{q,y\})b\rangle .
 \end{equation*}
-\lang{论文的代数重建定理表明，这一式与超平移协变性、一级短化关系共同决定全部奇模和向量场的括号，连同不可省的半密度修正。}
-{The algebraic reconstruction theorem shows that this relation, supertranslation covariance and a first-level shortening relation force all odd and vector-field brackets, including the essential half-density correction.}
+\lang{右边完全已知。按常数超荷的字长归纳，这条等式使诱导模中的全部物理关系在新生成元下稳定。取商就得到算符，既无须先把配对表示为向量，也无须四点缝合或能层有限重数。}
+{The right side is known. Induction on word length in constant charges makes all physical relations in an induced module stable under the new generators. The quotient supplies the operators without first representing a pairing by a vector, sewing four-point functions or assuming finite energy multiplicities.}
 
 \clearpage
 \section*{\lang{一个可直接检验的谱后果}{A testable spectral consequence}}
@@ -41,19 +38,19 @@
  \{q,-Y_3(v;x_3)\}&=x_3\pt_2,\\
  \{q,-Y_3(v;x_2)-Y_2(v;x_3)\}&=x_2\pt_2-x_3\pt_3 .
 \end{align*}
-\lang{右边张成横向 $\slie_2$，作用于 $q$ 闭态时均为 $q$ 边界。因此每个 Schur 态都是横向 $\SU(2)$ 单态。按照通常的自旋统计关系，它们全是偶态。这个结论只用了单球面的 Ward 论证，无须双流对易式。}
-{The right sides span the transverse $\slie_2$. Acting on a $q$ cycle, each gives a $q$ boundary. Every Schur state is therefore a transverse $\SU(2)$ singlet and, with the usual spin-statistics relation, even. This conclusion needs only the single-sphere Ward argument, independently of the two-current commutator.}
+\lang{右边张成横向 $\slie_2$，作用于 $q$ 闭态时均为 $q$ 边界。因此每个 Schur 态都是横向 $\SU(2)$ 单态。按照通常的自旋统计关系，它们全是偶态。事实上，在联合调和态之间，配对等式的左边已经为零。}
+{The right sides span the transverse $\slie_2$. Acting on a $q$ cycle, each gives a $q$ boundary. Every Schur state is therefore a transverse $\SU(2)$ singlet and, with the usual spin-statistics relation, even. Indeed, between joint harmonic states the left side of the pairing identity already vanishes.}
 
 \lang{这一点给出了可证伪的检验。若在同一物理上同调中找到带非零横向自旋的 Schur 态，则任何满足指定限制的例外表示都不可能存在。这样的障碍无法通过改变形式级数的截断方式消除。}
 {This gives a falsifiable test. A Schur state of nonzero transverse spin in the same physical cohomology would rule out every exceptional representation with the specified restriction. No prescription for truncating formal series could remove that obstruction.}
 
 \section*{\lang{与已有工作的分界}{Relation to prior work}}
-\lang{Raghavendran 和 Williams（\arxiv{2210.07910v1}）在全息提案中给出嵌入和候选模。Hahner 等（\arxiv{2410.08176v2}）辨认了扭曲后的局域对称代数。Saberi 和 Williams 的\swpdf{acdc2ed02fb4612773cf7c7aac835a5ecd274414}{2026 年 11 月 25 日稿}定理 4.10 和命题 5.5 给出自由张量理论的经典流与量子流。这些结果归原作者。本文的工作是从总 $R$ 流出发，在上述物理条件下构造对全部局域上同调类的作用。}
-{Raghavendran and Williams (\arxiv{2210.07910v1}) give the embedding and candidate holographic modules. Hahner and collaborators (\arxiv{2410.08176v2}) identify the twisted local symmetry algebra. The classical and quantum currents of the free tensor theory are due to Saberi and Williams, Theorem 4.10 and Proposition 5.5 of their \swpdf{acdc2ed02fb4612773cf7c7aac835a5ecd274414}{25 November 2026 manuscript}. The step here is to construct operators on all local cohomology classes from the total $R$ current under the stated physical conditions.}
+\lang{Raghavendran 和 Williams（\arxiv{2210.07910v1}）在全息提案中给出嵌入和候选模。Hahner 等（\arxiv{2410.08176v2}）辨认了扭曲后的局域对称代数。Saberi 和 Williams 的\swpdf{acdc2ed02fb4612773cf7c7aac835a5ecd274414}{2026 年 11 月 25 日稿}定理 4.10 和命题 5.5 给出自由张量理论的经典流与量子流。这些结果归原作者。这里从总 $R$ 流出发构造对全部局域上同调类的作用。附录还给出从普通平移通量推出所需总流的证明。}
+{Raghavendran and Williams (\arxiv{2210.07910v1}) give the embedding and candidate holographic modules. Hahner and collaborators (\arxiv{2410.08176v2}) identify the twisted local symmetry algebra. The classical and quantum currents of the free tensor theory are due to Saberi and Williams, Theorem 4.10 and Proposition 5.5 of their \swpdf{acdc2ed02fb4612773cf7c7aac835a5ecd274414}{25 November 2026 manuscript}. Here the total $R$ current gives an action on all local cohomology classes. An appendix also derives the required current from ordinary translation flux.}
 
 \lang{Beem、Rastelli 和 van Rees 已从细化指标得到 A 型的单态结论（\arxiv{1404.1079v2}，第 4.1 节）。本文给出各型共用的算符证明，不借助指标或 $W$ 代数的鉴定。}
 {Beem, Rastelli and van Rees obtained the type A singlet conclusion from the refined index (\arxiv{1404.1079v2}, Section 4.1). The operator proof applies uniformly and uses neither an index formula nor a $W$-algebra identification.}
 
 \section*{\lang{结论的限度}{Limit of the conclusion}}
-\lang{正则系数包含 Euler 权为负的常向量场和常奇形式。论文直接证明正则作用严格闭合，并另证连续标量二余循环分裂。穿孔模和局部高阶异常不在这个分裂结论内。论文未构造各个相互作用理论，未计算受保护态的重数、二维中心荷或量子因子化代数作用。}
-{Regular coefficients include constant vector fields and odd forms of negative Euler weight. The paper proves strict operator closure directly and separately splits continuous scalar two-cocycles. This splitting does not cover punctured modes or higher local anomalies. The paper does not construct the interacting theories, compute protected multiplicities or a two-dimensional central charge, or establish a quantum factorization algebra action.}
+\lang{正则作用严格闭合。连续标量二余循环的分裂不涉及穿孔模或更高局部异常。所构造的算符只需实现同一最低次数子模内指定次数差的配对，无须再现跨子模的全部三点矩阵元。论文未构造六维理论本身，未确定态数、二维中心荷或与算符乘积相容的量子流作用。}
+{The regular action closes strictly. The splitting of continuous scalar two-cocycles does not cover punctured modes or higher local anomalies. The operators realize a specified degree difference within each submodule generated at a common lowest degree. They need not recover all three-point matrix elements across submodules. The paper does not construct the six-dimensional theories, count states, determine a two-dimensional central charge or establish a quantum current action compatible with operator products.}

@@ -1,0 +1,102 @@
+\section{\lang{三点配对的代数判据}{An algebraic criterion using pairings}}\label{sec:descent}
+
+\lang{这一节只用式~\eqref{eq:common} 的共同负部、零部和引理~\ref{lem:gen}。让 $M$ 暂指一个带正定 Hermitian 内积的 $\ZZ/2$ 分次 $\salg$ 模，作用记为 $\rho$。设}
+{In this section we use the common negative and zero parts in \eqref{eq:common} and Lemma~\ref{lem:gen}. For now let $M$ be a $\ZZ/2$-graded $\salg$ module with a positive definite Hermitian inner product and action $\rho$. Assume}
+\begin{equation}\label{eq:module}
+ \begin{gathered}
+ M=\bigoplus_{d\geq0}M_d,\qquad D=-\rho(\mathsf e),\qquad
+ D|_{M_d}=d,\qquad D^\dagger=D,\\
+ M_{\bar0}\perp M_{\bar1},\qquad
+ \rho(\salg_j)^\dagger=\rho(\salg_{-j}),\qquad
+ \dim U(\algK)v<\infty\quad(v\in M).
+ \end{gathered}
+\end{equation}
+\lang{下标 $d$ 表示次数，带横线的下标表示宇称。所有伴随均指共同代数域上的普通伴随，内积第一槽反线性。用 $q$ 兼记常数奇元及其作用。}
+{A subscript $d$ indicates degree, a barred subscript parity. All adjoints are ordinary adjoints on the common algebraic domain, with inner product antilinear in its first slot. Use $q$ also for the action of a constant odd generator.}
+
+\begin{theorem}[\lang{诱导模下降}{Descent of the induced module}]\label{thm:descent}
+\lang{在~\eqref{eq:module} 下，$\rho$ 在同一个 $M$ 上有保宇称的 $\Epol$ 延拓，当且仅当每个 $y\in E_1$ 有依 $y$ 线性的奇半双线性配对 $B_y(l,b)$，满足}
+{Under \eqref{eq:module}, $\rho$ has a parity-preserving extension to $\Epol$ on the same $M$ if and only if there is an odd sesquilinear pairing $B_y(l,b)$ for each $y\in E_1$, linear in $y$, with}
+\begin{equation}\label{eq:pair}
+ B_y(q^\dagger l,b)+B_y(l,qb)=\langle l,\rho(\{q,y\})b\rangle
+ \qquad(q\in E_{-1},\ l,b\in M).
+\end{equation}
+\lang{此处 $B_y$ 对第一槽反线性，第二槽线性，只配对相反宇称。无需预设它连续或由某个向量表示。右边只用已知的 $\algK$ 作用。}
+{Here $B_y$ is antilinear in the first slot, linear in the second and pairs only opposite parities. No continuity or vector representability is required. The right side uses only the given $\algK$ action.}
+\end{theorem}
+
+\begin{proof}
+\lang{\lead{按最低次数分解。}先证充分性。记}
+{\lead{Splitting by lowest degree.} We prove sufficiency first. Set}
+\begin{equation}\label{eq:blocks}
+ F_d=M_d\cap\ker\salg_{>0},\qquad
+ L(d)=U(\algN)F_d .
+\end{equation}
+\lang{$F_d$ 是被所有正次数残余元湮灭的空间，与 Taylor 尾部 $F^mE$ 无关。由分次可知 $\algK$ 保持 $F_d$。由 Poincaré--Birkhoff--Witt 定理（PBW），$L(d)=U(\salg)F_d$，且无低于 $d$ 的次数。若 $e>d$，则 $L(d)$ 在次数 $e$ 的每个向量都是正字长后裔之和。将每一项最左的生成元取伴随移到 $F_e$ 上便得零。不同次数正交，故 $F_e\perp L(d)$。由伴随封闭进一步得 $L(e)\perp L(d)$。}
+{The space $F_d$ consists of vectors killed by every positive-degree residual element. It is unrelated to the Taylor tail $F^mE$. The grading makes $F_d$ stable under $\algK$. The Poincaré--Birkhoff--Witt theorem (PBW) gives $L(d)=U(\salg)F_d$ with no degrees below $d$. If $e>d$, vectors of degree $e$ in $L(d)$ are sums of descendants of positive word length. In each term the adjoint of the leftmost generator kills $F_e$. Distinct degrees are orthogonal, so $F_e\perp L(d)$. Adjoint closure then gives $L(e)\perp L(d)$.}
+
+\lang{为证这些空间张成 $M$，固定 $v\in M_h$，只在 $N=U(\salg)v$ 内工作。将 PBW 单项式的正次数因子排在最右端。每个这样的因子把 $D$ 至少降低 $1/2$，故右端字长至多 $\lfloor2h\rfloor$。对所得有限维空间作用 $U(\algK)$ 仍得有限维空间。要到达次数 $r$，最左端负次数字的长度至多 $\lfloor2r\rfloor$。因此 $N_r=N\cap M_r$ 有限维，且在其中有正交分解}
+{To prove spanning of $M$, fix $v\in M_h$ and work only inside $N=U(\salg)v$. Order the positive-degree factors of a PBW monomial on the right. Each lowers $D$ by at least $1/2$, so the right word has length at most $\lfloor2h\rfloor$. Applying $U(\algK)$ to the resulting finite-dimensional space still gives a finite-dimensional space. To end in degree $r$, the negative-degree word on the left has length at most $\lfloor2r\rfloor$. Consequently $N_r=N\cap M_r$ is finite-dimensional and has the orthogonal decomposition}
+\begin{equation}\label{eq:cyclic}
+ N_r=(N_r\cap F_r)\ \mathbin{\oplus^{\perp}}\
+       \left(\sum_{j=1,2}\salg_{-j}N_{r-j/2}\right).
+\end{equation}
+\lang{事实上，若 $w\in N_r$ 与后裔之和正交，则对每个 $X\in\salg_{-j}$，$X^\dagger w$ 属于 $N_{r-j/2}$，又与这一空间正交，故为零。逆向同理。括号内的和不要求直和。沿 $(h+\frac{1}{2}\ZZ)\cap[0,\infty)$ 递增归纳，$v$ 属于有限个 $L(d)$ 之和。因此}
+{Indeed if $w\in N_r$ is orthogonal to the descendant sum, then for each $X\in\salg_{-j}$ the vector $X^\dagger w$ lies in $N_{r-j/2}$ and is orthogonal to it, hence vanishes. The converse follows by the same adjoint identity. The sum in parentheses need not be direct. Induction up the set $(h+\frac{1}{2}\ZZ)\cap[0,\infty)$ puts $v$ in a finite sum of the $L(d)$. Thus}
+\begin{equation}\label{eq:splitM}
+ M=\bigoplus_d L(d).
+\end{equation}
+\lang{这个分解没有在整个 $M_r$ 中作正交投影，也不要求不同循环模共用一条离散谱格。}
+{This uses no projection onto a subspace of the full $M_r$ and no common discrete lattice for the spectra of different cyclic modules.}
+
+\lang{\lead{诱导与原有关系。}固定 $d$。令所有正次数例外元在 $F_d$ 上作用为零。这给出非负子代数的模，因为其正次数部分是理想。令}
+{\lead{Induction and the given relations.} Fix $d$. Let all positive-degree exceptional generators act as zero on $F_d$. This defines a module for the nonnegative subalgebra because its positive part is an ideal. Form}
+\begin{equation}\label{eq:induced}
+ I(d)=U(\Epol)\otimes_{U((\Epol)_{\geq0})}F_d .
+\end{equation}
+\lang{包含映射诱导一个从 $U(\salg)\otimes_{U(\salg_{\geq0})}F_d$ 到 $I(d)|_{\salg}$ 的自然映射。在两边的 PBW 形式 $U(\algN)\otimes F_d$ 下，它是恒等映射。先取其逆，再用原残余作用求值，得到保次数、保宇称的 $\salg$ 模满射}
+{Inclusion induces a natural map from $U(\salg)\otimes_{U(\salg_{\geq0})}F_d$ to $I(d)|_{\salg}$. In the PBW descriptions $U(\algN)\otimes F_d$ it is the identity. Invert it and evaluate by the original residual action to obtain a degree- and parity-preserving surjection of $\salg$ modules}
+\begin{equation}\label{eq:quot}
+ \pi:I(d)\longrightarrow L(d),\qquad
+ \pi(u\otimes b)=\rho(u)b\quad (u\in U(\algN),\ b\in F_d).
+\end{equation}
+\lang{对一般的例外代数字，先在 $I(d)$ 中化为 PBW 形式，才能应用上式。这时还没有定义 $y$ 在 $L(d)$ 上的作用。}
+{For a general exceptional word one must first pass to PBW form in $I(d)$ before using this formula. At this stage the action of $y$ on $L(d)$ has yet to be defined.}
+
+\lang{\lead{关系的稳定性。}对 $l,b\in L(d)$，在齐次分量上定义}
+{\lead{Stability of relations.} For $l,b\in L(d)$ define on homogeneous components}
+\begin{equation}\label{eq:beta}
+ \beta_y(l,b)=
+ \begin{cases}
+ B_y(l,b), &D_l=D_b-1/2,\\
+ 0, &\text{\lang{其他情形}{otherwise}},
+ \end{cases}
+\end{equation}
+\lang{并按代数直和延拓。因 $q$ 升 $1/2$、$q^\dagger$ 降 $1/2$，式~\eqref{eq:pair} 左边两项恰在 $D_l=D_b$ 时一并保留。右边在其余情形为零，故 $\beta_y$ 也满足该式。若 $b\in F_d$，则 $\beta_y(l,b)=0$。}
+{and extend over the algebraic sum. Since $q$ raises by $1/2$ and $q^\dagger$ lowers by $1/2$, both terms on the left of \eqref{eq:pair} are retained precisely when $D_l=D_b$. The right side vanishes otherwise, so $\beta_y$ obeys the same identity. For $b\in F_d$ we have $\beta_y(l,b)=0$.}
+
+\lang{关键在于以下等式的左边已由~\eqref{eq:induced} 和~\eqref{eq:quot} 定义。我们对所有 $l\in L(d)$ 同时证明}
+{The key is that the left side of the following identity is already defined by \eqref{eq:induced} and \eqref{eq:quot}. We prove simultaneously for all $l\in L(d)$ that}
+\begin{equation}\label{eq:key}
+ \boxed{\ \langle l,\pi(ym)\rangle=\beta_y(l,\pi(m))\ }\qquad
+          (m\in I(d),\ y\in E_1).
+\end{equation}
+\lang{在 $1\otimes F_d$ 上两边都为零。由于 $\algN$ 由常数奇元生成，可按这些生成元的字长归纳。若结论对 $m$ 成立，利用 $yq=\{q,y\}-qy$、$\{q,y\}\in\algK$ 及 $q^\dagger l\in L(d)$，得}
+{Both sides vanish on $1\otimes F_d$. Since the constant odd generators generate $\algN$, we may induct on word length in them. If the assertion holds for $m$, use $yq=\{q,y\}-qy$, $\{q,y\}\in\algK$ and $q^\dagger l\in L(d)$ to obtain}
+\begin{align*}
+ \langle l,\pi(yqm)\rangle
+ &=\langle l,\rho(\{q,y\})\pi(m)\rangle-\langle q^\dagger l,\pi(ym)\rangle\\
+ &=\langle l,\rho(\{q,y\})\pi(m)\rangle-\beta_y(q^\dagger l,\pi(m))\\
+ &=\beta_y(l,q\pi(m))=\beta_y(l,\pi(qm)).
+\end{align*}
+\lang{若 $m\in\ker\pi$，在~\eqref{eq:key} 中令 $l=\pi(ym)$，得到 $\|\pi(ym)\|^2=0$。故关系子模对 $E_1$ 稳定。它已对 $\salg$ 稳定，引理~\ref{lem:gen} 遂给出整个 $\Epol$ 下的稳定性。沿 $I(d)/\ker\pi\simeq L(d)$ 传递作用，再用~\eqref{eq:splitM} 取代数直和，即得所求延拓。所有新元间的括号在取商前就成立。}
+{For $m\in\ker\pi$ choose $l=\pi(ym)$ in \eqref{eq:key}. This gives $\|\pi(ym)\|^2=0$. The relation submodule is thus stable under $E_1$. It is already stable under $\salg$, so Lemma~\ref{lem:gen} gives stability under all of $\Epol$. Transport the action along $I(d)/\ker\pi\simeq L(d)$ and take the algebraic sum in \eqref{eq:splitM}. This gives the desired extension. The brackets between new generators hold before taking the quotient.}
+
+\lang{\lead{必要性。}给定保宇称延拓 $\rho_{\pol}$，令 $B_y(l,b)=\langle l,\rho_{\pol}(y)b\rangle$。偶奇正交保证配对为奇。普通伴随及奇元反对易式给出~\eqref{eq:pair}。}
+{\lead{Necessity.} Given a parity-preserving extension $\rho_{\pol}$, set $B_y(l,b)=\langle l,\rho_{\pol}(y)b\rangle$. Orthogonality of opposite parities makes the pairing odd. The ordinary adjoint and the odd anticommutator give \eqref{eq:pair}.}
+\end{proof}
+
+\begin{remark}
+\lang{式~\eqref{eq:key} 事后证明了所保留配对的向量可表示性。证明没有对一般泛函调用 Riesz 表示定理。若两族配对满足~\eqref{eq:pair}，则各自截取的 $\beta_y$ 一致，因为~\eqref{eq:key} 的左边完全由残余模决定。这个结论只涉及块内指定次数差的部分。}
+{Equation~\eqref{eq:key} proves vector representability of the retained pairing after the fact. No Riesz representation theorem for a general functional is used. Two families satisfying \eqref{eq:pair} have the same retained $\beta_y$, because the left side of \eqref{eq:key} is determined by the residual module alone. This assertion concerns only the specified degree difference within a block.}
+\end{remark}

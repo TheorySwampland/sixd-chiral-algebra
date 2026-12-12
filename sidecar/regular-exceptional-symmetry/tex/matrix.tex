@@ -1,0 +1,86 @@
+\section{\lang{三点 Ward 恒等式与总流}{Three-point Ward identities and the total current}}\label{sec:matrix}
+
+\lang{先在整个物理局域态域 $\Op$ 上工作，暂不对两端取调和代表。令 $\algG=\osp(8\vert4)$，记原作用为 $\rho_0$。对局域场 $T$，记}
+{Work first on the entire physical local state domain $\Op$, with no harmonic restriction on either endpoint. Let $\algG=\osp(8\vert4)$ and write $\rho_0$ for its original action. For a local field $T$ put}
+\begin{equation}\label{eq:three}
+ \matel_z(T)(l,b)=\bra{l}T(z)\ket{b},\qquad l,b\in\Op,\quad z\in\CC^3\setminus\{0\}.
+\end{equation}
+\lang{三个插入点依次为 $\infty,z,0$。对齐次半双线性配对 $B$ 与齐次原有荷 $X$，令}
+{The three insertions are at $\infty,z,0$. For a homogeneous sesquilinear form $B$ and an original homogeneous charge $X$ set}
+\begin{equation}\label{eq:wardaction}
+ (\LieAct_XB)(l,b)=B(X^\dagger l,b)-(-1)^{|X||B|}B(l,Xb).
+\end{equation}
+\lang{式中省略了 $X$ 上的 $\rho_0$。第一槽和伴随的两次反线性相消。展开 $\LieAct_X\LieAct_Y$ 与换序项，作用于不同槽的项相消。第一槽留下 $Y^\dagger X^\dagger-(-1)^{|X||Y|}X^\dagger Y^\dagger=[X,Y]_{\mathrm{s}}^\dagger$，第二槽留下相应的带号右作用，故}
+{The action $\rho_0$ on $X$ is implicit. The two antilinearities from adjunction and the first slot cancel. Expand $\LieAct_X\LieAct_Y$ and its reverse. The terms acting in different slots cancel. The first slot gives $Y^\dagger X^\dagger-(-1)^{|X||Y|}X^\dagger Y^\dagger=[X,Y]_{\mathrm{s}}^\dagger$, and the second gives the corresponding signed right action. Thus}
+\begin{equation}\label{eq:liesign}
+ [\LieAct_X,\LieAct_Y]_{\mathrm{s}}=\LieAct_{[X,Y]_{\mathrm{s}}}.
+\end{equation}
+\lang{我们把已知算符与其配对等同，写 $\langle l,\rho_0(X)b\rangle$ 或简写 $\rho_0(X)$。这给出从伴随模到配对空间的模同态。一般配对尚未与任何算符等同。}
+{We identify a known operator with its pairing, writing $\langle l,\rho_0(X)b\rangle$ or just $\rho_0(X)$. This defines a module map from the adjoint module into the space of forms. A general form has no operator assigned to it.}
+
+\subsection{\lang{固定插入点处的作用}{Action at a fixed insertion}}
+\lang{由分离点 Ward 恒等式，$\LieAct_X\matel_z(T)$ 是 $[X,T(z)]_{\mathrm{s}}$ 的矩阵元。把作用平移回原点，置 $Z=\sum_i(z_iP_i+\bz_i\bP_i)$，即得}
+{By the separated Ward identity, $\LieAct_X\matel_z(T)$ is the matrix element of $[X,T(z)]_{\mathrm{s}}$. Translating the action back to the origin with $Z=\sum_i(z_iP_i+\bz_i\bP_i)$ gives}
+\begin{equation}\label{eq:fixed}
+ \LieAct_u\matel_z(T)=\matel_z\bigl((e^{-\ad Z}u)T\bigr),
+ \qquad u\in U(\algG).
+\end{equation}
+\lang{对单个生成元，这是通常的平移伴随公式。荷移过中间场时的符号已含于~\eqref{eq:wardaction}，无需交换两个外态。对包络代数中一般的字，按字长应用同一公式。$\LieAct_X$ 只作用于两个外端，并不微分上一步在固定 $z$ 产生的数值系数。此处 $\LieAct_{XY}=\LieAct_X\LieAct_Y$，通常不同于以 $\rho_0(XY)$ 作一次交换子。平移的伴随级数在每个字上终止。特别地，若 $u$ 与全部平移对易，右边简化为 $\matel_z(uT)$。}
+{For one generator this is ordinary conjugation by translations. The sign for moving the charge past the middle field is in \eqref{eq:wardaction}. The two endpoints never have to be interchanged. Iterate the formula along a word in the enveloping algebra. The action $\LieAct_X$ is on the two endpoints only, so it does not differentiate numerical coefficients produced at fixed $z$ in the preceding step. Here $\LieAct_{XY}=\LieAct_X\LieAct_Y$, generally different from a single commutator with $\rho_0(XY)$. The adjoint translation series terminates on every word. In particular if $u$ commutes with translations the right side reduces to $\matel_z(uT)$.}
+
+\begin{lemma}[\lang{分离点的光滑性}{Smoothness at separation}]\label{lem:smooth}
+\lang{即使~\eqref{eq:three} 起初只作为协变分布给出，它在 $z\ne0$ 处也是光滑函数。}
+{Even if \eqref{eq:three} is initially given only as a covariant distribution, it is smooth for $z\ne0$.}
+\end{lemma}
+\begin{proof}
+\lang{按引理~\ref{lem:positive} 将两端与中间场展开为有限个能量和旋转分量。由旋转与正缩放协变性，所得有限个分布的列向量在 $\Spin(6)\times\RR_{>0}$ 下按有限矩阵变换。该群在穿孔空间上传递。以紧支撑光滑群近似恒等元作卷积，结果光滑。具体而言，作用映射 $(g,z)\mapsto(gz,z)$ 为浸没，群变量的紧支撑使光滑核沿纤维的推前在局部光滑。另一方面，由等变性，这个卷积是原分布列乘一个趋于单位阵的有限矩阵。取可逆的一项即可。使用旋转双覆盖使同一论证也适用于旋量。}
+{Expand the energy and rotation components of the endpoints and the middle field using Lemma~\ref{lem:positive}. By rotation and positive dilation covariance the resulting finite column of distributions transforms by finite matrices under $\Spin(6)\times\RR_{>0}$. This group acts transitively on punctured space. Convolution with a compactly supported smooth group approximate identity gives a smooth column. Indeed the action map $(g,z)\mapsto(gz,z)$ is a submersion, and compact support in the group variable makes the pushforward of a smooth kernel along its fibers locally smooth. Equivariance also expresses this convolution as a finite matrix tending to the identity applied to the original column. Take an invertible member of this family. The rotation double cover includes the spinorial case.}
+\end{proof}
+
+\subsection{\lang{实施同一通量的投影}{Projection preserving the flux}}
+\lang{记普通总流为 $j^0_{\mu,A}$，$A\in\spalg(U\oplus W)$。在球面上按外法向 $n$ 和面积元 $\de\Sigma$ 取完整通量。其物理归一化是}
+{Write the ordinary total current as $j^0_{\mu,A}$, $A\in\spalg(U\oplus W)$. Use the outward normal $n$ and area element $\de\Sigma$ on the sphere for the full flux. Its physical normalization is}
+\begin{equation}\label{eq:Rflux}
+ \Gamma(j_A^0):=\int_{|z|=a}\sum_{\mu=1}^6 n^\mu\matel_z(j^0_{\mu,A})\,\de\Sigma
+       =\rho_0(A),\qquad a>0 .
+\end{equation}
+\lang{这在 $\Op$ 上对所有端点成立，包括奇态。下面从这条普通的荷恒等式中选出所需的超共形多重态。若已直接使用标准应力多重态，也可把以下论证作为对多重态重数和流代表的核对。}
+{This holds on $\Op$ for all endpoints, including odd states. We now select the required superconformal multiplets from this ordinary charge identity. If one starts directly with the standard stress multiplet, the argument also checks the choice of current representative in the presence of multiplicities.}
+
+\begin{lemma}[\lang{总流所在的超共形分量}{Superconformal component of the current}]\label{lem:select}
+\lang{可将~\eqref{eq:Rflux} 中的流换成同类型的守恒流 $j_A$，使其属于能量四、旋转标量、$\Spin(5)_R$ 最高权 $(2,0)$ 的超共形初级场所生成的有限多个循环模之和。通量在整个 $\Op$ 上保持不变。}
+{One can replace the current in \eqref{eq:Rflux} by a conserved current $j_A$ of the same type in a finite sum of cyclic modules generated by scalar superconformal primaries of energy four and $\Spin(5)_R$ highest weight $(2,0)$. Its flux is unchanged on all of $\Op$.}
+\end{lemma}
+\begin{proof}
+\lang{\lead{Casimir 的定标。}令 $\mathcal B(X,Y)=\frac{1}{2}\str_{8\vert4}(XY)$。对齐次基 $X_a$ 取 $\mathcal B(X_a,X^b)=\delta_a^b$，令 $\Cas=\sum_a(-1)^{|X_a|}X_a X^a$。由超迹的不变性，对偶张量在对角伴随作用下不变，故乘积 $\Cas$ 为中心元。对能量 $h$ 和紧致最高权 $\ell_1\geq\ell_2\geq|\ell_3|$、$r_1\geq r_2\geq0$ 的超共形初级场，采用物理正交坐标，其本征值为}
+{\lead{Normalization of the Casimir.} Set $\mathcal B(X,Y)=\frac{1}{2}\str_{8\vert4}(XY)$. For a homogeneous basis $X_a$ use $\mathcal B(X_a,X^b)=\delta_a^b$ and put $\Cas=\sum_a(-1)^{|X_a|}X_a X^a$. Invariance of supertrace makes the dual tensor invariant for the diagonal adjoint action, so its product $\Cas$ is central. On a superconformal primary of energy $h$ and compact highest weights $\ell_1\geq\ell_2\geq|\ell_3|$ and $r_1\geq r_2\geq0$ in physical orthogonal coordinates, the eigenvalue is}
+\begin{align}
+ c(h,\ell,r)&=h(h+2)+C_6(\ell)-2C_5(r),\notag\\
+ C_6(\ell)&=\ell_1(\ell_1+4)+\ell_2(\ell_2+2)+\ell_3^2,\notag\\
+ C_5(r)&=r_1(r_1+3)+r_2(r_2+1).
+ \label{eq:cas}
+\end{align}
+\lang{为核对符号，式~\eqref{eq:osp} 的自然模上 $\mathcal B$ 在 $H,J_i,R_a$ 方向的对角元分别为 $1,1,-1/2$，不同方向正交。选取降能根与紧致正根为正。对一对归一为 $\mathcal B(X_\alpha,X_{-\alpha})=1$ 的根向量，在最高权向量上只余 $(-1)^{|\alpha|}[X_\alpha,X_{-\alpha}]_{\mathrm{s}}$，即 $\alpha$ 的带号对偶。紧致正根之和为 $(4,2,0)$ 与 $(3,1)$。六个特殊共形生成元和十六个特殊超荷各自的紧致权和为零，带号能量和为 $-6+16/2=2$。加上 Cartan 平方项即得~\eqref{eq:cas}。在伴随模上，特殊共形向量的最高分量有 $(h,\ell,r)=(-1,(1,0,0),0)$，所以 $c_{\mathrm{ad}}=4$。}
+{To check the signs, on the natural module in \eqref{eq:osp} the entries of $\mathcal B$ along $H,J_i,R_a$ are $1,1,-1/2$ respectively with distinct directions orthogonal. Choose energy-lowering roots and compact positive roots as positive. For a root pair normalized by $\mathcal B(X_\alpha,X_{-\alpha})=1$ only $(-1)^{|\alpha|}[X_\alpha,X_{-\alpha}]_{\mathrm{s}}$ survives on a highest vector, giving the signed dual of $\alpha$. The compact positive roots sum to $(4,2,0)$ and $(3,1)$. The six special conformal generators and sixteen special supercharges each have zero total compact weight, and their signed energy sum is $-6+16/2=2$. Adding the Cartan squares gives \eqref{eq:cas}. In the adjoint module the highest component of the special conformal vector has $(h,\ell,r)=(-1,(1,0,0),0)$, so $c_{\mathrm{ad}}=4$.}
+
+\lang{\lead{有限的筛选。}只考虑由 $j^0$ 的有限多个分量生成的 $\algG$ 子模。每个能层有限维。与~\eqref{eq:cyclic} 一样，先用 PBW 排序，降能字长有界，紧致作用逐向量局部有限，到达指定能层时升能字长也有界。在每层内，升能后裔之和的正交补恰被所有降能生成元湮灭。将这个补空间按紧致类型分解，由低至高归纳，得到各层均由超共形初级场及其后裔张成。由于 $\Cas$ 中心，这些都是其本征向量。起始能量为五，故出现的 $h$ 为非负半整数。}
+{\lead{Finite selection.} Restrict to the $\algG$ submodule generated by the finitely many components of $j^0$. Each energy space in it is finite-dimensional. As in \eqref{eq:cyclic}, PBW ordering bounds the lowering word, the compact action is locally finite, and reaching a fixed energy also bounds the raising word. Inside each level the orthogonal complement of the sum of raised descendants is killed by all lowering generators and conversely. Decompose this complement into compact types and induct upwards. The levels are spanned by superconformal primaries and descendants, all eigenvectors of the central $\Cas$. The initial energy is five, so each occurring $h$ is a nonnegative half-integer.}
+
+\lang{令 $t=r_1+r_2$，这是非负整数。由~\eqref{eq:weyl} 以及同一紧致类型中旋转权和 $R$ 权的独立选择，有 $h\geq2t+\max S$。当 $\ell\ne0$ 时，$\max S\geq1/2$ 且 $C_6(\ell)\geq15/4$。这两条界分别可由最高权分量之和、最小非零整数权和半奇整数权直接读出。又 $C_5(r)=t(t+3)-2r_2(r_1+1)$。若 $c=4$，则}
+{Put $t=r_1+r_2$, a nonnegative integer. By \eqref{eq:weyl} and independent choice of rotation and $R$ weights within a compact type, $h\geq2t+\max S$. For $\ell\ne0$ we have $\max S\geq1/2$ and $C_6(\ell)\geq15/4$. These follow from the sum of the highest weight components and the smallest nonzero integral and half-odd-integral weights, respectively. Also $C_5(r)=t(t+3)-2r_2(r_1+1)$. If $c=4$, then}
+\begin{equation*}
+ C_6(\ell)\leq 4-(2t+\half)(2t+\tfrac{5}{2})+2t(t+3)
+ =\tfrac{11}{4}-2t^2 ,
+\end{equation*}
+\lang{矛盾。因此 $\ell=0$，此时 $4\geq2t(t-1)$。若 $t=0,1$，则 $(h+1)^2=5+2C_5(r)$ 只能为 $5,10,13$，均非半整数的平方。若 $t=2$，下界饱和，故 $h=4$ 且 $r=(2,0)$。这正是所需的 $\mathbf{14}$。}
+{a contradiction. Thus $\ell=0$ and $4\geq2t(t-1)$. For $t=0,1$ the only possible values of $(h+1)^2=5+2C_5(r)$ are $5,10,13$, none the square of a half-integer. For $t=2$ the lower bound is saturated, forcing $h=4$ and $r=(2,0)$. This gives the required $\mathbf{14}$.}
+
+\lang{\lead{通量。}在该子模的能量五层上选取多项式 $p$，使 $p(4)=1$，在其余所有 Casimir 本征值处为零。令 $j_A=p(\Cas)j_A^0$。由~\eqref{eq:fixed}，中心元的作用可移到积分外的两个端点上。测度与法向是数值系数。因此}
+{\lead{Flux.} On the energy-five level of this submodule choose a polynomial $p$ with $p(4)=1$ vanishing at the other Casimir eigenvalues. Set $j_A=p(\Cas)j_A^0$. By \eqref{eq:fixed} the central action can be moved to the two endpoints outside the integral. The measure and normal are numerical coefficients. Hence}
+\begin{equation}\label{eq:project}
+ \Gamma(j_A)=p(\LieAct_{\Cas})\Gamma(j_A^0)
+           =p(\LieAct_{\Cas})\rho_0(A)=\rho_0(A).
+\end{equation}
+\lang{最后一步用到伴随模的本征值。因 $\Cas$ 与平移和紧致作用对易，投影保持守恒和张量类型。若全部 $R$ 荷均作用为零，则由 $\algG$ 的简单性，原作用为零，零延拓已足够。否则投影保留了非零通量。}
+{The last equality uses the adjoint eigenvalue. As $\Cas$ commutes with translations and the compact action, projection preserves conservation and tensor type. If every $R$ charge acts by zero, simplicity of $\algG$ makes the original action zero, and the zero extension suffices. Otherwise the projection retains a nonzero flux.}
+\end{proof}

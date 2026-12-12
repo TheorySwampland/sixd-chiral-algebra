@@ -1,0 +1,107 @@
+\section{\lang{从三点 Ward 恒等式到混合括号}{From three-point Ward identities to the mixed bracket}}\label{sec:mixed}
+
+\lang{把已知残余算符仍记为它们在 $M$ 上的配对。为区分代数中的模与数值配对，置}
+{Continue to identify known residual operators with their forms on $M$. To distinguish algebra elements from scalar pairings write}
+\begin{equation*}
+ \PairC_A(f)=\M_f(J_A),\qquad \PairY_i(u;f)=\M_f(\Psi_i(u)).
+\end{equation*}
+\lang{由~\eqref{eq:psi}、\eqref{eq:affine} 和~\eqref{eq:zero} 有}
+{By \eqref{eq:psi}, \eqref{eq:affine} and~\eqref{eq:zero},}
+\begin{align}
+ \PairC_A(1)&=\rho(A),\qquad
+ \LieAct_{P_k}\PairC_A(x_a)=\delta_{ka}\rho(A),\notag\\
+ \LieAct_{q_i(u)}\PairC_A(x_a)&=-\PairY_i(Au;x_a).
+ \label{eq:known}
+\end{align}
+\lang{目标是确定 $\LieAct_{q_i(u)}\PairY_j(v;x_a)$ 的全部分量。先用特殊超荷固定线性奇配对中已知的反对称部分。}
+{We seek every component of $\LieAct_{q_i(u)}\PairY_j(v;x_a)$. First use special supercharges to fix the known skew part of the linear odd pairings.}
+
+\begin{lemma}[\lang{反对称部分}{The skew part}]\label{lem:skew}
+\lang{对每个 $v\in W$ 有}
+{For each $v\in W$ one has}
+\begin{equation}\label{eq:skew}
+ \sum_{i,k}\eps_{ijk}\PairY_i(v;x_k)=\rho(s_j(v)).
+\end{equation}
+\end{lemma}
+\begin{proof}
+\lang{令 $s=s_j(v)$，由~\eqref{eq:osp} 得}
+{Set $s=s_j(v)$. Equation~\eqref{eq:osp} gives}
+\begin{align*}
+ B_r&:=\{s,G_r\}=\delta_{jr}\mu(v,v_-),\qquad \{s,Q\}=0,\\
+ [s,\bP_r]&=-[Q,B_r],\qquad
+ [s,P_k]=-\sum_i\eps_{ijk}q_i(v).
+\end{align*}
+\lang{这些 $B_r$ 与两个平移括号均和 $G_i$ 超对易。事实上 $B_r$ 湮灭 $v_-$，两个括号的辛指标都在 $W$ 中。按~\eqref{eq:U} 的形式约定延拓 $s$ 为 $\Sc$。先移过平移，再移过 $e^{K_z}$，有}
+{Each $B_r$ and both translation brackets supercommute with $G_i$. Indeed $B_r$ kills $v_-$ and the symplectic labels of both brackets belong to $W$. Extend $s$ to $\Sc$ by the form convention of \eqref{eq:U}. Moving it past the translation and then past $e^{K_z}$ gives}
+\begin{align}
+ \Udes_z^{-1}\Sc\Udes_z
+ &=\Sc+\sum_k z_k[s,P_k]+\sum_r\bigl(\bz_r[s,\bP_r]-\theta_r B_r\bigr)\notag\\
+ &=\Sc+\sum_k z_k[s,P_k]
+       -\Bigl[\mathcal Q+\dbar,\sum_r\bz_r B_r\Bigr]_{\mathrm{s}} .
+ \label{eq:special}
+\end{align}
+\lang{这是场的有限伴随公式~\eqref{eq:fixed}。平移的一阶括号已与平移对易。又 $[\Sc,K_z]=-\sum_r\theta_rB_r$，负号来自奇荷移过一形式，无更高项。作用于 $J_A$ 时，$\Sc J_A=0$ 因其为超共形初级场。由于 $QJ_A=0$，乘回 $\Udes_z$ 后最后一项由~\eqref{eq:U} 成为总微分的边界，对~\eqref{eq:moment} 无贡献。于是}
+{This is the finite adjoint formula \eqref{eq:fixed} on fields. The first translation brackets already commute with translations. Also $[\Sc,K_z]=-\sum_r\theta_rB_r$ with the minus sign from passing an odd charge through a one-form, and there are no higher terms. On the superconformal primary $J_A$ we have $\Sc J_A=0$. Since $QJ_A=0$, after multiplying back by $\Udes_z$ the last term is a boundary for the total differential by \eqref{eq:U} and contributes nothing to \eqref{eq:moment}. Thus}
+\begin{equation*}
+ -\rho(s_j(Av))=\LieAct_{s_j(v)}\PairC_A(1)
+   =-\sum_{i,k}\eps_{ijk}\PairY_i(Av;x_k).
+\end{equation*}
+\lang{左边用~\eqref{eq:known} 和 $[s_j(v),A]=-s_j(Av)$。右边用~\eqref{eq:psi} 和 $x_k(-z)=-z_k$。让 $Av$ 取遍 $W$ 即可。}
+{On the left use \eqref{eq:known} and $[s_j(v),A]=-s_j(Av)$. On the right use \eqref{eq:psi} and $x_k(-z)=-z_k$. Now let $Av$ range over $W$.}
+\end{proof}
+
+\begin{lemma}[\lang{完整的混合括号}{The full mixed bracket}]\label{lem:mixed}
+\lang{以下是调和端点之间的配对等式，}
+{The following identity holds as an equality of forms between harmonic endpoints,}
+\begin{equation}\label{eq:mixed}
+ \LieAct_{q_i(u)}\PairY_j(v;x_a)
+ =\sum_k\eps_{ijk}\left(
+ \omega(u,v)\rho(x_a\pt_k)-\half\delta_{ka}\rho(\mu(u,v))\right).
+\end{equation}
+\lang{因而令 $B_{Y_j(v;x_a)}=\PairY_j(v;x_a)$ 并线性延拓，即满足定理~\ref{thm:descent} 的判据。}
+{Consequently $B_{Y_j(v;x_a)}=\PairY_j(v;x_a)$, extended linearly, satisfies the criterion of Theorem~\ref{thm:descent}.}
+\end{lemma}
+\begin{proof}
+\lang{在~\eqref{eq:known} 的 $\PairC_A(x_a)$ 上先后作用两个常数奇荷，再将两种次序相加。由~\eqref{eq:liesign} 和~\eqref{eq:negative}，}
+{Apply two constant odd charges successively to $\PairC_A(x_a)$ in \eqref{eq:known} and add both orders. Equations~\eqref{eq:liesign} and~\eqref{eq:negative} give}
+\begin{equation}\label{eq:twice}
+ \LieAct_{q_i(u)}\PairY_j(Av;x_a)
+ +\LieAct_{q_j(v)}\PairY_i(Au;x_a)
+ =-\omega(u,v)\eps_{ija}\rho(A).
+\end{equation}
+\lang{固定 $a$，置}
+{Fix $a$ and put}
+\begin{equation*}
+ T_{ij}(u,v)=\LieAct_{q_i(u)}\PairY_j(v;x_a)
+                  +\half\eps_{ija}\rho(\mu(u,v)).
+\end{equation*}
+\lang{在辛平面 $W$ 上有 $\mu(u,Av)-\mu(v,Au)=2\omega(u,v)A$。两边均交替，故只需把 $u=u_+,v=u_-$ 和任意无迹二阶矩阵代入~\eqref{eq:osp} 核对。于是~\eqref{eq:twice} 化为}
+{On the symplectic plane $W$ we have $\mu(u,Av)-\mu(v,Au)=2\omega(u,v)A$. Both sides are alternating, so it suffices to substitute $u=u_+,v=u_-$ and any traceless two-by-two matrix in \eqref{eq:osp}. Thus \eqref{eq:twice} becomes}
+\begin{equation*}
+ T_{ij}(u,Av)+T_{ji}(v,Au)=0.
+\end{equation*}
+\lang{对 $u\ne0$ 取与之无关的 $v$，令 $Au=0$、$Av=u$，即得 $T_{ij}(u,u)=0$。由极化与维数二，$T_{ij}(u,v)=\omega(u,v)T_{ij}$。又 $\omega(u,Av)=\omega(v,Au)$ 且可取非零，故 $T_{ij}=-T_{ji}$。存在配对 $Z_{ka}$ 使}
+{Given $u\ne0$, take $v$ independent of it and set $Au=0$, $Av=u$. This gives $T_{ij}(u,u)=0$. By polarization and dimension two, $T_{ij}(u,v)=\omega(u,v)T_{ij}$. Also $\omega(u,Av)=\omega(v,Au)$ can be nonzero, so $T_{ij}=-T_{ji}$. There are forms $Z_{ka}$ with}
+\begin{equation}\label{eq:unknown}
+ \LieAct_{q_i(u)}\PairY_j(v;x_a)
+ =\sum_k\eps_{ijk}
+   \left(\omega(u,v) Z_{ka}-\half\delta_{ka}\rho(\mu(u,v))\right).
+\end{equation}
+
+\lang{最后对~\eqref{eq:skew} 施加 $\LieAct_{q_i(u)}$，左边代入~\eqref{eq:unknown}，右边用~\eqref{eq:embedcheck}。由}
+{Finally apply $\LieAct_{q_i(u)}$ to \eqref{eq:skew}, inserting \eqref{eq:unknown} on the left and \eqref{eq:embedcheck} on the right. Since}
+\begin{equation*}
+ \sum_b\eps_{bjm}\eps_{ibk}=\delta_{jk}\delta_{mi}-\delta_{ji}\delta_{mk},
+\end{equation*}
+\lang{两边的流项同为 $\delta_{ij}\rho(\mu(u,v))$。取 $\omega(u,v)=1$，余下}
+{the current term on either side is $\delta_{ij}\rho(\mu(u,v))$. Taking $\omega(u,v)=1$ leaves}
+\begin{equation*}
+ Z_{ji}-\delta_{ij}\sum_k Z_{kk}
+   =\rho(x_i\pt_j-\delta_{ij}\mathsf e).
+\end{equation*}
+\lang{取迹给出 $\sum_k Z_{kk}=\rho(\mathsf e)$，代回即得 $Z_{ka}=\rho(x_a\pt_k)$。这证明了~\eqref{eq:mixed}。右边正是~\eqref{eq:odd} 对常数与一次系数给出的已知算符配对。左边的荷和配对均为奇，故~\eqref{eq:wardaction} 的第二项取正号，正合~\eqref{eq:pair}。}
+{Tracing gives $\sum_k Z_{kk}=\rho(\mathsf e)$ and substitution yields $Z_{ka}=\rho(x_a\pt_k)$. This proves \eqref{eq:mixed}. Its right side is exactly the known operator pairing in \eqref{eq:odd} for constant and linear coefficients. On the left the charge and the form are both odd, so the second term in \eqref{eq:wardaction} has a plus sign, as required in \eqref{eq:pair}.}
+\end{proof}
+
+\lang{整个推导只对一个配对施加已知的荷，没有把两个未知配对相乘。特别是，式~\eqref{eq:mixed} 并未假定 $\PairY_j(v;x_a)(\,\cdot\,,b)$ 可由 $M$ 中某个向量表示。}
+{The argument acts on a single pairing by known charges throughout. It never multiplies two unknown forms. In particular \eqref{eq:mixed} does not assume that $\PairY_j(v;x_a)(\,\cdot\,,b)$ is represented by a vector in $M$.}
