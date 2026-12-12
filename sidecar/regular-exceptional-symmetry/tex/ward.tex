@@ -1,0 +1,98 @@
+\section{\lang{从标量到物理 Ward 荷}{From the scalar to the physical Ward charge}}\label{sec:ward}
+
+\lang{在 $\spalg(U)$ 中取 $E_+v_-=v_+$、$E_-v_+=v_-$，其余基向量的像为零。则 $[E_+,E_-]=R$。在 $\spalg(U)\oplus\spalg(W)$ 下按维数分支，有}
+{Take $E_+v_-=v_+$ and $E_-v_+=v_-$ in $\spalg(U)$ with the other basis images zero, so $[E_+,E_-]=R$. Branching under $\spalg(U)\oplus\spalg(W)$ and writing dimensions gives}
+\begin{align}
+ \mathbf{5}&=(2,2)\oplus(1,1),\qquad
+ \mathbf{10}=(3,1)\oplus(1,3)\oplus(2,2),\notag\\
+ \mathbf{14}&=(3,3)\oplus(2,2)\oplus(1,1),\notag\\
+ \mathbf{16}&=(3,2)\oplus(2,3)\oplus(2,1)\oplus(1,2).
+ \label{eq:branch}
+\end{align}
+\lang{这些分解依次来自 $\mathbf{4}=U\oplus W$ 的无迹外平方、对称平方、$\mathbf{5}$ 的无迹对称平方和 $\mathbf{4}\otimes\mathbf{5}$ 去掉 $\mathbf{4}$。在标量 $\mathbf{14}$ 中取第一因子最高权 $R=2$ 的三重态，按第二因子的伴随表示记作 $J_A$，$A\in\slie(W)$。它有 $(H,S,R)=(4,0,2)$，故调和。所有 $Q_a^+$ 都杀掉它，因为能量 $9/2$ 的 $\mathbf{16}$ 没有 $R=3$。}
+{These decompositions follow in order from the traceless exterior square of $\mathbf{4}=U\oplus W$, its symmetric square, the traceless symmetric square of $\mathbf{5}$ and the removal of $\mathbf{4}$ from $\mathbf{4}\otimes\mathbf{5}$. Take the triplet of highest first-factor weight $R=2$ in the scalar $\mathbf{14}$, labelling it by the second adjoint as $J_A$, $A\in\slie(W)$. Its weights are $(H,S,R)=(4,0,2)$, so it is harmonic. Every $Q_a^+$ kills it because the $\mathbf{16}$ at energy $9/2$ has no $R=3$.}
+
+\begin{lemma}[\lang{零模的定标}{Zero-mode normalization}]\label{lem:ward}
+\lang{存在与 $A$ 和旁观态无关的非零常数 $c$，使式~\eqref{eq:mode} 满足}
+{A nonzero constant $c$ independent of $A$ and of the spectator state makes \eqref{eq:mode} satisfy}
+\begin{equation}\label{eq:zero}
+ \M_1(J_A)=\rhoPhys(A)\quad\text{\lang{在整个 $\Hco$ 上}{on all of $\Hco$}} .
+\end{equation}
+\end{lemma}
+\begin{proof}
+\lang{\lead{向量分量。}置 $h_A=E_-J_A$ 及 $U_{ab}=Q_a^-Q_b^-J_A$。因 $\{Q_a^-,Q_b^-\}=0$，两个旋量指标反对称，给出向量。它是 $R=0$ 的第二因子三重态。由~\eqref{eq:levels} 和~\eqref{eq:branch}，可能的项恰为}
+{\lead{Vector component.} Put $h_A=E_-J_A$ and $U_{ab}=Q_a^-Q_b^-J_A$. Since $\{Q_a^-,Q_b^-\}=0$, the spinor indices are antisymmetric and give a vector. It is a second-factor triplet of weight $R=0$. Equations~\eqref{eq:levels} and~\eqref{eq:branch} leave exactly the terms}
+\begin{equation}\label{eq:decompose}
+ U_{ab}=a_0(j_A)_{ab}+b_0 P_{ab}h_A .
+\end{equation}
+\lang{这里 $a_0,b_0$ 是对整组三重态统一的标量。流属于 $(1,3)$，故 $E_+$ 杀去它。由 $[E_+,Q_a^-]=Q_a^+$ 得 $E_+U_{ab}=P_{ab}J_A$，而 $E_+ h_A=2J_A$，故 $b_0=1/2$。}
+{The scalars $a_0,b_0$ are common to the triplet. The current belongs to $(1,3)$, hence is killed by $E_+$. As $[E_+,Q_a^-]=Q_a^+$, we have $E_+U_{ab}=P_{ab}J_A$, while $E_+ h_A=2J_A$. Thus $b_0=1/2$.}
+
+\lang{\lead{流系数非零。}由循环生成性，能量五的向量流必须出现在两次超荷作用中，单靠平移只能产生 $\mathbf{14}$。模去平移后，向量部分的两个超荷在 $R$ 指标上对称，给出 $\Sym^2\mathbf{4}=\mathbf{10}$。因此流投影是非零的 $\Spin(5)$ 等变映射 $\mathbf{10}\otimes\mathbf{14}\to\mathbf{10}$。用五维正交空间上的反对称矩阵 $X$ 和无迹对称矩阵 $T$ 表示输入，唯一的映射在相差常数的意义下为}
+{\lead{The current coefficient is nonzero.} By cyclic generation the energy-five vector current must occur among two-supercharge descendants, since translations alone give only the $\mathbf{14}$. Modulo translations, the two charges in the vector component are symmetric in the $R$ indices and give $\Sym^2\mathbf{4}=\mathbf{10}$. Projection to the current is therefore a nonzero $\Spin(5)$ intertwiner $\mathbf{10}\otimes\mathbf{14}\to\mathbf{10}$. Represent the inputs by a skew matrix $X$ and a traceless symmetric matrix $T$ on the orthogonal five-space. Up to scale the unique map is}
+\begin{equation*}
+ (X,T)\longmapsto XT+TX .
+\end{equation*}
+\lang{确实，先把实对称矩阵 $T$ 正交对角化。由于 $-\mathrm{id}$ 在这些偶阶张量上作用平凡，$\mathrm{SO}(5)$ 等变就蕴含 $\mathrm{O}(5)$ 等变。对角符号变换迫使第 $ij$ 输出只含 $X_{ij}$，置换对称性与无迹性再迫使其系数正比于 $T_{ii}+T_{jj}$。由复线性即得任意 $T$ 的情形。}
+{Indeed, diagonalize a real symmetric $T$ by an orthogonal change of basis. The central $-\mathrm{id}$ acts trivially on these even tensors, so $\mathrm{SO}(5)$ equivariance gives $\mathrm{O}(5)$ equivariance. Diagonal sign changes force output entry $ij$ to involve only $X_{ij}$. Permutation symmetry and tracelessness force its coefficient to be proportional to $T_{ii}+T_{jj}$. Complex linearity extends this conclusion to all $T$.}
+\lang{在 $(U\otimes W)\oplus\CC$ 中，第一项的正交形式可取为两辛形式的张量积。两个负号超荷的对称积对应 $X=E_-\otimes\mathrm{id}$，最高权标量对应 $T=E_+\otimes A$，均在末项补零，并允许非零的基底定标。这里 $E_+$ 与 $A$ 各自反自伴，故 $T$ 对称，且 $XT+TX=\mathrm{id}\otimes A$。因此所取分量没有被投影杀掉，$a_0\ne0$。}
+{In $(U\otimes W)\oplus\CC$ the orthogonal form on the first summand can be taken as the product of the two symplectic forms. The symmetric pair of minus charges gives $X=E_-\otimes\mathrm{id}$ and the top scalar gives $T=E_+\otimes A$, up to nonzero basis scales and extended by zero on the last summand. Both $E_+$ and $A$ are skew for their symplectic forms, so $T$ is symmetric. Thus $XT+TX=\mathrm{id}\otimes A$. The component in question thus survives projection and $a_0\ne0$.}
+
+\lang{\lead{补足通量。}这里不能直接把双下降当成完整的守恒流。由 $Qh_A=-Q_0^-J_A$ 得}
+{\lead{Completing the flux.} The descent initially sees only one half of the conserved current. Since $Qh_A=-Q_0^-J_A$,}
+\begin{align}
+ Q(G_i h_A)&=\bP_i h_A-U_{0i},\notag\\
+ a_0(j_A)_{0i}&=\half\bP_i h_A-Q(G_i h_A).
+ \label{eq:other}
+\end{align}
+\lang{对向量 $B$，令 $B_{ij}=\sum_k\eps_{ijk}B_k$、$B_{0i}=B_{\bar i}$，并定义半通量}
+{For a vector $B$ write $B_{ij}=\sum_k\eps_{ijk}B_k$ and $B_{0i}=B_{\bar i}$. Define its two half-fluxes by}
+\begin{equation}\label{eq:flux}
+ \Phi_+(B)=\int_{|z|=a}\sum_i z_i B_i(z)\,\frac{\de\Sigma}{a},
+ \qquad
+ \Phi_-(B)=\int_{|z|=a}\sum_i\bz_i B_{\bar i}(z)\,\frac{\de\Sigma}{a}.
+\end{equation}
+\lang{这里 $\de\Sigma$ 是球面面积元。两式之和是径向通量，统一的度量常数吸收到流的定标中。式~\eqref{eq:descent} 取的是 $\Phi_+(U)$ 的固定非零倍。事实上对循环排列 $(i,j,k)$，$\Om_z\wedge\theta_i\wedge\theta_j$ 与 $\iota_{\pt_{\bz_k}}\vol_{\RR^6}$ 成正比，其在球面上的限制正比于 $z_k\de\Sigma/a$。}
+{Here $\de\Sigma$ is surface area. Their sum is the radial flux, with any common metric factor included in current normalization. Equation~\eqref{eq:descent} takes a fixed nonzero multiple of $\Phi_+(U)$. Indeed, for cyclic $(i,j,k)$, $\Om_z\wedge\theta_i\wedge\theta_j$ is proportional to $\iota_{\pt_{\bz_k}}\vol_{\RR^6}$, restricting to a multiple of $z_k\de\Sigma/a$ on the sphere.}
+
+\lang{梯度满足 $\Phi_+(Ph_A)=\Phi_-(Ph_A)$，因为差为同时相位旋转的切向导数积分，其流保持球面面积。在任意调和内外态之间，式~\eqref{eq:other} 的 $Q$ 边界为零。由此}
+{For the gradient, $\Phi_+(Ph_A)=\Phi_-(Ph_A)$, since their difference integrates a tangential derivative along simultaneous phase rotation, which preserves surface area. Between arbitrary harmonic states the $Q$ boundary in \eqref{eq:other} pairs to zero. Therefore}
+\begin{equation*}
+ \Phi_+(U)=a_0\Phi_+(j_A)+\half\Phi_+(Ph_A)
+          =a_0\bigl(\Phi_+(j_A)+\Phi_-(j_A)\bigr)
+\end{equation*}
+\lang{在这些矩阵元中成立。输入三的普通 Ward 恒等式遂给出~\eqref{eq:zero}，只需把上述共同的非零系数吸收到 $c$ 中。}
+{in these matrix elements. The ordinary Ward identity of Input III gives \eqref{eq:zero} on absorbing the common nonzero factor into $c$.}
+\end{proof}
+
+\subsection{\lang{短化与特殊超荷}{Shortening and special supercharges}}
+\lang{从现在起令 $\cC_A(f)=\M_f(J_A)$。由引理~\ref{lem:covariance} 和~\ref{lem:ward} 已有~\eqref{eq:translation}。考虑 $q_i(u)J_A$。由~\eqref{eq:branch}，在 $H=9/2$、$R=2$ 只有 $(3,2)$ 中的双重态。由于 $2\otimes3=2\oplus4$，且投影 $u\otimes A\mapsto Au$ 非零，存在唯一的线性场 $\Psi_i$ 使}
+{From now on set $\cC_A(f)=\M_f(J_A)$. Lemmas~\ref{lem:covariance} and~\ref{lem:ward} give \eqref{eq:translation}. Consider $q_i(u)J_A$. By \eqref{eq:branch} the only states at $H=9/2$, $R=2$ in this multiplet are doublets from $(3,2)$. Since $2\otimes3=2\oplus4$ and the projection $u\otimes A\mapsto Au$ is nonzero, there is a unique linear field $\Psi_i$ with}
+\begin{equation}\label{eq:psi}
+ q_i(u)J_A=-\Psi_i(Au),\qquad \cY_i(u;f)=\M_f(\Psi_i(u)).
+\end{equation}
+\lang{它是调和场，因为 $q_i$ 保持调和态。由~\eqref{eq:modecov} 得~\eqref{eq:short}，而 $\cY_i(u;1)=q_i(u)$ 固定了相对尺度。}
+{It is harmonic since $q_i$ preserves harmonic states. Equation~\eqref{eq:modecov} gives \eqref{eq:short}, and $\cY_i(u;1)=q_i(u)$ fixes the relative scale.}
+
+\begin{lemma}[\lang{反对称线性模}{Skew-linear modes}]\label{lem:special}
+\lang{带帽奇模在指定的线性子空间上等于物理特殊超荷。更精确地，}
+{The hatted odd modes on the specified linear subspace are the physical special supercharges. More precisely,}
+\begin{align}
+ [s_j(v),\cC_A(f)]&=-\sum_{i,k}\eps_{ijk}\cY_i(Av;x_k f),\notag\\
+ s_j(v)&=\sum_{i,k}\eps_{ijk}\cY_i(v;x_k).
+ \label{eq:tagS}
+\end{align}
+\end{lemma}
+\begin{proof}
+\lang{记 $s=s_j(v)$，$B_r=\{s,G_r\}=\delta_{jr}\mu(v,v_-)$。由~\eqref{eq:osp}，$\{s,Q\}=0$，$[s,\bP_r]=-[Q,B_r]$，且 $[s,P_k]=-\sum_i\eps_{ijk}q_i(v)$。所有 $B_r$、$[s,\bP_r]$ 和 $[s,P_k]$ 都与 $G_i$ 超对易。按式~\eqref{eq:descent} 的形式符号作共轭，得}
+{Write $s=s_j(v)$ and $B_r=\{s,G_r\}=\delta_{jr}\mu(v,v_-)$. Equation~\eqref{eq:osp} gives $\{s,Q\}=0$, $[s,\bP_r]=-[Q,B_r]$ and $[s,P_k]=-\sum_i\eps_{ijk}q_i(v)$. All $B_r$, $[s,\bP_r]$ and $[s,P_k]$ supercommute with the $G_i$. Conjugating with the form convention of \eqref{eq:descent} gives}
+\begin{align}
+ \Udes_z^{-1}s\Udes_z
+ &=s+\sum_k z_k[s,P_k]+\sum_r\bigl(\bz_r[s,\bP_r]-\theta_r B_r\bigr)\notag\\
+ &=s+\sum_k z_k[s,P_k]
+     -\left[\mathcal Q+\dbar,\sum_r\bz_r B_r\right].
+ \label{eq:Sconj}
+\end{align}
+\lang{这是平移场的有限伴随公式，不要求在态空间上对平移取逆。最后一项作用于 $J_A$ 再乘上 $\Udes_z$，由~\eqref{eq:flat} 和 $QJ_A=0$，成为总微分。在球面上与调和态配对后积分为零。又因 $J_A$ 为超共形初级场，$sJ_A=0$。余下的 $z_k[s,P_k]J_A$ 结合~\eqref{eq:psi} 和 $z_k=-x_k$ 给出第一式。取 $f=1$，左边是 $[s_j(v),A]=-s_j(Av)$，即得第二式。}
+{This is the finite adjoint translation formula for fields. It requires no inverse translation on the space of states. Apply the last term to $J_A$ and multiply by $\Udes_z$. By \eqref{eq:flat} and $QJ_A=0$ the result is a total differential, which integrates to zero in harmonic pairings. Also $sJ_A=0$ since $J_A$ is a superconformal primary. The remaining $z_k[s,P_k]J_A$ gives the first identity using \eqref{eq:psi} and $z_k=-x_k$. At $f=1$ the left side is $[s_j(v),A]=-s_j(Av)$, proving the second identity.}
+\end{proof}

@@ -1,0 +1,81 @@
+\section{\lang{Taylor 延拓与中心项}{Taylor extension and central terms}}\label{sec:taylor}
+
+\begin{lemma}[\lang{逐向量延拓}{Extension on each vector}]\label{lem:tail}
+\lang{设 $M=\bigoplus_{d\geq0}M_d$，$D$ 在 $M_d$ 上作用为 $d$。若 $\Epol$ 的表示将 $\mathsf e$ 送到 $-D$，则它在同一 $M$ 上唯一延拓为 $E$ 的代数表示，且满足~\eqref{eq:cut}。}
+{Suppose $M=\bigoplus_{d\geq0}M_d$ with $D$ acting by $d$ on $M_d$. A representation of $\Epol$ sending $\mathsf e$ to $-D$ extends uniquely to an algebraic representation of $E$ on the same $M$ and satisfies \eqref{eq:cut}.}
+\end{lemma}
+\begin{proof}
+\lang{由~\eqref{eq:bracket-even} 和~\eqref{eq:density}，若系数 $f$ 为 $r$ 次齐次多项式，则}
+{By \eqref{eq:bracket-even} and \eqref{eq:density}, a homogeneous coefficient $f$ of degree $r$ gives}
+\begin{equation}\label{eq:weights}
+ \begin{array}{c|ccc}
+ &V_i(f)&C_A(f)&Y_i(u;f)\\ \hline
+ \ad\mathsf e & r-1&r&r-\half .
+ \end{array}
+\end{equation}
+\lang{特别地，奇一形式的权含有 $1-3/2$。权为 $\lambda$ 的元把 $M_d$ 送入 $M_{d-\lambda}$。形式元 $X$ 可按权写成 $\sum_{\lambda\geq-1}X_\lambda$，每一项均为多项式。对 $v\in M_d$，定义}
+{In particular, the odd one-form contributes $1-3/2$ in addition to the coefficient weight. An element of weight $\lambda$ sends $M_d$ to $M_{d-\lambda}$. A formal element $X$ has a weight expansion $\sum_{\lambda\geq-1}X_\lambda$ with polynomial components. For $v\in M_d$ define}
+\begin{equation}\label{eq:extend}
+ \rho(X)v=\sum_{\lambda\leq d}\rho_{\pol}(X_\lambda)v .
+\end{equation}
+\lang{这是有限和。计算两个输入的括号和两种次序的复合时，可以把两个输入都截到权 $d+1$。更高项即使与最低权 $-1$ 配对也使输出次数为负。各权的括号只含有限项，故可直接用多项式表示恒等式。$F^mE$ 中的权至少为 $m-1$，这就给出~\eqref{eq:cut}。}
+{This is a finite sum. In the bracket of two inputs and both ordered compositions, both inputs may be truncated at weight $d+1$. A higher term paired even with the lowest weight $-1$ would yield negative output degree. Each bracket weight involves finitely many terms, so the polynomial representation identity applies. The weights in $F^mE$ are at least $m-1$, proving \eqref{eq:cut}.}
+
+\lang{为证唯一性，不预设另一延拓连续。对 $m-1>d$ 和任意目标次数 $b\geq0$，线性映射 $T_b(X)=\operatorname{pr}_{M_b}\rho(X)v$ 在 $F^mE$ 上满足}
+{For uniqueness, do not assume continuity of another extension. For $m-1>d$ and any target degree $b\geq0$, the linear map $T_b(X)=\operatorname{pr}_{M_b}\rho(X)v$ on $F^mE$ satisfies}
+\begin{equation*}
+ T_b\bigl((\ad\mathsf e-(d-b))X\bigr)=0 .
+\end{equation*}
+\lang{括号中的线性算子在整个形式尾部可逆，逐权除以 $\lambda-d+b$ 即可。故各 $T_b$ 为零，任一延拓都杀掉同一尾部，从而与~\eqref{eq:extend} 相等。这避免了对未经证明连续的映射交换无限求和。}
+{The operator inside parentheses is invertible on the entire formal tail by division by $\lambda-d+b$ in each weight. Thus all $T_b$ vanish. Every extension kills this same tail and agrees with \eqref{eq:extend}. This avoids interchanging an infinite sum with a map whose continuity has yet to be proved.}
+\end{proof}
+
+\begin{proof}[\lang{定理~\ref{thm:main} 的证明}{Proof of Theorem~\ref{thm:main}}]
+\lang{引理~\ref{lem:ward} 和~\ref{lem:covariance} 给出~\eqref{eq:translation}，式~\eqref{eq:psi} 给出~\eqref{eq:short}，引理~\ref{lem:current} 给出流关系。将定理~\ref{thm:reconstruct} 用于物理 $\Hco_{\g}$，得到保持物理宇称的多项式表示。引理~\ref{lem:special} 给出全部指定的奇生成元。由式~\eqref{eq:negative} 和~\eqref{eq:embedcheck}，其括号给出指定的偶部，包括 $\rho_{\pol}(\mathsf e)=-D$。}
+{We have \eqref{eq:translation} by Lemmas~\ref{lem:ward} and~\ref{lem:covariance}, and \eqref{eq:short} by \eqref{eq:psi}. Lemma~\ref{lem:current} proves the current relation. Apply Theorem~\ref{thm:reconstruct} on the physical $\Hco_{\g}$ to obtain a polynomial representation respecting physical parity. Lemma~\ref{lem:special} identifies all the prescribed odd generators. By \eqref{eq:negative} and \eqref{eq:embedcheck} their brackets give the prescribed even part, including $\rho_{\pol}(\mathsf e)=-D$.}
+
+\lang{引理~\ref{lem:positive} 和~\ref{lem:tail} 现在给出逐向量的表示。离散态空间上取逐点收敛的算符拓扑，式~\eqref{eq:cut} 正是所需的光滑性。真空满足 $D=0$，故正 Euler 权的模杀掉真空。权非正的模只有常向量场、常奇一形式、线性向量场和常 $\slie(W)$，全在残余代数中，也都杀掉真空。式~\eqref{eq:extend} 给出任意形式元的结论。}
+{Lemmas~\ref{lem:positive} and~\ref{lem:tail} now give the action on each vector. With pointwise convergence of operators on the discrete state space, \eqref{eq:cut} is precisely smoothness. The vacuum has $D=0$, so every mode of positive Euler weight kills it. The only modes of nonpositive weight are constant vector fields, constant odd forms, linear vector fields and constant $\slie(W)$. They all lie in the residual algebra and kill the vacuum as well. Equation~\eqref{eq:extend} gives the assertion for every formal element.}
+\end{proof}
+
+\subsection{\lang{何种中心项消失}{Which central terms vanish}}
+
+\lang{Saberi 和 Williams 的九月稿~\cite[p.~47, after (5.43)]{swold} 在讨论穿孔模时，把正则代数与非负缩放模相联系并断言中心余循环在其上消失。十一月稿仍有自由量子流映射~\cite[p.~37, (5.16)]{sw}。该稿第~5.4 节只叙述穿孔模、多项式截面和原点完备化的关系。式~\eqref{eq:weights} 表明，若用通常的 Euler 权，常向量场与常奇一形式分别有权 $-1$ 和 $-1/2$。正则性指系数的 Taylor 次数非负。单凭非负 Euler 权上的断言不能涵盖这些常数模。}
+{In their September manuscript~\cite[p.~47, after (5.43)]{swold}, Saberi and Williams associate the regular algebra with nonnegative scaling modes and state vanishing of the central cocycle there. The November manuscript retains the free quantum current map~\cite[p.~37, (5.16)]{sw}. Its Section~5.4 discusses the relation of punctured modes, polynomial sections and completion at the origin. With the ordinary Euler grading, \eqref{eq:weights} gives constant vector fields and constant odd forms weights $-1$ and $-1/2$. Regularity means nonnegative Taylor degree of the coefficients. A claim restricted to nonnegative Euler weights alone would miss these modes.}
+
+\lang{对于本表示，式~\eqref{eq:jacobi}、\eqref{eq:basic} 及偏差的逐次消去已经证明算符严格闭合。即使某个场值括号含有单位场，其贡献也因 $G_i\one=0$ 而满足 $\M_f(\one)=0$。再者，若一组湮灭非零真空的算符只相差标量给出表示，把偏差作用于真空就知道标量为零。这两种论证都直接约束给定算符。另有一个与具体实现无关的分裂结论。}
+{For the present representation, \eqref{eq:jacobi}, \eqref{eq:basic} and the successive elimination of bracket defects already give strict operator closure. Even an identity field in a field-valued bracket would contribute $\M_f(\one)=0$ since $G_i\one=0$. Also, for any projective operators killing a nonzero vacuum, applying the scalar defect to that vacuum forces it to vanish. These arguments concern the given operators. A separate splitting result holds independently of the realization.}
+
+\begin{lemma}[\lang{正则标量二余循环}{Regular scalar two-cocycles}]\label{lem:central}
+\lang{多项式正则代数上的每个标量李超代数二余循环，及形式正则代数上的每个连续标量二余循环，均唯一地写成}
+{Every scalar Lie superalgebra two-cocycle on the polynomial regular algebra, and every continuous scalar two-cocycle on the formal regular algebra, has a unique expression}
+\begin{equation}\label{eq:split}
+ c_2(X,Y)=b([X,Y]),
+\end{equation}
+\lang{其中后一种情形的 $b$ 连续。}
+{with $b$ continuous in the formal case.}
+\end{lemma}
+\begin{proof}
+\lang{记 $p_i=V_i(1)$，记 $I_i$ 为对各系数按 $x_i$ 逐项积分并取零积分常数。式~\eqref{eq:bracket-even}--\eqref{eq:density} 给出 $\ad p_i=\pt_i$ 和 $[p_i,I_i X]=X$。对偶元 $p$，余循环恒等式为}
+{Put $p_i=V_i(1)$. Let $I_i$ integrate coefficients termwise in $x_i$ with zero integration constant. Equations~\eqref{eq:bracket-even}--\eqref{eq:density} give $\ad p_i=\pt_i$ and $[p_i,I_i X]=X$. For an even element $p$ the cocycle identity reads}
+\begin{equation*}
+ c_2(p,[X,Y])=c_2([p,X],Y)+c_2(X,[p,Y]).
+\end{equation*}
+\lang{若 $\pt_1 Z=0$，则 $Z=[p_2,I_2 Z]$，因 $p_1$ 与两项均对易，$c_2(p_1,Z)=0$。令 $b(X)=c_2(p_1,I_1X)$。由于 $X-I_1\pt_1X$ 与 $x_1$ 无关，$c'_2=c_2-b\circ[-,-]$ 满足 $c'_2(p_1,X)=0$。于是}
+{If $\pt_1 Z=0$, write $Z=[p_2,I_2 Z]$. Since $p_1$ commutes with both factors, $c_2(p_1,Z)=0$. Put $b(X)=c_2(p_1,I_1X)$. As $X-I_1\pt_1X$ is independent of $x_1$, the cocycle $c'_2=c_2-b\circ[-,-]$ satisfies $c'_2(p_1,X)=0$. Hence}
+\begin{equation*}
+ c'_2(X,Y)=-c'_2(\pt_1X,I_1Y).
+\end{equation*}
+\lang{多项式 $X$ 经有限次迭代后为零。在形式情形下，$I_1$ 连续，故由多项式的稠密性得到同一结论。又 $[p_1,I_1X]=X$ 保证 $b$ 唯一。}
+{Iteration terminates for polynomial $X$. In the formal case $I_1$ is continuous, and density of the polynomials proves the same conclusion. Finally $[p_1,I_1X]=X$ makes $b$ unique.}
+\end{proof}
+
+\lang{分裂说明可以通过改换截面消去普通中心项。它不声称任意给定的余循环代表逐值为零。穿孔空间上还存在更高运算。例如~\cite[(5.18)--(5.20)]{sw} 中的 $\slie_2$ 局部异常为四次，给出更高 Kac--Moody 扩张。相应穿孔流余循环的表达式见~\cite[(1.5.5), Thm.~3.2.1]{fhk}，即}
+{Splitting allows removal of an ordinary central term by changing a section. It does not say that an arbitrary cocycle representative vanishes pointwise. Punctured space also supports higher operations. For instance the local $\slie_2$ anomaly in~\cite[(5.18)--(5.20)]{sw} is quartic and yields a higher Kac--Moody extension. The corresponding punctured current cocycle has the polarized form of~\cite[(1.5.5), Thm.~3.2.1]{fhk}.}
+\begin{equation}\label{eq:quartic}
+ \gamma_P(A_0 f_0,\ldots,A_3f_3)
+ =P(A_0,\ldots,A_3)
+ \operatorname{Res}\bigl(f_0\pt f_1\wedge\pt f_2\wedge\pt f_3\bigr).
+\end{equation}
+\lang{其中 $P$ 是不变四次多项式的极化，$\operatorname{Res}$ 只取双次数 $(3,2)$。正则多项式 $f_i$ 的反全纯次数全为零，所以被积式只有 $(3,0)$ 分量，限制逐值为零，且零限制延拓到 Taylor 完备化。这个显式计算只针对所给的流部分。更一般地，对保留整数上同调次数且中心在零次的模型，次数 $2-n$ 的 $n$ 元运算在 $n>2$ 时不能把全为零次的正则输入送到该中心。这个次数论证不适用于仅有宇称的任意模型或带正上同调次数的穿孔输入。本文没有消去局部异常，也没有固定曲线局域化后的中心荷。}
+{Here $P$ is the polarization of an invariant quartic and $\operatorname{Res}$ selects bidegree $(3,2)$ only. Regular polynomials $f_i$ have antiholomorphic degree zero, so the expression has bidegree $(3,0)$. The restriction vanishes pointwise and its zero value extends to Taylor completion. This explicit calculation concerns only the stated current component. More generally, in a model with integer cohomological grading and center in degree zero, an $n$-ary operation of degree $2-n$ for $n>2$ cannot take degree-zero regular inputs to that center. This degree argument does not apply to arbitrary parity-only models or to punctured inputs in positive cohomological degrees. We have neither cancelled a local anomaly nor fixed a central charge after localization to a curve.}

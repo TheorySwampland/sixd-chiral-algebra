@@ -1,0 +1,83 @@
+\section{\lang{正则代数及其有限维子代数}{The regular algebra and its finite subalgebra}}\label{sec:algebra}
+
+\lang{以下固定与~\cite[\S1]{kr} 和~\cite[\S2]{sw} 等价的平直坐标约定。为与物理插入点 $z$ 区分，用 $x$ 表示测试函数的自变量，$\pt_i=\pt/\pt x_i$。取 $\mathcal B=\CC[x_1,x_2,x_3]$ 或 $\CC[[x_1,x_2,x_3]]$。分别得到 $\Epol$ 或 $E$。令 $K$ 为 $\Om_x=\de x_1\wedge\de x_2\wedge\de x_3$ 张成的典范线，并固定其平方根。}
+{We fix a flat coordinate convention equivalent to~\cite[\S1]{kr} and~\cite[\S2]{sw}. Write $x$ for the argument of a test function, reserving $z$ for a physical insertion, and put $\pt_i=\pt/\pt x_i$. Take $\mathcal B=\CC[x_1,x_2,x_3]$ or $\CC[[x_1,x_2,x_3]]$ to obtain $\Epol$ or $E$, respectively. Let $K$ be the canonical line spanned by $\Om_x=\de x_1\wedge\de x_2\wedge\de x_3$, with a chosen square root.}
+
+\begin{definition}[\lang{模的坐标}{Mode coordinates}]\label{def:bracket}
+\lang{偶部为向量场和 $\slie(W)$ 值函数的半直和，奇部为带 $W$ 系数、扭以 $K^{-1/2}$ 的一形式。基本记号为}
+{The even part is the semidirect sum of vector fields with $\slie(W)$-valued functions. The odd part consists of $W$-valued one-forms twisted by $K^{-1/2}$. We use}
+\begin{equation}\label{eq:generator}
+ V_i(f)=f\pt_i,\qquad C_A(f)=fA,\qquad
+ Y_i(u;f)=f\de x_i\otimes\Om_x^{-1/2}\otimes u ,
+\end{equation}
+\lang{其中 $A\in\slie(W)$，$u\in W$，$f\in\mathcal B$。除写出的求和外不对重复指标求和。以超交换性补全下列括号，奇奇括号用花括号表示。}
+{where $A\in\slie(W)$, $u\in W$ and $f\in\mathcal B$. Repeated indices are summed only when indicated. Complete the following brackets by super skew-symmetry, using braces for odd pairs.}
+\begin{align}
+ [V_i(f),V_j(g)]&=V_j(f\pt_i g)-V_i(g\pt_j f),\notag\\
+ [V_i(f),C_A(g)]&=C_A(f\pt_i g),\qquad
+ [C_A(f),C_B(g)]=C_{[A,B]}(fg),\notag\\
+ [C_A(f),Y_i(u;g)]&=Y_i(Au;fg),\label{eq:bracket-even}\\
+ [V_k(f),Y_i(u;g)]&=Y_i(u;f\pt_k g-\half g\pt_k f)
+     +\delta_{ik}\sum_rY_r(u;g\pt_r f),\label{eq:density}\\
+ \{Y_i(u;f),Y_j(v;g)\}
+ &=\sum_k\eps_{ijk}\left(\omega(u,v)V_k(fg)
+ -\half C_{\mu(u,v)}(f\pt_k g-g\pt_k f)\right).
+ \label{eq:odd}
+\end{align}
+\end{definition}
+
+\lang{式~\eqref{eq:density} 是一形式的 Lie 导数加上 $-\frac{1}{2}\Div$ 的作用。式~\eqref{eq:odd} 的第二项在第一输入为常数、第二输入为线性函数时已不可省。}
+{Equation~\eqref{eq:density} is the Lie derivative on one-forms with the action of $-\frac{1}{2}\Div$ added. The second term of \eqref{eq:odd} matters even when the first coefficient is constant and the second is linear.}
+
+\begin{lemma}[\lang{五维实现}{Five-variable realization}]\label{lem:five}
+\lang{式~\eqref{eq:bracket-even}--\eqref{eq:odd} 给出标准例外李超代数，且对 $m,n\geq0$ 有}
+{Equations~\eqref{eq:bracket-even}--\eqref{eq:odd} give the standard exceptional Lie superalgebra, with the estimate, for $m,n\geq0$,}
+\begin{equation}\label{eq:filter}
+ [F^mE,F^nE]\subset F^{\max(0,m+n-1)}E .
+\end{equation}
+\end{lemma}
+\begin{proof}
+\lang{为核定相对符号，重述 $\Exc\subset E(5\vert10)$ 的实现~\cite[\S1]{kr}。加上坐标 $t=(t_1,t_2)\in W$，取 $\Xi=-\Om_x\wedge\de t_1\wedge\de t_2$。五维代数的偶部是无散度向量场，奇部是闭二形式。偶部按 Lie 导数作用，奇括号由 $\iota_{X_{\alpha\beta}}\Xi=\alpha\wedge\beta$ 定义。闭性保证 $X_{\alpha\beta}$ 无散度，且与保体积 Lie 导数相容。三个奇元的 Jacobi 恒等式可直接验证。对任意向量 $Z$，将 $\iota_Z$ 作用于恒为零的六形式 $\alpha\wedge\beta\wedge\gamma$，得到 $\sum_{\mathrm{cyc}}\iota_{X_{\alpha\beta}}\gamma=0$。取外微分即得所需循环和。}
+{To fix relative signs, recall the realization $\Exc\subset E(5\vert10)$ of~\cite[\S1]{kr}. Add coordinates $t=(t_1,t_2)\in W$ and take $\Xi=-\Om_x\wedge\de t_1\wedge\de t_2$. The five-variable algebra has divergence-free vector fields and odd closed two-forms. The even part acts by Lie derivatives and $\iota_{X_{\alpha\beta}}\Xi=\alpha\wedge\beta$ defines the odd bracket. Closedness makes $X_{\alpha\beta}$ divergence-free, and volume preservation gives equivariance. For the odd Jacobi identity take any vector $Z$ and apply $\iota_Z$ to the identically zero six-form $\alpha\wedge\beta\wedge\gamma$. This yields $\sum_{\mathrm{cyc}}\iota_{X_{\alpha\beta}}\gamma=0$. Its exterior derivative is the required cyclic sum.}
+
+\lang{对向量场 $X$、矩阵函数 $A(x)$ 和 $\lambda_u(t)=\omega(u,t)$，取}
+{For a vector field $X$, a matrix function $A(x)$ and $\lambda_u(t)=\omega(u,t)$, take}
+\begin{align}
+ X+A(x)&\longmapsto
+ X-\bigl(\half(\Div X)t+A(x)t\bigr)\cdot\pt_t,\notag\\
+ Y_i(u;f)&\longmapsto \de\bigl(f\lambda_u(t)\de x_i\bigr).
+ \label{eq:five}
+\end{align}
+\lang{像恰是纤维 Euler 权为零的无散度向量场与权为一的闭二形式。事实上前者的纤维线性项的迹由散度决定，后者由与 $t\cdot\pt_t$ 的内乘取原像。Lie 导数立刻给出~\eqref{eq:bracket-even} 和~\eqref{eq:density}。两奇元作外积，含两个 $\de t$ 的部分给出向量场 $\sum_k\eps_{ijk}\omega(u,v)fg\pt_k$。只含一个 $\de t$ 的部分给出纤维向量}
+{The image consists precisely of divergence-free fields of fiber Euler weight zero and closed two-forms of weight one. Divergence fixes the trace of the fiber-linear part in the former case. In the latter case contraction with $t\cdot\pt_t$ gives a primitive. Lie derivatives immediately give \eqref{eq:bracket-even} and \eqref{eq:density}. In the wedge of two odd images the part with two $\de t$ factors gives $\sum_k\eps_{ijk}\omega(u,v)fg\pt_k$. The part with one $\de t$ gives the fiber vector}
+\begin{align*}
+ &\sum_k\eps_{ijk}\bigl(f\pt_k g\,\lambda_v(t)u-g\pt_k f\,\lambda_u(t)v\bigr)\\
+ &\qquad=\frac{1}{2}\sum_k\eps_{ijk}
+ \bigl((f\pt_k g-g\pt_k f)\mu(u,v)t-\omega(u,v)\pt_k(fg)t\bigr).
+\end{align*}
+\lang{对照~\eqref{eq:five} 得~\eqref{eq:odd}。最后，每项至多含一次系数微分，微分使消失阶至多降一，乘法使消失阶相加，故有~\eqref{eq:filter}。}
+{Comparison with \eqref{eq:five} gives \eqref{eq:odd}. Every term differentiates coefficients at most once in total. Differentiation lowers vanishing order by at most one and multiplication adds orders, proving \eqref{eq:filter}.}
+\end{proof}
+
+\subsection{\lang{固定嵌入}{The specified embedding}}
+\lang{记 $\mathsf e=\sum_i x_i\pt_i$。沿用式~\eqref{eq:super} 的下标。把 $P_i$ 和 $A\in\slie(W)$ 分别送到 $V_i(1)$ 和 $C_A(1)$，并令}
+{Put $\mathsf e=\sum_i x_i\pt_i$ and keep the indices of \eqref{eq:super}. Send $P_i$ and $A\in\slie(W)$ to $V_i(1)$ and $C_A(1)$ respectively, and put}
+\begin{equation}\label{eq:embed}
+ \iota(q_i(u))=Y_i(u;1),\qquad
+ \iota(s_j(v))=\sum_{a,k}\eps_{ajk}Y_a(v;x_k).
+\end{equation}
+\lang{例如 $\iota(s_1(v))$ 的一形式部分是 $x_2\de x_3-x_3\de x_2$。文献~\cite[\S3.2.1]{rw} 的带 $1/2$ 的基向量对应这里的 $s_1(v)/2$，其余依次类推。用~\eqref{eq:odd} 计算混合奇括号与两个特殊超荷的括号得}
+{For example, the one-form part of $\iota(s_1(v))$ is $x_2\de x_3-x_3\de x_2$. The basis with a factor $1/2$ in~\cite[\S3.2.1]{rw} corresponds here to $s_1(v)/2$ and its cyclic partners. Computing the mixed odd bracket and the special-special bracket from \eqref{eq:odd} gives}
+\begin{align}
+ \{\iota(q_i(u)),\iota(s_j(v))\}
+ &=\omega(u,v)(x_i\pt_j-\delta_{ij}\mathsf e)
+ +\delta_{ij} C_{\mu(u,v)}(1),\notag\\
+ \{\iota(s_i(u)),\iota(s_j(v))\}
+ &=\omega(u,v)\sum_k\eps_{ijk}x_k\mathsf e .
+ \label{eq:embedcheck}
+\end{align}
+\lang{第一式中 $\sum_a\eps_{ajk}\eps_{iab}=\delta_{jb}\delta_{ki}-\delta_{ji}\delta_{kb}$，对 $b=k$ 取迹产生系数 $-2$，恰与~\eqref{eq:odd} 中的 $-1/2$ 相消。第二式的流项由交换 $i,j$ 后相消。对照~\eqref{eq:osp} 可见 $L_{e_i e^j}$ 的像是 $x_i\pt_j-\delta_{ij}\mathsf e$。这些线性场与平移、$x_k\mathsf e$ 张成射影 $\slie_4$。}
+{In the first identity $\sum_a\eps_{ajk}\eps_{iab}=\delta_{jb}\delta_{ki}-\delta_{ji}\delta_{kb}$. Tracing over $b=k$ gives $-2$, cancelling the factor $-1/2$ in \eqref{eq:odd}. The current terms of the second identity cancel under exchange of $i,j$. Comparison with \eqref{eq:osp} sends $L_{e_i e^j}$ to $x_i\pt_j-\delta_{ij}\mathsf e$. These linear fields, translations and $x_k\mathsf e$ span the projective $\slie_4$.}
+
+\lang{为核对偶奇作用，$x_i\pt_j-\delta_{ij}\mathsf e$ 在 $q_k$ 上给出 $\delta_{jk}q_i$，在 $s_k$ 上给出 $-\delta_{ik}s_j$。平移把 $s_j$ 送到~\eqref{eq:embed} 的相应导数，湮灭 $q_i$。由~\eqref{eq:density}，$x_k\mathsf e$ 把 $q_i$ 送到一形式 $x_i\de x_k-x_k\de x_i$，且湮灭反对称线性一形式。这些正是~\eqref{eq:osp} 的自然作用，故 $\iota$ 为指定嵌入。特别地 $\iota(D)=-\mathsf e$。}
+{For the even-odd action, $x_i\pt_j-\delta_{ij}\mathsf e$ gives $\delta_{jk}q_i$ on $q_k$ and $-\delta_{ik}s_j$ on $s_k$. Translations differentiate \eqref{eq:embed} on $s_j$ and kill $q_i$. By \eqref{eq:density}, $x_k\mathsf e$ sends $q_i$ to the form $x_i\de x_k-x_k\de x_i$ and kills the skew-linear forms. These agree with the natural action in \eqref{eq:osp}, so $\iota$ is the specified embedding. In particular $\iota(D)=-\mathsf e$.}

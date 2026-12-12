@@ -1,0 +1,115 @@
+% The two language editions use the same arguments, notation and numbering.
+\ifChinese
+  \long\def\lang#1#2{#1}
+\else
+  \long\def\lang#1#2{#2}
+\fi
+\usepackage[a4paper,top=28mm,bottom=28mm,left=28.5mm,right=28.5mm,headheight=20pt,headsep=7mm,footskip=13mm]{geometry}
+\usepackage{fontspec}
+\defaultfontfeatures{Ligatures=TeX}
+\setmainfont{STIXTwoText-Regular.otf}[ItalicFont=STIXTwoText-Italic.otf,BoldFont=STIXTwoText-Bold.otf,BoldItalicFont=STIXTwoText-BoldItalic.otf]
+\setsansfont{LibertinusSans-Regular.otf}[ItalicFont=LibertinusSans-Italic.otf,BoldFont=LibertinusSans-Bold.otf,Scale=MatchLowercase]
+\setmonofont{Inconsolatazi4-Regular.otf}[BoldFont=Inconsolatazi4-Bold.otf,Scale=MatchLowercase]
+\ifChinese
+  \usepackage{xeCJK}
+  \setCJKmainfont{FandolSong-Regular.otf}[Script=Default,ItalicFont=FandolKai-Regular.otf,BoldFont=FandolSong-Bold.otf,BoldItalicFont=FandolHei-Bold.otf]
+  \setCJKsansfont{FandolHei-Regular.otf}[Script=Default,BoldFont=FandolHei-Bold.otf]
+  \setCJKmonofont{FandolFang-Regular.otf}[Script=Default]
+  \xeCJKsetup{PunctStyle=kaiming,CheckSingle=true}
+\fi
+\usepackage{amsmath}
+\usepackage{unicode-math}
+\setmathfont{STIXTwoMath-Regular.otf}
+\usepackage{booktabs,tabularx,etoolbox,microtype}
+\usepackage{xcolor,titlesec,fancyhdr}
+\definecolor{ink}{HTML}{1B3145}
+\definecolor{ocean}{HTML}{155C72}
+\definecolor{lightink}{HTML}{455E6D}
+\definecolor{mist}{HTML}{B2C8CE}
+\usepackage[unicode,bookmarksnumbered=true,pdfdisplaydoctitle=true,colorlinks=true,linkcolor=ocean,citecolor=ocean,urlcolor=ocean]{hyperref}
+\usepackage{bookmark}
+\hypersetup{pdftitle={\TitleText},pdfauthor={},pdfcreator={XeLaTeX},pdfkeywords={},pdfsubject={\SubjectText}}
+\ifChinese
+  \hypersetup{pdflang=zh-CN}
+  \renewcommand{\refname}{参考文献}
+  \renewcommand{\tablename}{表}
+\else
+  \hypersetup{pdflang=en}
+\fi
+
+% Keep the ordinary amsthm branch usable outside the local TeX installation.
+\IfFileExists{yurie-thm.sty}{\usepackage{yurie-thm}}{%
+  \usepackage{amsthm}
+  \newtheorem{definition}{Definition}[section]
+  \newtheorem{lemma}[definition]{Lemma}
+  \newtheorem{theorem}[definition]{Theorem}
+  \newtheorem{statement}[definition]{Statement}
+  \theoremstyle{remark}
+  \newtheorem*{remark}{Remark}
+  \newtheorem*{fact}{Fact}
+}
+\ifChinese
+  \patchcmd{\definition}{{Definition}}{{定义}}{}{\PackageError{article}{Definition heading}{}}
+  \patchcmd{\lemma}{{Lemma}}{{引理}}{}{\PackageError{article}{Lemma heading}{}}
+  \patchcmd{\theorem}{{Theorem}}{{定理}}{}{\PackageError{article}{Theorem heading}{}}
+  \patchcmd{\statement}{{Statement}}{{命题}}{}{\PackageError{article}{Statement heading}{}}
+  \patchcmd{\remark}{{Remark}}{{注}}{}{\PackageError{article}{Remark heading}{}}
+  \patchcmd{\fact}{{Fact}}{{事实}}{}{\PackageError{article}{Fact heading}{}}
+  \renewcommand{\proofname}{证明}
+\fi
+\ifdefined\derivation\else
+  \newenvironment{derivation}[1][Derivation]{\begin{proof}[#1]}{\end{proof}}
+\fi
+\makeatletter
+\renewcommand{\proof}[1][\proofname]{\par\pushQED{\qed}\normalfont
+  \topsep=4pt plus 1pt\relax\trivlist\item[\hskip\labelsep
+  {\bfseries\color{ink}#1\ifChinese 。\else\@addpunct{.}\fi}]\ignorespaces}
+\makeatother
+\setlength{\parskip}{3.7pt plus 0.5pt minus 0.5pt}
+\setlength{\parindent}{0pt}
+\setlength{\emergencystretch}{1.25em}
+\linespread{\lang{1.22}{1.052}}
+\AtBeginDocument{%
+  \setlength{\abovedisplayskip}{7pt plus 2pt minus 2pt}
+  \setlength{\belowdisplayskip}{7pt plus 2pt minus 2pt}
+  \setlength{\abovedisplayshortskip}{3pt plus 1pt}
+  \setlength{\belowdisplayshortskip}{5pt plus 1pt}
+  \setlength{\jot}{4pt}}
+\widowpenalty=10000
+\clubpenalty=10000
+\displaywidowpenalty=9000
+\raggedbottom
+\allowdisplaybreaks[1]
+\numberwithin{equation}{section}
+\setcounter{secnumdepth}{1}
+\titleformat{\section}{\Large\bfseries\color{ink}}{\textcolor{ocean}{\thesection}}{0.58em}{}
+\titleformat{\subsection}{\large\bfseries\color{ink}}{\thesubsection}{0.55em}{}
+\titlespacing*{\section}{0pt}{13pt plus 3pt minus 1pt}{6pt}
+\titlespacing*{\subsection}{0pt}{8pt plus 2pt minus 1pt}{3pt}
+\renewcommand{\sectionmark}[1]{\markboth{#1}{#1}}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{lightink}\RunningTitle}
+\fancyhead[R]{\small\sffamily\color{ocean}\nouppercase{\leftmark}}
+\fancyfoot[C]{\small\color{ink}\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\headrule}{\color{mist}\hrule width \headwidth height \headrulewidth\vskip-\headrulewidth}
+\fancypagestyle{start}{
+  \fancyhf{}
+  \fancyfoot[C]{\small\color{ink}\thepage}
+  \renewcommand{\headrulewidth}{0pt}}
+\newcommand{\opening}[1]{%
+  \thispagestyle{start}\phantomsection\pdfbookmark[0]{\TitleText}{title}%
+  {\centering\bfseries\color{ink}\fontsize{\lang{20}{22}}{\lang{28}{26}}\selectfont #1\par}
+  \vspace{4pt}
+  {\centering\color{ocean}\rule{24mm}{0.85pt}\par}
+  \vspace{4pt}}
+\newenvironment{abstractblock}{%
+  \begin{list}{}{\setlength{\leftmargin}{1.4em}\setlength{\rightmargin}{1.4em}
+    \setlength{\topsep}{1pt}\setlength{\parsep}{2pt}}\item[]\small
+    \textbf{\color{ocean}\lang{摘要}{Abstract}}\enspace
+}{\end{list}\vspace{1pt}}
+\newcommand{\lead}[1]{\textbf{\color{ink}#1}\enspace}
+\newcommand{\arxiv}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\newcommand{\swpdf}[2]{\href{https://raw.githubusercontent.com/brianrwilliams/brianrwilliams.github.io/#1/papers-for-website/e36.pdf}{#2}}
+\newcommand{\editiontitle}{\lang{六维全纯上同调上的正则例外对称性}{Regular exceptional symmetry on\\six-dimensional holomorphic cohomology}}

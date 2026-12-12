@@ -1,0 +1,80 @@
+\section{\lang{带旁观态的流对易式}{The current commutator with a spectator}}\label{sec:collision}
+
+\lang{还需要证明~\eqref{eq:basic} 在整个 $\Hco$ 上成立。只研究流作用于流的结果无法保证这一点。以下在三个分离点上使用下降，构造一条完全避开碰撞的链。二元运算在上同调上的 Jacobi 恒等式与更高运算的存在相容，可比较复二维的~\cite[App.~C, (C.10)]{bgww}。这里两次下降为偶，直接核对符号。}
+{We still need \eqref{eq:basic} on all of $\Hco$. Knowing how a current acts on another current would by itself leave this open. We use descent at three separated points on a chain avoiding every collision. A binary Jacobi identity on cohomology is compatible with higher operations, as in the complex two-dimensional comparison~\cite[App.~C, (C.10)]{bgww}. Here the two-step descent is even, and we track the signs directly.}
+
+\begin{lemma}[\lang{双球面恒等式}{Two-sphere identity}]\label{lem:jacobi}
+\lang{令 $A,B$ 为偶调和场，$C$ 为任意调和态。则}
+{For even harmonic fields $A,B$ and any harmonic state $C$,}
+\begin{equation}\label{eq:jacobi}
+ [\M_f(A),\M_g(B)]C
+ =\sum_{\gamma\in\ZZ_{\geq0}^3}\frac{1}{\gamma!}
+  \M_{g\pt^\gamma f}\bigl(\M_{x^\gamma}(A)B\bigr)C .
+\end{equation}
+\lang{求和只涉及 $f$ 的有限 Taylor 展开。}
+{The sum uses only the finite Taylor expansion of $f$.}
+\end{lemma}
+\begin{proof}
+\lang{取任意有限能量调和外态 $L$。在 $z\ne0$、$w\ne0$、$z\ne w$ 上考察下式的十次形式部分}
+{Choose an arbitrary finite-energy harmonic bra $L$. On $z\ne0$, $w\ne0$, $z\ne w$ take the degree-ten component of}
+\begin{equation}\label{eq:ten}
+ c^2\Om_z\wedge\Om_w\,f(-z)g(-w)
+ \bra{L}(\Udes_z A)(\Udes_w B)C(0)\ket{0}.
+\end{equation}
+\lang{这里 $\ket{0}$ 为真空。由~\eqref{eq:flat} 和总 Ward 恒等式，这个形式闭。具体地，反全纯微分等于总 $\mathcal Q$ 作用的负值，它在此配对中消失，而全纯微分与两个体积形式楔积后为零。}
+{Here $\ket{0}$ is the vacuum. This form is closed by \eqref{eq:flat} and the total Ward identity. Explicitly, the antiholomorphic differential is minus a total $\mathcal Q$ action and vanishes in the pairing, and the holomorphic differential wedges to zero against the two volume forms.}
+
+\lang{选取 $a,t,b,d>0$，使 $a+t<b$、$b+t<d$。在 $|w|=b$ 上取六维纤维}
+{Choose $a,t,b,d>0$ with $a+t<b$ and $b+t<d$. Over $|w|=b$ take the six-dimensional fiber}
+\begin{equation*}
+ \{z:\ |z|\leq d,\ |z|\geq a,\ |z-w|\geq t\}.
+\end{equation*}
+\lang{按 $z$ 纤维在前、$w$ 球面在后定向。这个十一维链的边界为外面 $|z|=d$ 减去内面 $|z|=a$，再减去碰撞面 $|z-w|=t$，各球面均按各自球的外向边界定向。由 Stokes 定理，外面积分减内面积分等于碰撞面积分。每个面本身是闭循环，可以独立缩小其中的内球，保持与其他插入严格分离。}
+{Orient the $z$ fiber first, followed by the $w$ sphere. The boundary of this eleven-dimensional chain is the outer face $|z|=d$ minus the inner face $|z|=a$ minus the collision face $|z-w|=t$, each individual sphere being oriented outwards from its own ball. By Stokes' theorem the outer integral minus the inner one equals the collision integral. Each face is a closed cycle in its own right. Its smaller sphere can be shrunk independently while retaining strict separation from the other insertions.}
+
+\lang{\lead{同心的两个面。}每个球面的实维数为五，因此各自只保留反全纯次数二。外面令 $w$ 球缩小，内面令 $z$ 球缩小。引理~\ref{lem:limit} 给出}
+{\lead{The two concentric faces.} Each sphere has real dimension five and hence selects antiholomorphic degree two. Shrink the $w$ sphere on the outer face and the $z$ sphere on the inner face. Lemma~\ref{lem:limit} gives}
+\begin{equation*}
+ \bra{L}\M_f(A)\M_g(B)\ket{C},\qquad
+ \bra{L}\M_g(B)\M_f(A)\ket{C},
+\end{equation*}
+\lang{其中 $\ket{C}=C(0)\ket{0}$。在第二式中，交换两个五维球面的定向符号与交换两个五形式的符号相消，两场均为偶。可以把内态的强极限移进外积分，因为固定分隔球后，外态范数在外球上有统一上界，内态范数由~\eqref{eq:limit} 中的收缩算子控制。}
+{where $\ket{C}=C(0)\ket{0}$. In the second expression the orientation sign from exchanging two five-spheres cancels the sign from exchanging the two five-forms, and both fields are even. The strong inner limit passes through the outer integral. Once the separating sphere is fixed, the exterior norms are uniformly bounded on the outer sphere and the inner norms are controlled by the contraction in \eqref{eq:limit}.}
+
+\lang{\lead{碰撞面。}令 $\xi=z-w$。有 $\Om_z\wedge\Om_w=\Om_\xi\wedge\Om_w$，而 $\de\bz=\de\bar\xi+\de\bar w$。由于 $G_i$ 反对易，$K_\xi$ 和 $K_w$ 作为总偶算符对易。由分次 Leibniz 律，}
+{\lead{The collision face.} Put $\xi=z-w$. Then $\Om_z\wedge\Om_w=\Om_\xi\wedge\Om_w$ and $\de\bz=\de\bar\xi+\de\bar w$. Anticommutation of the $G_i$ makes $K_\xi$ and $K_w$ commute as even total operators. By the graded Leibniz rule,}
+\begin{equation}\label{eq:collision}
+ (\Udes_{\xi+w} A)(\Udes_w B)
+ =\Udes_w\bigl((\Udes_\xi A) B(0)\bigr).
+\end{equation}
+\lang{右边表示把间隔为 $\xi$ 的整对场平移到以 $w$ 为中心的位置并整体下降。它没有把两个场在同一点相乘。$\xi$ 球仍取反全纯次数二，越过 $\Om_w$ 没有符号。展开}
+{The right side translates the pair at separation $\xi$ to center $w$ and descends the pair as a whole. Both insertion points remain distinct. The $\xi$ sphere still selects antiholomorphic degree two, with no sign across $\Om_w$. Expand}
+\begin{equation*}
+ f(-w-\xi)=\sum_\gamma \frac{(-\xi)^\gamma}{\gamma!}(\pt^\gamma f)(-w).
+\end{equation*}
+
+\lang{在此不能直接让整体下降穿过调和投影。对内球上的任一齐次插入乘积 $Y$，先使用分离点 Ward 恒等式}
+{The total descent cannot simply be commuted past harmonic projection. For any homogeneous product $Y$ on the inner ball, first use the separated Ward identity}
+\begin{equation}\label{eq:transfer}
+ \bra{L}(G_iY)\ket{C}
+ =\bra{G_i^\dagger L}Y\ket{C}
+ -(-1)^{|Y|}\bra{L}Y\ket{G_i C}.
+\end{equation}
+\lang{连续使用两次，把 $\de\bar w$ 次数二对应的整体下降移到外面。所得外态只有有限多个，均由有限能量态及其后裔组成。以 $w$ 为中心取固定半径小于 $b$ 的分隔球，由输入二及 $w$ 球的紧性，外侧范数一致有界。每个 Taylor 项的内态此时正是~\eqref{eq:limit} 中的 $X_{x^\gamma}(t;A,B)$。取 $t\downarrow0$ 后它成为调和态 $\M_{x^\gamma}(A)B$。把~\eqref{eq:transfer} 反向应用两次，恢复该态对应局域场的整体下降。}
+{Apply this twice to transfer the total descent of $\de\bar w$ degree two to the exterior. Only finitely many external states occur, all from finite-energy states and their descendants. Choose a fixed separating radius smaller than $b$ about $w$. Input II and compactness of the $w$ sphere bound the exterior norms uniformly. The inner state of each Taylor term is now precisely $X_{x^\gamma}(t;A,B)$ in \eqref{eq:limit}. As $t\downarrow0$ it becomes the harmonic state $\M_{x^\gamma}(A)B$. Apply \eqref{eq:transfer} twice in reverse to restore the total descent of the associated local field.}
+
+\lang{于是碰撞面积分等于式~\eqref{eq:jacobi} 右边与 $L$ 的配对。两次球面积分分别贡献一次 $c$，与~\eqref{eq:ten} 一致。调和配对非退化，故等式对任意 $C$ 成立。}
+{The collision integral is thus the right side of \eqref{eq:jacobi} paired with $L$. Each spherical integral contributes one factor $c$, as in \eqref{eq:ten}. Nondegeneracy of the harmonic pairing proves the identity for arbitrary $C$.}
+\end{proof}
+
+\begin{lemma}[\lang{流关系}{Current relation}]\label{lem:current}
+\lang{算符 $\cC_A(f)$ 满足~\eqref{eq:basic}。}
+{The operators $\cC_A(f)$ satisfy \eqref{eq:basic}.}
+\end{lemma}
+\begin{proof}
+\lang{将~\eqref{eq:jacobi} 用于 $J_A,J_B$。两者的 $S$ 权均为零。由~\eqref{eq:output}，内输出 $\M_{x^\gamma}(J_A)J_B$ 若非零，就有 $S=-|\gamma|$，故引理~\ref{lem:positive} 迫使 $\gamma=0$。此时引理~\ref{lem:ward} 给出 $\M_1(J_A)J_B=J_{[A,B]}$。代回即得结论。}
+{Apply \eqref{eq:jacobi} to $J_A,J_B$. Both have $S$ weight zero. By \eqref{eq:output} any nonzero inner output $\M_{x^\gamma}(J_A)J_B$ would have $S=-|\gamma|$, forcing $\gamma=0$ by Lemma~\ref{lem:positive}. Lemma~\ref{lem:ward} gives $\M_1(J_A)J_B=J_{[A,B]}$. Substitution proves the claim.}
+\end{proof}
+
+\lang{在这一步，任意第三态 $C$ 一直保留到取完极限。无需假设由应力多重态生成所有局域算符。因积分链避开碰撞对角线，支撑在对角线上的接触项不会改变上述等式。}
+{The spectator $C$ was arbitrary throughout the limiting process. Generation of all local operators by the stress multiplet is unnecessary. Since the chain avoids the collision diagonals, contact distributions supported on them do not alter the identity.}

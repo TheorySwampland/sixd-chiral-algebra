@@ -1,0 +1,64 @@
+\opening{\editiontitle}
+\begin{abstractblock}
+\lang{在六维 $(2,0)$ 理论的全纯超荷上同调上，如何把已知的 $\Osp$ 作用延拓到正则的 $\Exc$？本文在明确的幺正径向量子化、分离点 Ward 恒等式和应力多重态假设下给出构造。只需对一个标量三重态作两步下降。常数模是物理 $R$ 荷，两个标量流的正阶留数因旋转权为负而消失。由此得到的多项式流作用和一级短化关系唯一确定例外括号，特别是奇一形式的半密度项。特殊超荷确定指定的残余嵌入。作用在每个有限能量向量上只取有限 Taylor 喷射，且湮灭真空。另以显式原像证明 Schur 态均为横向 $\SU(2)$ 单态。结论适用于满足上述输入的每个相互作用 ADE 理论，不预设其指标、自由模型或量子流映射。}
+{How can the residual $\Osp$ action on holomorphic supercharge cohomology in six dimensions extend to the regular algebra $\Exc$? We give a construction under explicit hypotheses on unitary radial quantization, separated Ward identities and the $(2,0)$ stress multiplet. Only a scalar triplet needs to be integrated by two steps of descent. Its constant mode is the physical $R$ charge. Every positive-order residue of two such fields has negative rotation weight and vanishes. The resulting polynomial current action and a first-level shortening relation force the exceptional brackets, including the half-density term on odd one-forms. Special supercharges fix the residual embedding. The action kills the vacuum and uses only a finite Taylor jet on each finite-energy vector. Explicit primitives also show that every Schur state is a transverse $\SU(2)$ singlet. The result applies to each interacting ADE theory satisfying the stated inputs, without assuming its index, a free model or a quantum current map.}
+\end{abstractblock}
+
+\section{\lang{延拓问题}{The extension problem}}\label{sec:question}
+
+\lang{在三个复维度上，常数一形式和反对称线性一形式只占奇对称性的一小部分。例如，$x_2\de x_2$ 不在全纯超荷留下的有限维超共形代数中。若能定义它在物理态上的作用，它与一个常数超荷的反对易子便给出横向旋转 $x_2\pt_3$。这个例子揭示了延拓的约束力。一个额外的奇算符就能迫使这个受保护扇区在第二次取上同调后不再携带相应的旋转荷。}
+{In three complex dimensions the constant and skew-linear one-forms account for only a small part of the proposed odd symmetry. For instance, $x_2\de x_2$ lies outside the residual superconformal algebra. If its action on physical states can be constructed, its anticommutator with a constant supercharge gives the transverse rotation $x_2\pt_3$. This illustrates the force of the extension. A single extra odd operator can make a rotation act trivially after taking a second cohomology.}
+
+\lang{固定单 ADE 李代数 $\g$。所讨论的是其六维相互作用 $(2,0)$ 理论在共形原点、平直 $\RR^6$ 上的真空局域算符，采用单位球径向量子化。去掉物理零态，保留后裔，不加缺陷或自由张量。取极小全纯庞加莱超荷 $Q=\qhol$，令}
+{Fix a simple ADE Lie algebra $\g$. We consider vacuum local operators of the associated interacting six-dimensional $(2,0)$ theory at the conformal origin on flat $\RR^6$, in unit-sphere radial quantization. Physical null states are removed, descendants retained, and no defect or additional free tensor is included. For a minimal holomorphic Poincaré supercharge $Q=\qhol$, put}
+\begin{equation}\label{eq:space}
+  \Hco_{\g}=H_Q(\Op_{\g}),\qquad
+  \Op_{\g}=\bigoplus_h \Op_{\g,h},\qquad H|_{\Op_{\g,h}}=h .
+\end{equation}
+\lang{取代数直和与物理宇称。考虑三维形式圆盘上的正则例外李超代数 $E=\Exc$。记 $F^mE$ 为所有系数函数在原点至少消失到 $m$ 阶的子空间。记 $\iota\colon\salg=\Osp\hookrightarrow E$ 为文献~\cite[\S3.2.1]{rw} 指定的嵌入。问题是延拓同一空间上的物理作用 $\rhoPhys$~\cite{atlas}。}
+{We use the algebraic direct sum and physical parity. Let $E=\Exc$ be the regular exceptional Lie superalgebra on the formal three-disk. Write $F^mE$ for elements whose coefficient functions vanish to order at least $m$ at the origin, and $\iota\colon\salg=\Osp\hookrightarrow E$ for the embedding of~\cite[\S3.2.1]{rw}. The problem is to extend the physical action $\rhoPhys$ on this same space~\cite{atlas}.}
+
+\begin{theorem}[\lang{正则作用}{Regular action}]\label{thm:main}
+\lang{设该理论满足第~\ref{sec:radial} 节的物理输入。则在 $\Hco_{\g}$ 上存在保持宇称的李超代数表示}
+{Suppose the theory satisfies the physical inputs in Section~\ref{sec:radial}. There is a parity-preserving representation of Lie superalgebras on $\Hco_{\g}$}
+\begin{equation}\label{eq:target}
+ \rho_{\g}\colon E\longrightarrow\End_{\CC}(\Hco_{\g}),\qquad
+ \rho_{\g}\circ\iota=\rhoPhys,\qquad \rho_{\g}(E)\one=0 .
+\end{equation}
+\lang{令 $S=J_1+J_2+J_3$，$D=(3H+S)/4$。若 $v\ne 0$ 的最高占据 $D$ 次数为 $\dmax(v)$，则}
+{Set $S=J_1+J_2+J_3$ and $D=(3H+S)/4$. If $\dmax(v)$ is the largest occupied $D$ eigenvalue of $v\ne 0$, then}
+\begin{equation}\label{eq:cut}
+  \rho_{\g}(F^mE)v=0\qquad\bigl(m>1+\dmax(v)\bigr).
+\end{equation}
+\lang{固定下文构造的多项式作用后，其形式延拓唯一。}
+{The formal extension is unique once the polynomial action constructed below is fixed.}
+\end{theorem}
+
+\lang{定理中的假设逐个施加于实际理论。证明不构造这些相互作用理论，也不鉴定其谱。所需的动力学输入是普通的总 $R$ 流 Ward 作用，以及相隔球面之间的径向缝合。无需假设例外流存在，也无须在超迹中辨认每个不可约表示的重数。}
+{The hypotheses are imposed on each actual theory. The proof neither constructs those interacting theories nor identifies their spectra. The dynamical inputs include the ordinary Ward action of the total $R$ current and radial sewing across separated spheres. No exceptional currents or multiplicities extracted from a supertrace are assumed.}
+
+\subsection{\lang{从一个三重态出发}{Starting with one triplet}}
+\lang{令 $J_A$ 为应力多重态的调和标量，其中 $A\in\slie_2$。只给这些标量配上多项式测试函数 $f$。所得算符 $\cC_A(f)$ 必须满足}
+{Let $J_A$ be the harmonic scalar in the stress multiplet labelled by $A\in\slie_2$. We attach polynomial test functions $f$ to these scalars alone. The key identity for the resulting operators $\cC_A(f)$ is}
+\begin{equation}\label{eq:basic}
+ [\cC_A(f),\cC_B(g)]=\cC_{[A,B]}(fg).
+\end{equation}
+\lang{左边作用于任意局域上同调类。第~\ref{sec:reconstruction} 节先在纯代数层面说明，式~\eqref{eq:basic} 配合超平移协变性和一个短化关系，已经决定整个多项式例外作用。因而可以把物理计算集中到三个问题。双下降为何给出正确定标的 $R$ 荷？特殊超荷为何给出指定的线性奇模？在任意第三个插入存在时，为何没有额外的对易项？第~\ref{sec:sphere} 至~\ref{sec:collision} 节依次证明所需的球面公式。第~\ref{sec:taylor} 节完成延拓并处理中心问题。第~\ref{sec:schur} 节给出横向选择律，并指出它只需要证明中的单球面部分。}
+{The left side acts on any local cohomology class. Section~\ref{sec:reconstruction} proves algebraically that \eqref{eq:basic}, supertranslation covariance and one shortening relation determine the entire polynomial exceptional action. This concentrates the physics into three questions. Why does two-step descent give the correctly normalized $R$ charge? How do special supercharges select the prescribed linear odd modes? Why is there no additional commutator term in the presence of an arbitrary third insertion? Sections~\ref{sec:sphere}--\ref{sec:collision} establish the spherical identities. Section~\ref{sec:taylor} completes the extension and treats central terms. Section~\ref{sec:schur} gives a transverse selection rule that already follows from the single-sphere argument.}
+
+\subsection{\lang{与已有结果的关系}{Relation to earlier work}}
+\lang{Raghavendran 和 Williams 在扭曲超引力与全息候选模型中讨论了该代数的模~\cite{rw}。Hahner、Raghavendran、Saberi 和 Williams 在局域超共形代数的全纯扭曲中辨认出 $\Exc$~\cite[\S6.4.2]{local}。Saberi 和 Williams 为自由张量多重态给出了经典流与量子流映射，并研究了到曲线的局域化~\cite[Thm.~4.10, Prop.~5.5, \S6]{sw}。这些结果以及例外代数本身的构造均归原作者。本文的论证直接处理分离点的物理矩阵元，不从自由理论向相互作用理论搬运流括号。}
+{Raghavendran and Williams study modules for the algebra in twisted supergravity and in a proposed holographic model~\cite{rw}. Hahner, Raghavendran, Saberi and Williams identify $\Exc$ in the holomorphic twist of the local superconformal algebra~\cite[\S6.4.2]{local}. Saberi and Williams construct classical and quantum currents of the free tensor multiplet and study localization to a curve~\cite[Thm.~4.10, Prop.~5.5, \S6]{sw}. Those realizations and the construction of the exceptional algebra are prior work. Here we work directly with separated physical matrix elements, avoiding a transfer of current brackets from the free theory.}
+
+\lang{应力多重态的三点结构和自乘积选择律~\cite[\S\S2.3--2.4]{boot} 能限制可能的通道。本文用两个标量流的单一旋转权界代替逐通道分析。所用的下降与次级运算和文献~\cite{secondary,bw,bgww} 的方法相关。超共形指标的近期公式~\cite{ok,bm} 给出不同层面的谱信息。本文不依赖那些公式，也不推导量子因子化代数作用、穿孔模作用或二维顶点代数的等同。}
+{Stress-multiplet three-point structures and self-OPE selection rules~\cite[\S\S2.3--2.4]{boot} constrain the possible channels. A single rotation bound for two scalar currents will suffice here. The use of descent and secondary operations is related to~\cite{secondary,bw,bgww}. Recent index formulas~\cite{ok,bm} address spectral data. We do not use those formulas or deduce an action of a quantum factorization algebra, an action of punctured modes or an identification of two-dimensional vertex algebras.}
+
+\input{radial}
+\input{algebra}
+\input{reconstruction}
+\input{sphere}
+\input{ward}
+\input{collision}
+\input{taylor}
+\input{schur}
+\input{reference}

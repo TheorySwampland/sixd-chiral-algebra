@@ -1,0 +1,67 @@
+\section{\lang{横向选择律}{A transverse selection rule}}\label{sec:schur}
+
+\lang{取 $u=u_+$ 的权为 $(R_1,R_2)=(1/2,-1/2)$，$v=u_-$，故 $\omega(u,v)=1$。令 $q=q_1(u)$。它满足 $q^2=0$，与 $Q,Q^\dagger$ 超对易。对应的第二个非负算子和两个非负算子之和为}
+{Give $u=u_+$ weights $(R_1,R_2)=(1/2,-1/2)$ and put $v=u_-$, so $\omega(u,v)=1$. The operator $q=q_1(u)$ has $q^2=0$ and supercommutes with $Q,Q^\dagger$. The second anticommutator and the sum of the two nonnegative operators are}
+\begin{align}
+ \Delta'&=\{q,q^\dagger\}=H-J_1+J_2+J_3-2(R_1-R_2),\notag\\
+ \Delta+\Delta'&=2(H-J_1-2R_1).
+ \label{eq:second}
+\end{align}
+\lang{和式的核就是两核之交。由与~\eqref{eq:harmonic} 相同的调和论证，}
+{The kernel of the sum is the intersection of the two kernels. By the harmonic argument of \eqref{eq:harmonic},}
+\begin{equation}\label{eq:schur}
+ H_q(\Hco)=\ker\Delta\cap\ker\Delta'
+          =\ker(H-J_1-2R_1)=:\Hco_{\mathrm{Schur}}
+\end{equation}
+\lang{按调和代表自然识别。在~\cite[(2.3), (2.9)--(2.10), (4.8)--(4.9)]{brr} 中，记号对应为 $(h_1,h_2,h_3;R,r)=(J_1,J_2,-J_3;R_1,R_2)$。横向 $\SU(2)$ 指该文的第一因子，Cartan 生成元为 $J_2-J_3$。第二因子的 Cartan 荷 $J_2+J_3$ 与 $R_2$ 已由正性迫为零。事实上从 $\Delta=\Delta'=0$ 得 $J_2+J_3+2R_2=0$，而分别对 $\Delta$ 作 $R_2$ 翻转和两旋转号翻转，得到 $R_2\geq0$ 及 $J_2+J_3\geq0$。}
+{by the canonical identification with harmonic representatives. The dictionary for~\cite[(2.3), (2.9)--(2.10), (4.8)--(4.9)]{brr} is $(h_1,h_2,h_3;R,r)=(J_1,J_2,-J_3;R_1,R_2)$. The transverse $\SU(2)$ here is their first factor with Cartan generator $J_2-J_3$. Positivity already forces the second Cartan charge $J_2+J_3$ and $R_2$ to vanish. Indeed $\Delta=\Delta'=0$ gives $J_2+J_3+2R_2=0$, while flipping $R_2$ or flipping both rotation signs in $\Delta$ gives $R_2\geq0$ and $J_2+J_3\geq0$ respectively.}
+
+\begin{theorem}[\lang{横向单态}{Transverse singlets}]\label{thm:neutral}
+\lang{任何在式~\eqref{eq:space} 上延拓指定残余作用的 $\Epol$ 表示，都迫使 $\Hco_{\mathrm{Schur}}$ 上的横向 $\SU(2)$ 作用平凡。在定理~\ref{thm:main} 的构造中，即使只保留输入二的单球面部分，此结论仍成立。}
+{Any $\Epol$ representation on \eqref{eq:space} extending the prescribed residual action forces the transverse $\SU(2)$ to act trivially on $\Hco_{\mathrm{Schur}}$. In the construction of Theorem~\ref{thm:main}, this conclusion holds even with only the single-sphere part of Input II.}
+\end{theorem}
+\begin{proof}
+\lang{在 $\Epol$ 中把 $q$ 与其像等同。式~\eqref{eq:odd} 给出三个显式原像}
+{Identify $q$ with its image in $\Epol$. Equation~\eqref{eq:odd} gives three explicit primitives}
+\begin{align}
+ \{q,Y_2(v;x_2)\}&=x_2\pt_3,\notag\\
+ \{q,-Y_3(v;x_3)\}&=x_3\pt_2,\label{eq:primitive}\\
+ \{q,-Y_3(v;x_2)-Y_2(v;x_3)\}&=x_2\pt_2-x_3\pt_3 .\notag
+\end{align}
+\lang{末式两个常数流项相消。第一对非对角关系也可与~\cite[(1.5), (1.8)]{kr} 比较。右边张成横向 $\slie_2$，最后一个生成元对应 $N_2-N_3=J_3-J_2$。若 $q w=0$，则 $\{q,Y\}w=q(Yw)$。故这三个算符在~\eqref{eq:schur} 上均为零，连通紧群也作用平凡。}
+{The two constant current terms cancel in the last line. Compare the off-diagonal relations with~\cite[(1.5), (1.8)]{kr}. The right sides span the transverse $\slie_2$, with last generator $N_2-N_3=J_3-J_2$. If $q w=0$, then $\{q,Y\}w=q(Yw)$. All three operators therefore vanish on \eqref{eq:schur}, and the connected compact group acts trivially.}
+
+\lang{对物理构造，式~\eqref{eq:primitive} 只用到~\eqref{eq:qY} 和线性向量场的辨认。前者仅需~\eqref{eq:translation} 和~\eqref{eq:short}，后者由引理~\ref{lem:special} 和混合奇括号得到。这些论证只用一个积分插入与任意原点态、外态之间的矩阵元，不用引理~\ref{lem:jacobi}。}
+{For the physical construction \eqref{eq:primitive} uses only \eqref{eq:qY} and the identification of linear fields. The former needs only \eqref{eq:translation} and \eqref{eq:short}, and the latter follows from Lemma~\ref{lem:special} and the mixed odd brackets. These arguments use just one integrated insertion between arbitrary origin and exterior states, independently of Lemma~\ref{lem:jacobi}.}
+\end{proof}
+
+\lang{因此两个横向旋转荷 $J_2,J_3$ 都为零。若采用通常的六维自旋统计关系 $(-1)^F=\exp(2\pi\mathrm{i}J_2)$，所有这些态均为偶。文献~\cite[\S4.1, (4.12)--(4.15)]{brr} 从细化指标对 A 型得到单态结论。这里给出的是所有满足输入的理论共用的算符论证，它不计算态数。}
+{Consequently both transverse rotation charges $J_2,J_3$ vanish. With the usual six-dimensional spin-statistics relation $(-1)^F=\exp(2\pi\mathrm{i}J_2)$ all these states are even. The type A singlet conclusion was obtained from the refined index in~\cite[\S4.1, (4.12)--(4.15)]{brr}. The operator argument here is uniform across theories satisfying the inputs. It gives no count of states.}
+
+\subsection{\lang{留下的一维作用}{The surviving one-dimensional action}}
+\lang{同一括号还能说明再次取上同调后哪些正则生成元留下来。以下只计算常数奇元 $q$ 的伴随上同调。这与~\cite[\S6]{sw} 中用横向 Euler 场作形变并推前局域流的过程有不同的输入。}
+{The same brackets determine which regular generators survive a second cohomology. We compute only the adjoint cohomology of the constant odd element $q$. The deformation by a transverse Euler field followed by pushforward of local currents in~\cite[\S6]{sw} uses different data.}
+
+\begin{lemma}\label{lem:line}
+\lang{对多项式和形式正则模，$\ad q$ 的上同调均纯偶，分别为一维多项式向量场和形式向量场。两种情形下都可选取同一提升}
+{For polynomial and formal regular modes the cohomology of $\ad q$ is purely even and consists of polynomial and formal vector fields on a line, respectively. In both cases a lift is}
+\begin{equation}\label{eq:line}
+ h(x_1)\pt_1\longmapsto
+ V_1(h)+\half C_{\mu(u,v)}(h').
+\end{equation}
+\end{lemma}
+\begin{proof}
+\lang{由~\eqref{eq:density}，偶元 $X+A(x)$ 闭当且仅当 $X^1=h(x_1)$ 且}
+{By \eqref{eq:density}, an even element $X+A(x)$ is closed exactly when $X^1=h(x_1)$ and}
+\begin{equation*}
+ A(x)u=\bigl(\half\Div X-h'\bigr)u .
+\end{equation*}
+\lang{取第一分量是到直线上向量场的李代数同态，所有边界的第一分量都为零。因 $\mu(u,v)u=-u$，式~\eqref{eq:line} 是闭的提升。若 $h=0$，可依次减去 $Y_2(v;X^3)$ 和 $-Y_3(v;X^2)$ 的 $q$ 括号，消去横向分量。剩下的矩阵杀掉 $u$，故是 $\mu(u,u)$ 的函数倍。它也为边界，因为 $\{q,Y_2(u;f)\}=-C_{\mu(u,u)}(\pt_3 f)/2$，而 $\pt_3$ 满射。}
+{Projection to the first component is a Lie homomorphism to vector fields on a line, and every boundary has first component zero. Since $\mu(u,v)u=-u$, \eqref{eq:line} is a closed lift. If $h=0$, subtract the $q$ brackets of $Y_2(v;X^3)$ and $-Y_3(v;X^2)$ to remove the transverse components. The remaining matrix kills $u$, so it is a function times $\mu(u,u)$. This too is a boundary since $\{q,Y_2(u;f)\}=-C_{\mu(u,u)}(\pt_3 f)/2$ and $\pt_3$ is onto.}
+
+\lang{对奇闭元，写成 $\sum_i(Y_i(u;f_i)+Y_i(v;g_i))$。式~\eqref{eq:odd} 要求 $g_2=g_3=0$ 且 $\pt_3f_2=\pt_2f_3$。按 $x_2$ 积分 $f_2$，再用只依赖 $x_1,x_3$ 的积分常数补足 $f_3$，得到 $\pt_2 F=f_2,\pt_3 F=f_3$。减去 $[V_1(F),q]$ 后只剩第一方向的一形式，均来自 $[A(x),q]$。整个计算只用多项式或逐项形式积分。}
+{Write an odd cycle as $\sum_i(Y_i(u;f_i)+Y_i(v;g_i))$. Equation~\eqref{eq:odd} requires $g_2=g_3=0$ and $\pt_3f_2=\pt_2f_3$. Integrate $f_2$ in $x_2$, then choose the integration constant depending on $x_1,x_3$ to match $f_3$. This gives $\pt_2 F=f_2,\pt_3 F=f_3$. Subtracting $[V_1(F),q]$ leaves only first-direction forms, all obtained from $[A(x),q]$. The integrations are polynomial or termwise formal throughout.}
+\end{proof}
+
+\lang{定理~\ref{thm:main} 因而在~\eqref{eq:schur} 上诱导一维正则向量场作用。$h=1,x_1,x_1^2$ 的类分别可由平移、带流修正的缩放和 $x_1\mathsf e$ 表示。中间的类作用为 $N_1-D-(R_1-R_2)/2=-(H-R_1)$，与~\cite[(2.2), (2.9)]{brr} 的全纯权负值一致。这是关于正则模的结论。确定全部 Laurent 模、中心荷或手征算符乘积仍需额外的物理结构。}
+{Thus Theorem~\ref{thm:main} induces an action of regular vector fields on a line on \eqref{eq:schur}. For $h=1,x_1,x_1^2$ one may use translation, the current-corrected dilation and $x_1\mathsf e$ as representatives. The middle class acts by $N_1-D-(R_1-R_2)/2=-(H-R_1)$, the negative holomorphic weight of~\cite[(2.2), (2.9)]{brr}. This statement concerns regular modes. The full Laurent modes, central charge and chiral operator products require further structure.}
