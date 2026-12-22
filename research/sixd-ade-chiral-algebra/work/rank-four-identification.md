@@ -18,7 +18,7 @@ Let \(V=V_{A_4}\), with the actual cohomology and local sector fixed by [the pro
 
 * Use the ordinary SCFT Ward identities, R-selection rules, and the nondegenerate pairing after physical null removal. Real half-BPS primary fields have positive physical two-point norms. The low-weight character permits primary choices of weights three, four, and five by permitted triangular changes of the Casimirs.
 
-* Use the generic \(W(2,3,4,5)\) classification at \(c=484\): the principal branch and the additional branch with the stated weight-eight null relation. The latter is given in [Hornfeck, hep-th/9212104](https://arxiv.org/abs/hep-th/9212104), Section 2 and Tables I–II; the distinction is also recorded in the supplied [BRvR index section](../input/arxiv-1404.1079v2/source/sections/S41_index.tex). The same supplied source states that the principal A-series algebra at the physical charge has no additional vacuum nulls. These mathematical reference results are retained as inputs.
+* Use the generic \(W(2,3,4,5)\) classification at \(c=484\): the principal branch and the additional branch with the stated weight-eight null relation. The latter is given in [Hornfeck, hep-th/9212104](https://arxiv.org/abs/hep-th/9212104), Section 2 and Tables I–II; the distinction is also recorded in the supplied [BRvR index section](../input/arxiv-1404.1079v2/README.md). The same supplied source states that the principal A-series algebra at the physical charge has no additional vacuum nulls. These mathematical reference results are retained as inputs.
 
 ## Low weight foundation
 

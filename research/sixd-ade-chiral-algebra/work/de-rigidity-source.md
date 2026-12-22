@@ -60,7 +60,7 @@ At zero its only singular primary channel is \(B\), with coefficient \(t^2\). At
 t^2=\frac{100}{4563},\qquad g^2=\frac{2601}{65234}.
 \]
 
-The resulting function satisfies \(H(z)=z^{-8}H(1/z)\) identically. These values were obtained from the physical channel list, not by inserting the candidate D4 constants. The first agrees with the independently known principal D4 expression in the supplied [Woolley source](../input/arxiv-2506.08094v2/source/6dWalgebra.tex), equation labelled `eq:C444D`, specialized to \(N=4\).
+The resulting function satisfies \(H(z)=z^{-8}H(1/z)\) identically. These values were obtained from the physical channel list, not by inserting the candidate D4 constants. The first agrees with the independently known principal D4 expression in the supplied [Woolley source](../input/arxiv-2506.08094v2/README.md), equation labelled `eq:C444D`, specialized to \(N=4\).
 
 The same quartic correlators determine the norms of their regular primary projections. With normalized \(S_8,D_8,Z_{10}\), choose signs so that the following displayed coupling squares have positive square roots:
 

@@ -111,7 +111,7 @@ The exclusion does not establish the preceding closure hypothesis. Character equ
 
 In particular, \(N_8^{(1)}\) involves only a relative derivative, with no derivative-free top symbol to contradict the half-BPS ring. After the finite calculation above, the mixed weight-eight direction still needs to be shown independent, or replaced by another argument proving closure. A nonzero aggregate six-dimensional coefficient \(\lambda_{33\mathcal B[4,0]_0}^2\) alone would be insufficient: the same quantum-number sector receives composites containing stress tensors and weight-four fields. The Virasoro Gram projection above explicitly removes lower-module contributions rather than equating an aggregate six-dimensional coefficient with a PBW norm.
 
-The supplied [Woolley source](../input/arxiv-2506.08094v2/source/6dWalgebra.tex), discussion following equations labelled `eq:B40extract2444` and `eq:B40extract3344`, explicitly describes such overlapping double- and triple-product contributions. No formula derived after assuming principal W-algebra strong generation is taken here as an unconditional physical identity.
+The supplied [Woolley source](../input/arxiv-2506.08094v2/README.md), discussion following equations labelled `eq:B40extract2444` and `eq:B40extract3344`, explicitly describes such overlapping double- and triple-product contributions. No formula derived after assuming principal W-algebra strong generation is taken here as an unconditional physical identity.
 
 ## Positivity test that does not settle closure
 

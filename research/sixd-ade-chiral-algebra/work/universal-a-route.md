@@ -90,7 +90,7 @@ Let \(Q_N\) be the simple principal algebra at the physical level. Its character
 P_N(q)=\prod_{d=2}^{N}\prod_{m\geq0}(1-q^{d+m})^{-1},
 \]
 
-using the no-additional-null fact stated in the supplied [BRvR index section](../input/arxiv-1404.1079v2/source/sections/S41_index.tex). It is the unique simple graded quotient of \(\mathcal W(c_N,\lambda_N)\).
+using the no-additional-null fact stated in the supplied [BRvR index section](../input/arxiv-1404.1079v2/README.md). It is the unique simple graded quotient of \(\mathcal W(c_N,\lambda_N)\).
 
 ## Quotient and character argument
 
@@ -113,7 +113,7 @@ For every weight \(h\), finite-dimensionality and the inclusion \(U\subseteq V\)
 
 All inequalities are equalities. Thus \(U=V\) and the displayed quotient map is an isomorphism. In particular \(K=J\). The principal singular vector and its whole ideal vanish in the physical algebra as a consequence; they were not additional assumptions.
 
-For the physical generator statement, let \(Q(V)\) be the quotient of \(V_{>0}\) by derivatives and normally ordered products of positive-weight states. The established isomorphism identifies its graded dimensions with those of the free principal algebra: one dimension at each weight \(2,3,\ldots,N\), and none elsewhere. The actual primitive half-BPS images have nonzero classes in this quotient, by the physical highest-R/primitivity argument in [BRvR Section 2](../input/arxiv-1404.1079v2/source/sections/S2_chiral_symmetry.tex); derivatives cannot have their scalar highest-R quantum numbers. Hence they form a basis of \(Q(V)\). Induction on conformal weight reconstructs every state from their derivatives and normal products. This proves strong generation by the actual physical images. \(\square\)
+For the physical generator statement, let \(Q(V)\) be the quotient of \(V_{>0}\) by derivatives and normally ordered products of positive-weight states. The established isomorphism identifies its graded dimensions with those of the free principal algebra: one dimension at each weight \(2,3,\ldots,N\), and none elsewhere. The actual primitive half-BPS images have nonzero classes in this quotient, by the physical highest-R/primitivity argument in [BRvR Section 2](../input/arxiv-1404.1079v2/README.md); derivatives cannot have their scalar highest-R quantum numbers. Hence they form a basis of \(Q(V)\). Induction on conformal weight reconstructs every state from their derivatives and normal products. This proves strong generation by the actual physical images. \(\square\)
 
 The exact localized physical character used elsewhere in this unit supplies the proposition's upper bound if accepted as the six-dimensional index. No separate assumption that \(U\) is simple, no injective map from \(Q_N\) into \(V\), and no rank-dependent list of raising couplings are needed once the finite universal seed is established at the correct parameter.
 

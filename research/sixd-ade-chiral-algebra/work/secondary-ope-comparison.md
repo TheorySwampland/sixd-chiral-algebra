@@ -22,7 +22,7 @@ Both of the following are therefore linear functionals of the same single superc
 
 The ratio between these two functionals is representation-theoretic. It is independent of the SCFT and of the particular operator labels within repeated representations. The issue is whether the ratio vanishes and whether it depends on $i,j$.
 
-For the chiral functional, the standard polarization twist obeys $Y_a\cdot Y_b=\bar z_{ab}^{,2}$, up to a fixed convention. The factor involving points 1 and 2 then becomes $\bar z_{12}^2/(z_{12}\bar z_{12})^2=z_{12}^{-2}$. Thus the second functional extracts the expected one-contraction channel without a zero kinematic factor. The supplied BRvR [Section 4.2](../input/arxiv-1404.1079v2/source/sections/S42_large_n.tex) describes this relation between half-BPS and chiral three-point coefficients independently of its subsequent large-rank application.
+For the chiral functional, the standard polarization twist obeys $Y_a\cdot Y_b=\bar z_{ab}^{,2}$, up to a fixed convention. The factor involving points 1 and 2 then becomes $\bar z_{12}^2/(z_{12}\bar z_{12})^2=z_{12}^{-2}$. Thus the second functional extracts the expected one-contraction channel without a zero kinematic factor. The supplied BRvR [Section 4.2](../input/arxiv-1404.1079v2/README.md) describes this relation between half-BPS and chiral three-point coefficients independently of its subsequent large-rank application.
 
 ## Free calibration
 

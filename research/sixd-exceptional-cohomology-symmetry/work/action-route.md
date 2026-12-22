@@ -20,7 +20,7 @@ The [author's current publication list](https://brianrwilliams.github.io/) descr
 
 ## Background calculation
 
-In [*Local superconformal algebras*, v2](../input/arxiv-2410.08176v2/source/conformalsugra.tex), the physical interpretation at source lines 247–257 starts from a theory equipped with a local symmetry or a coupling to the associated backgrounds. Its Noether discussion then produces a current map, allowing a local central extension. Thus the current map is conditional on the theory-level symmetry/background data; it is not produced solely from the abstract existence of the local algebra.
+In [*Local superconformal algebras*, v2](../input/arxiv-2410.08176v2/README.md), the physical interpretation at source lines 247–257 starts from a theory equipped with a local symmetry or a coupling to the associated backgrounds. Its Noether discussion then produces a current map, allowing a local central extension. Thus the current map is conditional on the theory-level symmetry/background data; it is not produced solely from the abstract existence of the local algebra.
 
 The six-dimensional calculation at source lines 1904–1920 identifies the holomorphic component model
 

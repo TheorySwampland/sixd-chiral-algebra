@@ -12,7 +12,7 @@ The setting is the exact vacuum local cohomology in [the problem](../input/91-si
 2. A fixed regular tensor-branch vacuum, preserving Poincaré supersymmetry and cluster decomposition, whose long-distance theory consists of rank-many free tensor multiplets with a nondegenerate constant kinetic metric and irrelevant higher-derivative interactions.
 3. The specified primitive half-BPS operators have vacuum functions given by independent homogeneous Cartan invariant polynomials \(f_i\). The linear massless coupling of each insertion is the derivative of its vacuum function.
 
-The regular tensor effective theory is the standard one developed, for example, in [Córdova–Dumitrescu–Yin, arXiv:1505.03850](https://arxiv.org/abs/1505.03850). The Casimir assignment is the input from supplied [BRvR Section 4](../input/arxiv-1404.1079v2/source/sections/S4_nonabelian_conjecture.tex). These inputs do not assume physical strong generation or a principal-W description.
+The regular tensor effective theory is the standard one developed, for example, in [Córdova–Dumitrescu–Yin, arXiv:1505.03850](https://arxiv.org/abs/1505.03850). The Casimir assignment is the input from supplied [BRvR Section 4](../input/arxiv-1404.1079v2/README.md). These inputs do not assume physical strong generation or a principal-W description.
 
 ## Protected response
 
@@ -77,7 +77,7 @@ For the A-series, the exact localized physical index used throughout this unit g
 
 ## Consequence for rank five
 
-At \(A_5\), the degrees are \(2,3,4,5,6\) and the charge is \(845\). With the exact A-series index, the preceding argument establishes the physical strong-generating spectrum and PBW independence. The supplied BRvR [index section](../input/arxiv-1404.1079v2/source/sections/S41_index.tex) records uniqueness of the crossing solution with these generators in its \(A_5\) case, and states absence of additional vacuum nulls for the principal A-series algebra at the physical charge. Taking these mathematical reference results as inputs, the actual generating OPE defines an injective conformal homomorphism from \(\mathcal W^{-7}(\mathfrak{sl}_6,f_{\mathrm{prin}})\). The full character makes it surjective. Both target clauses therefore follow for \(A_5\) under the physical inputs of this note and the stated classification/simplicity input.
+At \(A_5\), the degrees are \(2,3,4,5,6\) and the charge is \(845\). With the exact A-series index, the preceding argument establishes the physical strong-generating spectrum and PBW independence. The supplied BRvR [index section](../input/arxiv-1404.1079v2/README.md) records uniqueness of the crossing solution with these generators in its \(A_5\) case, and states absence of additional vacuum nulls for the principal A-series algebra at the physical charge. Taking these mathematical reference results as inputs, the actual generating OPE defines an injective conformal homomorphism from \(\mathcal W^{-7}(\mathfrak{sl}_6,f_{\mathrm{prin}})\). The full character makes it surjective. Both target clauses therefore follow for \(A_5\) under the physical inputs of this note and the stated classification/simplicity input.
 
 The separate [rank-five identification](rank-five-identification.md) combines its finite spectrum calculation, mode criterion, endpoint subalgebra, and module obstruction into a second proof without the general large-radius response argument. The endpoint exclusions use those explicit algebraic steps, not bounded character agreement alone.
 

@@ -12,7 +12,7 @@ $$
 q_{\mathrm{HT}}=Q_{\mathbf1,3}+Q_{\mathbf2,4}.
 $$
 
-The superalgebra in [BRvR Appendix A](../input/arxiv-1404.1079v2/source/appendices/A1_superconformal_algebra.tex) gives this comparison explicitly. In its conventions $\Omega_{14}=\Omega_{23}=1$ and $\Omega_{12}=0$, so $q_{\mathrm{HT}}^2=0$. With the radial adjoint fixed by [Section 2](../input/arxiv-1404.1079v2/source/sections/S2_chiral_symmetry.tex),
+The superalgebra in [BRvR Appendix A](../input/arxiv-1404.1079v2/README.md) gives this comparison explicitly. In its conventions $\Omega_{14}=\Omega_{23}=1$ and $\Omega_{12}=0$, so $q_{\mathrm{HT}}^2=0$. With the radial adjoint fixed by [Section 2](../input/arxiv-1404.1079v2/README.md),
 
 $$
 q_{\mathrm{HT}}^\dagger=S_{\mathbf4}^{3}+S_{\mathbf3}^{4},

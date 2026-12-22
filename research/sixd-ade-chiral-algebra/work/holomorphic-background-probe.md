@@ -40,7 +40,7 @@ f_{i_\alpha}(\Phi_+(z_\alpha))\right\rangle_{\varphi}
 f_{i_\alpha}(\varphi(z_\alpha)).
 $$
 
-This statement concerns the untwisted Poincaré cohomology. It must not be confused with the chiral-algebra twisted scalar, whose OPE has the nonzero Heisenberg contraction displayed in supplied BRvR [Section 3](../input/arxiv-1404.1079v2/source/sections/S3_abelian_tensor.tex).
+This statement concerns the untwisted Poincaré cohomology. It must not be confused with the chiral-algebra twisted scalar, whose OPE has the nonzero Heisenberg contraction displayed in supplied BRvR [Section 3](../input/arxiv-1404.1079v2/README.md).
 
 The free ring character alone does not yield a functional on ultraviolet cohomology: precomposing it with an ultraviolet-to-free operator map would assume the matching operation being sought.
 

@@ -80,7 +80,7 @@ A_\chi(z,\bar z)
 e^{zP_{12}+\bar zP_{34}}(R^-)^\ell A.
 $$
 
-The sum is finite on each R-symmetry representation. This is the twisted translation in supplied BRvR [Section 2](../input/arxiv-1404.1079v2/source/sections/S2_chiral_symmetry.tex), equations labelled `eq:twisted_translation` and `eq:twisted_sl2_definition`.
+The sum is finite on each R-symmetry representation. This is the twisted translation in supplied BRvR [Section 2](../input/arxiv-1404.1079v2/README.md), equations labelled `eq:twisted_translation` and `eq:twisted_sl2_definition`.
 
 Multiply by $B(0)$. The term with $\ell$ lowering operators has R charge $R_A+R_B-\ell$ before harmonic projection and the same charge afterward, because ordinary OPEs conserve R and $\Pi$ preserves it. Hence
 

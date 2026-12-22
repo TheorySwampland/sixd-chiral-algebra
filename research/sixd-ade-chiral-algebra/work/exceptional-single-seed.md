@@ -14,7 +14,7 @@ a=C_{88}^{8},\qquad x=C_{88}^{12},\qquad y=C_{88}^{14}.
 
 The real-normalization input means \(a,x,y\in\mathbb R\), and cyclic three-point symmetry gives \(C_{8,12}^{8}=x\) and \(C_{8,14}^{8}=y\). These are statements about the physical half-BPS normalization; they are not inferred from positivity of the central charge alone. The nonzero gradient edge \((8,8)\to14\) proves \(y\ne0\). Changes by lower invariant products cannot alter its primitive coefficient.
 
-In Appendix B.3 of the supplied [Woolley source](../input/arxiv-2506.08094v2/source/6dWalgebra.tex), the E8 equations from the \((W_8,W_8,W_8)\) Jacobi identities include
+In Appendix B.3 of the supplied [Woolley source](../input/arxiv-2506.08094v2/README.md), the E8 equations from the \((W_8,W_8,W_8)\) Jacobi identities include
 
 \[
 1=Aa^2-Bx^2,\qquad y^2=Cx^2-Da^2,

@@ -6,7 +6,7 @@ The later [physical PBW theorem](physical-pbw-theorem.md) supplies the independe
 
 ## Source
 
-* Beem–Rastelli–van Rees, [arXiv:1404.1079v2](https://arxiv.org/abs/1404.1079v2), supplied source [Section 2](../input/arxiv-1404.1079v2/source/sections/S2_chiral_symmetry.tex), [Section 4.1](../input/arxiv-1404.1079v2/source/sections/S41_index.tex), [Appendix C](../input/arxiv-1404.1079v2/source/appendices/A3_characters.tex), and [Appendix D](../input/arxiv-1404.1079v2/source/appendices/A4_schur_operators.tex).
+* Beem–Rastelli–van Rees, [arXiv:1404.1079v2](https://arxiv.org/abs/1404.1079v2), supplied source [Section 2](../input/arxiv-1404.1079v2/README.md), [Section 4.1](../input/arxiv-1404.1079v2/README.md), [Appendix C](../input/arxiv-1404.1079v2/README.md), and [Appendix D](../input/arxiv-1404.1079v2/README.md).
 * Hwang–Kim–Kim, [*M5-branes, orientifolds, and S-duality*, arXiv:1607.08557v2](https://arxiv.org/html/1607.08557), Section 4.3, equation (4.22).
 * Duan–Nahmgoong, [*Bootstrapping ADE M-strings*, arXiv:2009.03626v2](https://arxiv.org/html/2009.03626v2), Section 4.2, PDF equations (4.26), (4.29)–(4.31); HTML equations (66), (69)–(71).
 

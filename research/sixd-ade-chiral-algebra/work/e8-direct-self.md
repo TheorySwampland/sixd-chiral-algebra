@@ -73,7 +73,7 @@ on the existing physical framework inputs. The only positivity used here is real
 
 ## Exact reference comparison
 
-The earlier note used two equations from Appendix B.3 of the supplied [Woolley source](../input/arxiv-2506.08094v2/source/6dWalgebra.tex):
+The earlier note used two equations from Appendix B.3 of the supplied [Woolley source](../input/arxiv-2506.08094v2/README.md):
 
 \[
 1=\mathcal A A_2-\mathcal B X_2,\qquad

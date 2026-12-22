@@ -68,7 +68,7 @@ The left side annihilates \(\phi\), while the right side is \(12\phi\ne0\). This
 
 ## Full vertex algebra
 
-Every physical coupling lies in the open interval, where generating OPE closure has been derived. The supplied [BRvR index section](../input/arxiv-1404.1079v2/source/sections/S41_index.tex) records uniqueness of the crossing solution with weights \(2,3,4,5,6\) and absence of additional principal A-series vacuum nulls at the physical charge. Taking those mathematical reference results as inputs, the actual OPE gives a conformal homomorphism from the simple principal algebra at \(k=-7\).
+Every physical coupling lies in the open interval, where generating OPE closure has been derived. The supplied [BRvR index section](../input/arxiv-1404.1079v2/README.md) records uniqueness of the crossing solution with weights \(2,3,4,5,6\) and absence of additional principal A-series vacuum nulls at the physical charge. Taking those mathematical reference results as inputs, the actual OPE gives a conformal homomorphism from the simple principal algebra at \(k=-7\).
 
 Simplicity makes the homomorphism injective. Its PBW character equals the assumed exact physical character at every weight, making it surjective. Hence
 

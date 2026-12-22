@@ -12,7 +12,7 @@ Write the positive Hodge operator as
 \mathcal D=H-\mathcal L_1-2R\geq0.
 \]
 
-For a harmonic representative \(v\), \(\mathcal Dv=0\). These statements and the identification of the holomorphic global conformal generators are given in supplied BRvR [Section 2](../input/arxiv-1404.1079v2/source/sections/S2_chiral_symmetry.tex), equations labelled `eq:two_dimensional_conformal_generators`, `eq:twisted_L_def`, and `eq:chirality_condition`.
+For a harmonic representative \(v\), \(\mathcal Dv=0\). These statements and the identification of the holomorphic global conformal generators are given in supplied BRvR [Section 2](../input/arxiv-1404.1079v2/README.md), equations labelled `eq:two_dimensional_conformal_generators`, `eq:twisted_L_def`, and `eq:chirality_condition`.
 
 Every special conformal generator has \(H\)-degree \(-1\) and R degree zero. Its Lorentz \(\mathcal L_1\)-weight is \(-1,0\), or \(+1\). Accordingly its change of \(\mathcal D\) is respectively \(0,-1\), or \(-2\). The unique component with change zero is the holomorphic \(L_1\). Every other component must annihilate \(v\): a nonzero image would have negative Hodge eigenvalue.
 
@@ -55,7 +55,7 @@ Evaluate on the positive real axis, \(x=r e_1\), \(r>0\). Either complex null po
 n_\pm\cdot I(r e_1)\cdot n_\pm=-1.
 \]
 
-The sign is therefore independent of which polarization convention labels the holomorphic highest component. The prescribed R twist has \(Y(r)\cdot Y(0)=r^2\), with positive normalization. This is fixed by the scalar calibration in supplied BRvR [Section 3](../input/arxiv-1404.1079v2/source/sections/S3_abelian_tensor.tex), and is also the explicit polarization convention used in the supplied [bootstrap source](../input/arxiv-2506.08094v2/source/6dWalgebra.tex), §2.3.
+The sign is therefore independent of which polarization convention labels the holomorphic highest component. The prescribed R twist has \(Y(r)\cdot Y(0)=r^2\), with positive normalization. This is fixed by the scalar calibration in supplied BRvR [Section 3](../input/arxiv-1404.1079v2/README.md), and is also the explicit polarization convention used in the supplied [bootstrap source](../input/arxiv-2506.08094v2/README.md), §2.3.
 
 Equivalently, \(I(r e_1)n_\pm=-\overline{n_\pm}\). Ordinary radial conjugation includes this inversion tensor and therefore gives the positive radial matrix. The chiral two-point coefficient uses the same holomorphic highest polarization at both points, leaving the factor \((-1)^\ell\). At large positive \(r\), the leading twisted R polarization is the conjugate highest polarization with positive coefficient; there is no additional rank-dependent R phase in the prescribed scalar calibration.
 

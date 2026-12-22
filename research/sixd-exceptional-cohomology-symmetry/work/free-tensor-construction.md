@@ -12,7 +12,7 @@ F(0,0;1;-1),\qquad D=\frac32,
 
 in the Kac–Rudakov convention \(D=-3Y/2\). We use the known abelian exceptional realization discussed in the problem's references. If that realization is formulated on the full free local-operator module rather than its linear subspace, the [semisimple filtration](algebra-extension.md#semisimple-reduction) extracts an exceptional extension of the same residual irreducible \(T\) from its first nonvacuum layer. Preservation of the linear subspace by the initially given action is unnecessary.
 
-The source's free-tensor character and its relation to the exceptional module are discussed in [Raghavendran–Williams, §6.1](../input/arxiv-2210.07910v1/source/finite.tex). The actual abelian quantum action is constructed in Saberi–Williams, [*Exceptional symmetry in six-dimensional superconformal quantum field theory*](https://brianrwilliams.github.io/papers-for-website/e36.pdf), Proposition 5.5 and Section 5.4; see [the action route](action-route.md) for its scope. The representation argument here needs that actual abelian action, not only a character formula.
+The source's free-tensor character and its relation to the exceptional module are discussed in [Raghavendran–Williams, §6.1](../input/arxiv-2210.07910v1/README.md). The actual abelian quantum action is constructed in Saberi–Williams, [*Exceptional symmetry in six-dimensional superconformal quantum field theory*](https://brianrwilliams.github.io/papers-for-website/e36.pdf), Proposition 5.5 and Section 5.4; see [the action route](action-route.md) for its scope. The representation argument here needs that actual abelian action, not only a character formula.
 
 Choose bosonic top vectors \(\phi_+,\phi_-\), the standard \(\mathfrak{sl}_2\) doublet, and normalize
 

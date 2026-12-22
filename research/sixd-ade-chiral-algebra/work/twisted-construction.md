@@ -12,7 +12,7 @@ Three primary sources distinguish the relevant constructions:
 * Nikolay Bobev, Pieter Bomans, and Friðrik Freyr Gautason, [Comments on chiral algebras and Ω-deformations, arXiv:2010.02267v2](https://arxiv.org/abs/2010.02267v2), Section 3, especially equations (3.12)–(3.20), Section 3.1, and Section 3.2.
 * Clay Córdova and Daniel L. Jafferis, [Toda Theory From Six Dimensions, arXiv:1605.03997v1](https://arxiv.org/abs/1605.03997v1), Section 3–Section 6. The arXiv submission has only v1; its author source `AGT.tex` was read. The journal version is [JHEP 12 (2017) 106](https://doi.org/10.1007/JHEP12(2017)106).
 
-These references were inspected on 2026-11-15. Searches did not identify a newer exact ADE proof; this is a bounded search result, not an exhaustive literature theorem. The supplied [2025 bootstrap paper](../input/arxiv-2506.08094v2/source/6dWalgebra.tex), introduction and Section 4, still treats the correspondence conjecturally and explicitly cites the Córdova–Jafferis construction.
+These references were inspected on 2026-11-15. Searches did not identify a newer exact ADE proof; this is a bounded search result, not an exhaustive literature theorem. The supplied [2025 bootstrap paper](../input/arxiv-2506.08094v2/README.md), introduction and Section 4, still treats the correspondence conjecturally and explicitly cites the Córdova–Jafferis construction.
 
 ## Operator locality in the older DS argument
 

@@ -12,7 +12,7 @@ The same low-weight argument used for \(U\) applies to \(V\): the derivative dir
 x=(C_{WWU})^2,\qquad y=(C_{WUV})^2.
 \]
 
-The physical half-BPS OPE selection rules, rather than an assumed outer automorphism of the full vertex algebra, separate the channels used here. The \(WU\) channel has odd R-parity and its singular Virasoro-primary channels are \(W,V\). The \(UU\) channel has even R-parity and its singular channels that couple to \(WW\) are the vacuum, \(U\), and \(X\). The low-weight character has already excluded extra primaries in these ranges. These selection rules are described in the supplied [Woolley source](../input/arxiv-2506.08094v2/source/6dWalgebra.tex), its subsection labelled `OPEselectionrules`; the principal W-algebra bootstrap formulas are not inputs to this calculation.
+The physical half-BPS OPE selection rules, rather than an assumed outer automorphism of the full vertex algebra, separate the channels used here. The \(WU\) channel has odd R-parity and its singular Virasoro-primary channels are \(W,V\). The \(UU\) channel has even R-parity and its singular channels that couple to \(WW\) are the vacuum, \(U\), and \(X\). The low-weight character has already excluded extra primaries in these ranges. These selection rules are described in the supplied [Woolley source](../input/arxiv-2506.08094v2/README.md), its subsection labelled `OPEselectionrules`; the principal W-algebra bootstrap formulas are not inputs to this calculation.
 
 Let
 

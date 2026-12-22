@@ -56,7 +56,7 @@ u_0T=(h_u-1)Du,\qquad u_1T=h_uu,\qquad u_{n\geq2}T=0.
 
 For any identical even field, skew symmetry makes \(u_0u\) a total derivative. These facts make the low-weight Wick corrections especially simple.
 
-The identities used here are the defining vertex-algebra commutator, iterate, skew-symmetry, and normal-product identities. Their physics notation is consistent with the OPE conventions in the supplied [Woolley source, Section 4](../input/arxiv-2506.08094v2/source/6dWalgebra.tex). No principal W-algebra structure constant is inserted into the argument.
+The identities used here are the defining vertex-algebra commutator, iterate, skew-symmetry, and normal-product identities. Their physics notation is consistent with the OPE conventions in the supplied [Woolley source, Section 4](../input/arxiv-2506.08094v2/README.md). No principal W-algebra structure constant is inserted into the argument.
 
 ## First mode bound
 
@@ -154,7 +154,7 @@ In particular, this applies to the possible zero of the mixed Gram projection if
 
 ## Why selection alone would not suffice
 
-The raw mixed derivative has \(h=8\), maximal \(R=7\), and plane spin one. The corresponding global Schur representation is the image of \(\mathcal D[5,2]\). The supplied [selection rule and twist map](../input/arxiv-2506.08094v2/source/6dWalgebra.tex), equations labelled `eq:selecttwist` and `eq:rhomap`, allow this multiplet in both \(S_3\times S_4\) and \(S_4\times S_5\). Thus elementary R-symmetry or statistics do not by themselves exclude a hypothetical additional state invisible in the first channel but present in the second. The mode criterion supplies the missing algebraic constraint without assuming such an exclusion or a positive-definite form on the entire two-dimensional algebra.
+The raw mixed derivative has \(h=8\), maximal \(R=7\), and plane spin one. The corresponding global Schur representation is the image of \(\mathcal D[5,2]\). The supplied [selection rule and twist map](../input/arxiv-2506.08094v2/README.md), equations labelled `eq:selecttwist` and `eq:rhomap`, allow this multiplet in both \(S_3\times S_4\) and \(S_4\times S_5\). Thus elementary R-symmetry or statistics do not by themselves exclude a hypothetical additional state invisible in the first channel but present in the second. The mode criterion supplies the missing algebraic constraint without assuming such an exclusion or a positive-definite form on the entire two-dimensional algebra.
 
 ## Quarter BPS alternative
 

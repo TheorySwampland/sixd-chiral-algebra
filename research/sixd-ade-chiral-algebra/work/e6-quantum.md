@@ -151,7 +151,7 @@ The script has no principal W OPE input. Its only numerical theory data are the 
 
 ## Reference discrepancy encountered
 
-The printed E6 relations in Appendix B.3 of the supplied [Woolley source](../input/arxiv-2506.08094v2/source/6dWalgebra.tex) cannot all be imposed simultaneously with unit two-point normalization and ordinary cyclic three-point symmetry as written. In particular, its first displayed relation would give
+The printed E6 relations in Appendix B.3 of the supplied [Woolley source](../input/arxiv-2506.08094v2/README.md) cannot all be imposed simultaneously with unit two-point normalization and ordinary cyclic three-point symmetry as written. In particular, its first displayed relation would give
 
 \[
 ga=\frac{30404351116253971248}{106383311368274257291175},
